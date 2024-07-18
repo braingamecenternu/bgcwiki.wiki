@@ -1,7 +1,5 @@
-# Northeastern @ Boston 
-# Northeastern @ Mills
 
-## Campus Map
+# Campus Map
 <img width="725" alt="Screenshot 2024-07-18 at 2 25 08 PM" src="https://github.com/user-attachments/assets/98387cbe-3cc6-4086-9593-c66c30ab16aa">
 
 ### Natural Sciences Building
@@ -15,7 +13,8 @@
 2. Campus Safety
 ### Tech Bar
 ### Mail and Copy Center
-
+# Getting Started
+# On-Campus Services
 ## Printing 
 ### Requirements to Print
 1. Full-Time Staff Member
@@ -37,5 +36,4 @@ NSB Faculty Office --> Copy/Print Room
 4. Print the PDF from your Lab Macbook
 5. From the different printers listed, select "Secure Printer" and click Print
 6. On the printer screen, click "Print All Secure Jobs"
-# Northeastern @ UCR 
 
