@@ -1,1 +1,1 @@
-Welcome to the bgcwiki wiki!
+Welcome to the bgcwiki!
