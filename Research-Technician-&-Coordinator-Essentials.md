@@ -1,8 +1,8 @@
 ### Northeastern @ Boston 
 ### Northeastern @ Mills
-# ## Printing 
-# ## Keys
-# ## Parking
-# ## Labspace
+Printing 
+Keys
+Parking
+Labspace
 ### Northeastern @ UCR 
 
