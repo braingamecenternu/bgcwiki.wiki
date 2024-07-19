@@ -1,0 +1,64 @@
+The lab has a wide range of subscriptions to various services. Below, you'll find a list of our subscriptions, the contact person for adding new users, and other essential instructions.
+
+# YouTrack
+
+[YouTrack](https://bgc.youtrack.cloud/hub/auth/login?response_type=token&client_id=5a8efb7d-7d2a-406c-a04c-446a63c9c0e0&redirect_uri=https:%2F%2Fbgc.youtrack.cloud%2Foauth%3Fv2&scope=5a8efb7d-7d2a-406c-a04c-446a63c9c0e0%20Upsource%20TeamCity%20YouTrack%2520Slack%2520Integration%200-0-0-0-0&state=d817376b-044b-427b-98e8-9afc6a7ac003) is used by our programmers and software testers as a ticketing system to manage programming assignments, track bugs, and oversee software testing. All programmers should have access to YouTrack. However, access for testing purposes should be restricted to senior staff. Undergraduate research assistants are generally not granted access, with the exception of ARCs who are extensively involved in testing. 
+
+## Getting added to YouTrack - Programmers 
+
+Your supervisor should give you access, but please ask them if they forget. 
+
+## Getting added to YouTrack - Senior Staff
+
+We have two shared accounts for software testing: "Research Coordinator" and "Braingamecenter.nu." Audrey or Vy can provide you with the login information for these accounts.
+
+If you are a senior staff member heavily involved in software testing, we may be able to provide you with your own account. Having a personal account allows us to assign tickets directly to you and provides email notifications. This need will be evaluated on a case-by-case basis. To request a personal account, please contact Audrey.
+  
+## Adding a new user 
+
+1. Click on the settings icon.
+2. Navigate to Access Management and select Users.
+3. Click on Add User.
+4. Enter the user's email address and send the invite.
+
+## Paying for more seats
+
+JetBrains is one of the vendors with whom Northeastern University doesn't approve direct p-card payment (i.e., you cannot make payment with JetBrains and YouTrack using a p-card). As a result, all Youtrack-related payments will need to be submitted via Northeastern's [Vendor Payment Request Form](https://yji8ehn.onk2.com/Runtime/Runtime/Form/Finance.DPay.User__Dashboard/).
+
+### How to Pay a YouTrack Order 
+
+1. Request an official invoice from JetBrains. **Northeastern will not approve payment via a quote, only an invoice!**
+> Note: An invoice is different from a quote. JetBrains will often send over a quote first for approval. Let them know that you approved their quote and request for an official invoice. An invoice should explicitly say “Invoice” in the title.
+
+2. Go to Northeastern's [Vendor Payment Request Form](https://yji8ehn.onk2.com/Runtime/Runtime/Form/Finance.DPay.User__Dashboard/). Select the “New Request” button. If you get a pop-up message, select “Proceed to Form”.
+
+3. Fill out the appropriate information:
+> Vendor ID: Z00284875 (JetBrains). You can also select “Search for Vendor" and search for “JetBrains". Double-click on the correct vendor. Once you have the correct vendor selected, vendor's information should be auto-populated from the system.
+> Invoice number: (should be given on the invoice provided by JetBrains)
+> Invoice date: (should be given on the invoice provided by JetBrains)
+> Comments for AP: add any comments you'd like about the invoice and the payment.
+> Commodity description: short description about the services purchased from JetBrains.
+
+4. Under “Index", add the index fund information that will be used for this purchase. Select “Add” and fill in the appropriate information:
+> Index: (5-digit fund number)
+> Account code: 73066 - Computer software 
+> Activity code: (blank)
+> Location: (blank)
+> Amount: (should be given on the invoice provided by JetBrains)
+
+5. Under “Attachments", attach the invoice from JetBrains. Select “Add" and fill in the appropriate information:
+> Attachment type: Invoice
+> Attach file
+
+6. Select “Submit" once all information is filled out. Go back to Northeastern's [Vendor Payment Request Form](https://yji8ehn.onk2.com/Runtime/Runtime/Form/Finance.DPay.User__Dashboard/) and confirm that your request is shown under “My Requests".
+
+### How to Track Status of a Vendor Payment Request?
+
+1. Go to Northeastern's [Vendor Payment Request Form](https://yji8ehn.onk2.com/Runtime/Runtime/Form/Finance.DPay.User__Dashboard/) and find your request under “My Requests".
+
+2.You can find the Request ID and status of your request listed in the table.
+
+
+
+
+
