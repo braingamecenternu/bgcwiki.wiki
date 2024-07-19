@@ -33,11 +33,11 @@ JetBrains is one of the vendors with whom Northeastern University doesn't approv
 2. Go to Northeastern's [Vendor Payment Request Form](https://yji8ehn.onk2.com/Runtime/Runtime/Form/Finance.DPay.User__Dashboard/). Select the “New Request” button. If you get a pop-up message, select “Proceed to Form”.
 
 3. Fill out the appropriate information:
-> Vendor ID: Z00284875 (JetBrains). You can also select “Search for Vendor" and search for “JetBrains". Double-click on the correct vendor. Once you have the correct vendor selected, vendor's information should be auto-populated from the system.
-> Invoice number: (should be given on the invoice provided by JetBrains)
-> Invoice date: (should be given on the invoice provided by JetBrains)
-> Comments for AP: add any comments you'd like about the invoice and the payment.
-> Commodity description: short description about the services purchased from JetBrains.
+    * Vendor ID: Z00284875 (JetBrains). You can also select “Search for Vendor" and search for “JetBrains". Double-click on the correct vendor. Once you have the correct vendor selected, vendor's information should be auto-populated from the system.
+    * Invoice number: (should be given on the invoice provided by JetBrains)
+    * Invoice date: (should be given on the invoice provided by JetBrains)
+    * Comments for AP: add any comments you'd like about the invoice and the payment.
+    * Commodity description: short description about the services purchased from JetBrains.
 
 4. Under “Index", add the index fund information that will be used for this purchase. Select “Add” and fill in the appropriate information:
     * Index: (5-digit fund number)
@@ -47,8 +47,8 @@ JetBrains is one of the vendors with whom Northeastern University doesn't approv
     * Amount: (should be given on the invoice provided by JetBrains)
 
 5. Under “Attachments", attach the invoice from JetBrains. Select “Add" and fill in the appropriate information:
-> Attachment type: Invoice
-> Attach file
+    * Attachment type: Invoice
+    * Attach file
 
 6. Select “Submit" once all information is filled out. Go back to Northeastern's [Vendor Payment Request Form](https://yji8ehn.onk2.com/Runtime/Runtime/Form/Finance.DPay.User__Dashboard/) and confirm that your request is shown under “My Requests".
 
