@@ -56,7 +56,7 @@ JetBrains is one of the vendors with whom Northeastern University doesn't approv
 
 1. Go to Northeastern's [Vendor Payment Request Form](https://yji8ehn.onk2.com/Runtime/Runtime/Form/Finance.DPay.User__Dashboard/) and find your request under “My Requests".
 
-2.You can find the Request ID and status of your request listed in the table.
+2. You can find the Request ID and status of your request listed in the table.
 
 
 
