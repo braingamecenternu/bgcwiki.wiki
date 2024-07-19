@@ -40,11 +40,11 @@ JetBrains is one of the vendors with whom Northeastern University doesn't approv
 > Commodity description: short description about the services purchased from JetBrains.
 
 4. Under “Index", add the index fund information that will be used for this purchase. Select “Add” and fill in the appropriate information:
-* Index: (5-digit fund number)
-* Account code: 73066 - Computer software 
-* Activity code: (blank)
-* Location: (blank)
-* Amount: (should be given on the invoice provided by JetBrains)
+    * Index: (5-digit fund number)
+    * Account code: 73066 - Computer software 
+    * Activity code: (blank)
+    * Location: (blank)
+    * Amount: (should be given on the invoice provided by JetBrains)
 
 5. Under “Attachments", attach the invoice from JetBrains. Select “Add" and fill in the appropriate information:
 > Attachment type: Invoice
