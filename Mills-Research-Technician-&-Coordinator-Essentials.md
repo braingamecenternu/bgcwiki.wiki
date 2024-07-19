@@ -22,10 +22,10 @@
 * Request keys at least a week before needed
 * Email [oaklandkeyrequest@northeastern.edu](mailto:oaklandkeyrequest@northeastern.edu) **and** your department head (check Workday). CC Audrey and the PI's.
 * In your request email include the following: Name, Position, Lab Affiliation, Reason for Keys, Which Rooms, Email, and Employee ID
-* You will receive an email once your keys are ready to be picked up from [Key Services](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials/_edit#campus-map). Bring your Husky Card with you.
+* You will receive an email once your keys are ready to be picked up from [Key Services](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-&-Coordinator-Essentials#campus-map). Bring your Husky Card with you.
 <br>`Note: NSB keys are universal and open all labs in the building so only staff members are allowed to possess keys`
 ## Parking Services
-If you drive to work you are required to have a parking permit. Once you[request a permit](https://grs-reservationserviceesb.lazparking.com/checkout/?l=155882&wk=26ae6aca40714c278c51bda93e0f6a09) it should be ready for pick-up in about an hour. If there are issues using the parking portal go to the [Parking Office](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials/_edit#campus-map) for help.
+If you drive to work you are required to have a parking permit. Once you [request a permit](https://grs-reservationserviceesb.lazparking.com/checkout/?l=155882&wk=26ae6aca40714c278c51bda93e0f6a09) it should be ready for pick-up in about an hour. If there are issues using the parking portal go to the [Parking Office](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials#campus-map) for help.
 <br>`Note: The Parking Office is only open M-W from 8am-5pm`
 ## Printing 
 ### Requirements to Print
@@ -37,7 +37,7 @@ If you drive to work you are required to have a parking permit. Once you[request
 1. Submit an [HR Ticket](https://service.northeastern.edu/hr?id=sc_cat_item&sys_id=9a40577cdbcbd4501aceaf6d1396197b&sysparm_category=d0d3da6fc3022200b599b4ad81d3ae9c), stating your situation clearly and making note that the change is to gain access to the Mills Printer.
 2. After your location has changed, it will take 2-3 days for the change to reflect on NU's Printing server
 ### Creating an NU Lab Macbook Profile
-1. Take the Lab Macbook (located in the lab's office) to the [Prieto Tech Bar](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials/_edit#campus-map)
+1. Take the Lab Macbook (located in the lab's office) to the [Prieto Tech Bar](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials#campus-map)
 2. Request help creating your User Profile
 ### Where to Print
 NSB Faculty Office --> Copy/Print Room
@@ -55,6 +55,6 @@ _Name_
 <br>5000 MacArthur Blvd.
 <br>Oakland, CA 94613
 ### Picking Up Mail
-When your package has arrived and been processed you will receive an email. Head to the [Mail and Copy Center](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials/_edit#campus-map) with your Husky Card to retrieve your mail.
+When your package has arrived and been processed you will receive an email. Head to the [Mail and Copy Center](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials#campus-map) with your Husky Card to retrieve your mail.
 
 
