@@ -4,8 +4,6 @@ In some cases, professors may offer their students extra credit for participatin
 
 Subject: Brain Game Center - Confirmation of Participation in [Insert Study Name]
 
-
-***
 Body:
 
 Hello,
