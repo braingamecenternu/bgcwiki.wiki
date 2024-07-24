@@ -1,5 +1,15 @@
 The lab has a wide range of subscriptions to various services. Below, you'll find a list of our subscriptions, the contact person for adding new users, and other essential instructions.
 
+# Qualtrics @ NU
+
+We have a shared Qualtrics account at Northeastern that all Research Technicians in the lab can access. Access to this account is limited to Research Technicians and coordinators. This account should be used to store all surveys for studies conducted in the lab. The goal is to ensure continuous access to the data, even if someone leaves the team. However, if you are a graduate student or post-doc and need to create a survey for your study, please ask a Research Technician to provide you with a template to work from.
+
+### Reporting Issues with our NU Qualtrics account 
+
+Our Qualtrics account was set up by admin higher the the NU IT department. For any issues with our account, we should reach out to [Nischal Ravichandran](n.ravichandran@northeastern.edu) and [Harry Hoffman](h.hoffman@northeastern.edu) in most cases, especially if it is related to login issues. However, confirm with Audrey.
+> Note: Per Aaron @ 7/23/24 Staff Meeting 
+
+
 # YouTrack
 
 [YouTrack](https://bgc.youtrack.cloud/hub/auth/login?response_type=token&client_id=5a8efb7d-7d2a-406c-a04c-446a63c9c0e0&redirect_uri=https:%2F%2Fbgc.youtrack.cloud%2Foauth%3Fv2&scope=5a8efb7d-7d2a-406c-a04c-446a63c9c0e0%20Upsource%20TeamCity%20YouTrack%2520Slack%2520Integration%200-0-0-0-0&state=d817376b-044b-427b-98e8-9afc6a7ac003) is used by our programmers and software testers as a ticketing system to manage programming assignments, track bugs, and oversee software testing. All programmers should have access to YouTrack. However, access for testing purposes should be restricted to senior staff. Undergraduate research assistants are generally not granted access, with the exception of ARCs who are extensively involved in testing. 
