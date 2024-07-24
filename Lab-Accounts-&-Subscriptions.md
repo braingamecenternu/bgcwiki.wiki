@@ -2,7 +2,7 @@ The lab has a wide range of subscriptions to various services. Below, you'll fin
 
 # Qualtrics @ NU
 
-We have a shared Qualtrics account at Northeastern that all Research Technicians in the lab can access. Access to this account is limited to Research Technicians and coordinators. This account should be used to store all surveys for studies conducted in the lab. The goal is to ensure continuous access to the data, even if someone leaves the team. However, if you are a graduate student or post-doc and need to create a survey for your study, please ask a Research Technician to provide you with a template to work from.
+We have a shared [shared Qualtrics ](https://qualtrics.northeastern.edu/) at Northeastern that all Research Technicians in the lab can access. Access to this account is limited to Research Technicians and coordinators. This account should be used to store all surveys for studies conducted in the lab. The goal is to ensure continuous access to the data, even if someone leaves the team. However, if you are a graduate student or post-doc and need to create a survey for your study, please ask a Research Technician to provide you with a template to work from.
 
 ### Reporting Issues with our NU Qualtrics account 
 
