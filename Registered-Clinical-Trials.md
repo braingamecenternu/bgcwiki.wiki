@@ -2,7 +2,7 @@ We have a number of clinical registrations that are currently in data collection
 
 ## Auditory Training 
 
-* ADHD: Coming soon! 
+* Understanding Mediating and Moderating Factors that Determine Transfer of Working Memory Training: Coming soon! 
 * Mediators and Moderators of Auditory Training: Coming soon!  
 
 ## Memory Training
