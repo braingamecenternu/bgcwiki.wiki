@@ -1,0 +1,16 @@
+We have a number of clinical registrations that are currently in data collection or completed. Below are the links to the registrations: 
+
+## Auditory Training 
+
+* ADHD: Coming soon! 
+* Mediators and Moderators of Auditory Training: Coming soon!  
+
+## Memory Training
+
+* [Understanding Individual Differences in Working Memory Training and Transfer in Older Adults](https://clinicaltrials.gov/study/NCT05396586)
+* [Effectiveness of Cognitive Training in Older and Younger Adults](https://clinicaltrials.gov/study/NCT06375681?spons=University%20of%20Wisconsin,%20Madison&locStr=Wisconsin&country=United%20States&state=Wisconsin&limit=100&page=1&rank=98)
+
+## Vision Training  
+
+* [Factors in Learning and Plasticity: Healthy Vision (FLAP)](https://clinicaltrials.gov/study/NCT05439759?locStr=Riverside,%20CA&country=United%20States&state=California&city=Riverside&aggFilters=status:not%20rec&intr=vision&rank=1)
+* [Moderators and Mediators of Perceptual Training  ](https://clinicaltrials.gov/study/NCT05894967?term=NCT05894967&rank=1)
