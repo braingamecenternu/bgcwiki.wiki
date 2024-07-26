@@ -1,5 +1,23 @@
 The lab has a wide range of subscriptions to various services. Below, you'll find a list of our subscriptions, the contact person for adding new users, and other essential instructions.
 
+# MetaQuest Development Organization 
+
+In order to distribute an app on the Meta Quest platform or access data from a task or app (e.g., eye-tracking data), you need to join a development organization on MetaQuest. An organization represents the company or individual associated with an app, and the organization name is shown with an app in the Meta Quest Store.
+
+The Brain Game Center has an organization on Meta Quest set up on our lab email: bgc@northeastern.edu. Follow the steps below to get access to the Brain Game Center Meta Quest organization and get added as a member.
+
+## Getting added - Programmers 
+
+Request access from Vy. 
+
+## Adding a new user 
+
+1. Log in here with the BGC credentials: https://developer.oculus.com/manage/organizations/
+> Note: The account credentials are stored on NordPass. It will prompt a 2FA code to Vy's phone number (-4799). 
+2. Navigate to the ‘Members Management - Brain Game Center at Northeastern’ pin on the left tab.
+3. Select "Invite Member" to add new members.
+4. You can also navigate to the ‘Roles’ tab up front to create new role for members that are not administrators. 
+
 # MNRead 
 
 We have two [MNRead](https://mnread.umn.edu) licenses that can be used with an iPad using the Apple ID associated with the braingamecenter@ucr.edu and bgc@northeastern.edu accounts.  To do so, you will need to restore the purchase on another iPad. 
