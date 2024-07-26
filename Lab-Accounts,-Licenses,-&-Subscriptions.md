@@ -15,7 +15,6 @@ We have two [MNRead](https://mnread.umn.edu) licenses that can be used with an i
 7. Press “Back”
 8. The screen should now give the option to “Start”
 
-
 # Qualtrics @ NU
 
 We have a shared [shared Qualtrics ](https://qualtrics.northeastern.edu/) at Northeastern that all Research Technicians in the lab can access. Access to this account is limited to Research Technicians and coordinators. This account should be used to store all surveys for studies conducted in the lab. The goal is to ensure continuous access to the data, even if someone leaves the team. However, if you are a graduate student or post-doc and need to create a survey for your study, please ask a Research Technician to provide you with a template to work from.
