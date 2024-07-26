@@ -8,9 +8,6 @@ We have two [MNRead](https://mnread.umn.edu) licenses that can be used with an i
 
 1. Connect the iPad to the same Apple ID associated with the braingamecenter@ucr.edu and bgc@northeastern.edu account
 2. Open up the App Store and elect on the user icon in the top right corner
-
-<img width="333" alt="Screenshot 2024-07-25 at 7 13 44 PM" src="https://github.com/user-attachments/assets/b59cba4d-3f2a-4ce7-93de-a1ce536f6e85">
-
 3. Select Purchased 
 4. Find MNRead in the list and download the app
 5. Open MNRead and click on Purchase
