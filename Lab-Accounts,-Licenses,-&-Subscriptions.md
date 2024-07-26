@@ -1,5 +1,21 @@
 The lab has a wide range of subscriptions to various services. Below, you'll find a list of our subscriptions, the contact person for adding new users, and other essential instructions.
 
+# MNRead 
+
+We have two [MNRead](https://mnread.umn.edu) licenses that can be used with an iPad using the Apple ID associated with the braingamecenter@ucr.edu and bgc@northeastern.edu accounts.  To do so, you will need to restore the purchase on another iPad. 
+
+## Restoring a Purchase 
+
+1. Connect the iPad to the same Apple ID associated with the braingamecenter@ucr.edu and bgc@northeastern.edu account
+2. Open up the App Store and elect on the user icon in the top right corner
+3. Select Purchased 
+4. Find MNRead in the list and download the app
+5. Open MNRead and click on Purchase
+6. Click Restore Purchase
+7. Press “Back”
+8. The screen should now give the option to “Start”
+
+
 # Qualtrics @ NU
 
 We have a shared [shared Qualtrics ](https://qualtrics.northeastern.edu/) at Northeastern that all Research Technicians in the lab can access. Access to this account is limited to Research Technicians and coordinators. This account should be used to store all surveys for studies conducted in the lab. The goal is to ensure continuous access to the data, even if someone leaves the team. However, if you are a graduate student or post-doc and need to create a survey for your study, please ask a Research Technician to provide you with a template to work from.
