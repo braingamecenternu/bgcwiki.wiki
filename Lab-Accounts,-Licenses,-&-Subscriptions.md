@@ -25,7 +25,7 @@ We have two [MNRead](https://mnread.umn.edu) licenses that can be used with an i
 ## Restoring a Purchase 
 
 1. Connect the iPad to the same Apple ID associated with the braingamecenter@ucr.edu and bgc@northeastern.edu account
-2. Open up the App Store and elect on the user icon in the top right corner
+2. Open up the App Store and select on the user icon in the top right corner
 3. Select Purchased 
 4. Find MNRead in the list and download the app
 5. Open MNRead and click on Purchase
