@@ -5,7 +5,7 @@ We have a number of clinical registrations that are currently in data collection
 * Understanding Mediating and Moderating Factors that Determine Transfer of Working Memory Training: Coming soon! 
 * Mediators and Moderators of Auditory Training: Coming soon!  
 
-## Memory Training
+## Executive Functioning Training
 
 * [Effectiveness of Cognitive Training in Older and Younger Adults](https://clinicaltrials.gov/study/NCT06375681?spons=University%20of%20Wisconsin,%20Madison&locStr=Wisconsin&country=United%20States&state=Wisconsin&limit=100&page=1&rank=98)
 * [Understanding Individual Differences in Working Memory Training and Transfer in Older Adults](https://clinicaltrials.gov/study/NCT05396586)
