@@ -4,10 +4,10 @@ The [Brain Game Center (BGC) Study Portal](https://braingamecenter.org/) is a po
 
 * A dashboard containing high-level information about the number of participants in the study, how many are active vs inactive, and how many have completed their sessions 
 * View information about the participants involved in the study, such as their logging name, study status, condition, sessions completed, and much more.  
-* Access to scoring assessments with detailed instructions **(coming soon) **
-* View detailed analytics about each participant’s performance **(coming soon) **
-* Export data collected with BGC software to a CSV **(coming soon) **
-* Create and configure your own study protocol **(coming soon) **
+* Access to scoring assessments with detailed instructions **(coming soon)**
+* View detailed analytics about each participant’s performance **(coming soon)**
+* Export data collected with BGC software to a CSV **(coming soon)**
+* Create and configure your own study protocol **(coming soon)**
 
 
 ## Duplicating a Study 
