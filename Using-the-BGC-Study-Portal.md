@@ -1,5 +1,15 @@
 # What is the portal? 
 
+The [Brain Game Center (BGC) Study Portal](https://braingamecenter.org/) is a powerful study management tool developed and used for most studies conducted in our lab. The BGC Study Portal communicates with our secure servers where participant data is stored allowing us to track their daily progress during active studies. Researchers using our study portal for their research will have access to the following features:
+
+* A dashboard containing high-level information about the number of participants in the study, how many are active vs inactive, and how many have completed their sessions 
+* View information about the participants involved in the study, such as their logging name, study status, condition, sessions completed, and much more.  
+* Access to scoring assessments with detailed instructions **(coming soon) **
+* View detailed analytics about each participant’s performance **(coming soon) **
+* Export data collected with BGC software to a CSV **(coming soon) **
+* Create and configure your own study protocol **(coming soon) **
+
+
 ## Duplicating a Study 
 
 As of July 26, 2024, we have introduced a feature that allows you to duplicate an existing portal setup by a programmer. This duplication includes all associated conditions, protocols, and server codes. Initially, only the person duplicating the portal will have access; additional team members can be added later. Please note that if your study requires a user-facing registration page, a programmer will still need to set this up. To duplicate a study on the portal, follow these steps:
