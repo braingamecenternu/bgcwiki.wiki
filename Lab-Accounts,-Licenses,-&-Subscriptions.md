@@ -4,7 +4,7 @@ The lab has subscriptions to a variety of services. Below, you'll find a list of
 
 * Use shared lab email accounts to create new accounts. This ensures that the team has continuous access to our paid accounts, licenses, or subscriptions.
 * Any accounts that require a 2-Factor Authentication (2FA) for added security, should follow the procedures here **(coming soon)**. 
-* Store all lab account information (e.g., email, username, password, and other relevant details) in our secure password manager, NordPass.
+* Store all lab account information (e.g., email, username, password, and other relevant details) in our secure password manager, [NordPass](https://github.com/braingamecenternu/bgcwiki/wiki/Lab-Accounts,-Licenses,-&-Subscriptions#nordpass).
 * Always check for non-profit or academic discounts before purchasing any services or subscriptions to ensure we're getting the best value.  
 
 # MetaQuest Development Organization 
