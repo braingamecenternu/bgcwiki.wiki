@@ -1,0 +1,19 @@
+# Shipping & Receiving 
+## Shipping Packages out of NU
+We can ship packages through the mailroom in the Renaissance Park Building using USPS or UPS. Please follow these steps:
+1. Download and fill out the [NU Mail Requistion Form .pdf](https://drive.google.com/file/d/1lSfE_KlnCL3CEID-NtqLCL3NcqfD4hqV/view?usp=drive_link) with the requested information. The department should be Psychology. The index code will depend on the fund we are using for this and Audrey can provide this. The mail stop should be ISEC 129. The name should be Aaron Seitz. Check United Parcel for UPS with ground shipping unless urgent, but consider the cost when doing this. \
+2. Email the Mail Requisition Form to [universitymailservices@northeastern.edu](mailto:universitymailservices@northeastern.edu) and [ja.foster@northeastern.edu](mailto:ja.foster@northeastern.edu) with a cc to [Vy](v.ngo@northeastern.edu) and [Audrey](a.carrillo@northeastern.edu). Indicate that we would like to ship a package and include the recipient's name, Address, phone number, and the ETA of when the package will be dropped of at the Renaissance Park Building. 
+3. Bring the tablet package to the mailroom at Renaissance Park Building - 1135 Tremont St.
+8th. Floor Boston, MA 02120
+> Note: The mailroom provides boxes and mailing bubbles if needed, but we should generally use our own shipping supplies unless it’s urgent and we are out. 
+ 
+
+
+## ISEC
+## Hurtig 
+Generally, we do not ship directly to Hurtig. However, there are some exceptions such as delivery of oversized items.
+### Receiving oversized items
+
+The shipping address should be entered as: **1 Marbury Terrace Jamaica Plain, MA 02130**. By using this address, the oversized item will be delivered to the [Northeastern University Warehouse](https://pref.northeastern.edu/transportation/). Once the item arrives, coordinate with the Transportation team regarding the delivery location within Hurtig Hall. To arrange this, you can contact Work Control at (617) 373-2754 or submit a [work request](https://pref.northeastern.edu/transportation/) in advance of your delivery. 
+
+> Note: This information was provided by Joseph Roffi (jo.roffi@northeastern.edu) on 7/22/24
