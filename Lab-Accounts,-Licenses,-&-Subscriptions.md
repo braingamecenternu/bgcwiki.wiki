@@ -1,4 +1,11 @@
-The lab has a wide range of subscriptions to various services. Below, you'll find a list of our subscriptions, the contact person for adding new users, and other essential instructions.
+The lab has subscriptions to a variety of services. Below, you'll find a list of our accounts and subscriptions, along with the contact person for adding new users and other essential instructions.
+
+# General Guidelines for Creating New Lab Accounts:
+
+* Use shared lab email accounts to create new accounts. This ensures that the team has continuous access to our paid accounts, licenses, or subscriptions.
+* Any accounts that require a 2-Factor Authentication (2FA) for added security, should follow the procedures here **(coming soon)**. 
+* Store all lab account information (e.g., email, username, password, and other relevant details) in our secure password manager, such as NordPass.
+* Always check for non-profit or academic discounts before purchasing any services or subscriptions to ensure we're getting the best value.  
 
 # MetaQuest Development Organization 
 
