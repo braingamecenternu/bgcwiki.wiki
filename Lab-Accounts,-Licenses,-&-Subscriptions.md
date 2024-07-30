@@ -4,7 +4,7 @@ The lab has subscriptions to a variety of services. Below, you'll find a list of
 
 * Use shared lab email accounts to create new accounts. This ensures that the team has continuous access to our paid accounts, licenses, or subscriptions.
 * Any accounts that require a 2-Factor Authentication (2FA) for added security, should follow the procedures here **(coming soon)**. 
-* Store all lab account information (e.g., email, username, password, and other relevant details) in our secure password manager, such as NordPass.
+* Store all lab account information (e.g., email, username, password, and other relevant details) in our secure password manager, NordPass.
 * Always check for non-profit or academic discounts before purchasing any services or subscriptions to ensure we're getting the best value.  
 
 # MetaQuest Development Organization 
@@ -39,6 +39,10 @@ We have two [MNRead](https://mnread.umn.edu) licenses that can be used with an i
 6. Click Restore Purchase
 7. Press “Back”
 8. The screen should now give the option to “Start”
+
+# Nordpass 
+
+Nordpass serves as our team's password manager in the lab. All research technicians and Audrey have access to it and can provide you with the necessary credentials to access any account. If you're creating a new account for the lab, please share the account details (such as email, username, password, and any other relevant information) with the research technicians so they can add them to Nordpass for future use. 
 
 # Qualtrics @ NU
 
