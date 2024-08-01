@@ -1,7 +1,8 @@
-# Getting Started
 
 # Campus Map
-<img width="725" alt="Screenshot 2024-07-18 at 2 25 08 PM" src="https://github.com/user-attachments/assets/98387cbe-3cc6-4086-9593-c66c30ab16aa">
+<img width="500" alt="Screenshot 2024-07-18 at 2 25 08 PM" src="https://github.com/user-attachments/assets/98387cbe-3cc6-4086-9593-c66c30ab16aa">
+<br>
+<br>As a member of the Mills BGC lab, you will likely need to visit a variety of places on campus, especially during your first few weeks at Mills. Below is a list of places that you will frequently visit during your time at Mills as an RT.
 
 ### Natural Sciences Building
 1. Mills BGC Lab (Rooms: 149, 150, 151)
@@ -18,12 +19,41 @@
 
 
 # On-Campus Services
+
 ## Key Requests
-* Request keys at least a week before needed
-* Email [oaklandkeyrequest@northeastern.edu](mailto:oaklandkeyrequest@northeastern.edu) **and** your department head (check Workday). CC Audrey and the PI's.
-* In your request email include the following: Name, Position, Lab Affiliation, Reason for Keys, Which Rooms, Email, and Employee ID
-* You will receive an email once your keys are ready to be picked up from [Key Services](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-&-Coordinator-Essentials#campus-map). Bring your Husky Card with you.
-<br>`Note: NSB keys are universal and open all labs in the building so only staff members are allowed to possess keys`
+Obtaining a key is necessary to access the lab space at Mills. Requesting a key is done by emailing [oaklandkeyrequest@northeastern.edu](mailto:oaklandkeyrequest@northeastern.edu) and your Department Head as well as CCing [a.carrillo@northeastern.edu](mailto:a.carrillo@northeastern.edu) , [a.seitz@northeastern.edu](mailto:a.seitz@northeastern.edu), and [s.jaeggi@northeastern.edu](mailto:s.jaeggi@northeastern.edu) .Your department head will most likely be Peter Bex ([p.bex@northeastern.edu](mailto:p.bex@northeastern.edu)), but double check by opening “View Profile” on Workday, selecting “Team” and finding the Staff Member above your PI on the hierarchical chart.  A request should be sent at least a week prior to when they are needed so that there is ample time for your key packet to be created. Follow the email template below to request keys. You will receive an email once your keys are ready to be picked up from [Key Services](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-&-Coordinator-Essentials#campus-map). Keys can be picked up at the CPM build in Room: CPM113 You will need to bring your Husky Card with you.
+<br> 
+> Note: NSB keys are universal and open to all labs in the building so only staff members (full-time, part-time, and co-ops) are allowed to possess keys. Unpaid lab-members such as RA’s are not allowed to be in the possession of keys at any point.
+
+### Key Request Email Template
+<br> Subject: Request for Access Keys to NSB
+<br> Body:
+<br> Hello, 
+<br>
+<br>I hope this message finds you well. My name is **[Your Name]**, and I am a **[Job Title]** at the Brain Game Center & SoundMind Collaboratory, headed by Dr. Seitz and Dr. Jaeggi.
+<br>
+<br> I am writing to request access keys for the NSB building to facilitate my work in our research lab. Specifically, I need access to rooms NSB 149, 150, and 151. My duties require regular access to these labs for ongoing research projects, and having the keys will ensure I can perform my responsibilities efficiently and without interruption.
+<br> 
+<br> Here is more information for your reference:
+<br> 
+<br> Name: **[Your Name]**
+<br>Position: **[Position]**
+<br>Department: **[Your Department]**
+<br>Rooms: NSB 149, 150, 151
+<br>Email: **[Your Email]**
+<br>Employee ID: **[Your Employee ID]**
+<br>
+<br>Please let me know if you need any additional information or if there are any further steps I need to take to facilitate this request.
+<br>
+<br>Thank you for your attention to this matter. I look forward to your response.
+<br>
+<br>Best regards,
+<br>
+<br>**[Your Name]**
+<br>_**[Title]**_
+<br>_Brain Game Center & SoundMind Collaboratory_
+
+
 ## Parking Services
 If you drive to work you are required to have a parking permit. Once you [request a permit](https://grs-reservationserviceesb.lazparking.com/checkout/?l=155882&wk=26ae6aca40714c278c51bda93e0f6a09) it should be ready for pick-up in about an hour. If there are issues using the parking portal go to the [Parking Office](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials#campus-map) for help.
 <br>`Note: The Parking Office is only open M-W from 8am-5pm`
