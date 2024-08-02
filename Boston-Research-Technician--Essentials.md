@@ -1,3 +1,8 @@
+# Purchasing
+Northeastern university is exempt from sales tax for the state of Massachusetts. Additionally, NU is sales tax exempt for certain other states. If the state is not listed on the below linked website, then Northeastern is not sales tax exempt for that state. See here for [state tax exemption forms](https://finance.northeastern.edu/forms/#how-do-i-buypay-for-goods-or-services_tax-exemption-forms).
+
+To receive tax exempt status, vendors typically require, the [Northeastern Tax Exempt Determination Letters](https://finance.northeastern.edu/wp-content/uploads/Northeastern-Tax-Exempt-Determination-Letters.pdf) and the status specific forms. For example, Massachusetts requires: [ST-2 Form (Massachusetts)](https://finance.northeastern.edu/wp-content/uploads/ST-2-Form.jpg) and [ST-5 Form (Massachusetts)](https://finance.northeastern.edu/wp-content/uploads/st5_signed_040821.pdf).
+ 
 # Shipping & Receiving 
 ## Shipping Packages out of NU
 We can ship packages through the mailroom in the Renaissance Park Building using USPS or UPS. Please follow these steps:
