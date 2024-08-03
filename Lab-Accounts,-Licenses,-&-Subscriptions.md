@@ -5,7 +5,19 @@ The lab has subscriptions to a variety of services. Below, you'll find a list of
 * Use shared lab email accounts to create new accounts. This ensures that the team has continuous access to our paid accounts, licenses, or subscriptions.
 * Any accounts that require a 2-Factor Authentication (2FA) for added security, should follow the procedures here **(coming soon)**. 
 * Store all lab account information (e.g., email, username, password, and other relevant details) in our secure password manager, [NordPass](https://github.com/braingamecenternu/bgcwiki/wiki/Lab-Accounts,-Licenses,-&-Subscriptions#nordpass).
-* Always check for non-profit or academic discounts before purchasing any services or subscriptions to ensure we're getting the best value.  
+* Always check for non-profit or academic discounts before purchasing any services or subscriptions to ensure we're getting the best value. 
+
+# Lab Websites 
+
+We currently have two lab websites: one for UCR and one for Northeastern, both hosted on WordPress. To make changes to the websites, you must have admin permissions. Audrey can provide access to either account, but approval from the PIs is required beforehand. If you notice any issues or updates needed on the website, please report them in our website update Slack channel.
+
+## Northeastern 
+
+Once granted admin permission, you can log in [here](https://bgc.provost.northeastern.edu/wp-login.php?redirect_to=https%3A%2F%2Fbgc.provost.northeastern.edu%2Fwp-admin%2F&reauth=1). 
+
+## UCR 
+
+Once granted admin permission, you can log in [here](https://braingamecenter.ucr.edu/wp-admin/).  
 
 # MetaQuest Development Organization 
 
@@ -52,7 +64,6 @@ We have a shared [shared Qualtrics ](https://qualtrics.northeastern.edu/) at Nor
 
 Our Qualtrics account was set up by admin higher the the NU IT department. For any issues with our account, we should reach out to [Nischal Ravichandran](n.ravichandran@northeastern.edu) and [Harry Hoffman](h.hoffman@northeastern.edu) in most cases, especially if it is related to login issues. However, confirm with Audrey.
 > Note: Per Aaron @ 7/23/24 Staff Meeting 
-
 
 # YouTrack
 
