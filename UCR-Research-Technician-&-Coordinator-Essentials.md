@@ -40,10 +40,10 @@ At minimum, there should be two Wi-Fi Points in the Brain Game Center. The first
 
 1. Unbox the Google Wi-Fi Device. 
 2. FOR PRINTER SETUP ONLY: Connect the wif-fi device to the printer via and ethernet cable. This will allow the printer to be used on the wi-fi signal. 
- * Do this step **BEFORE** powering on the Additional Wi-Fi Point. 
+   * Do this step **BEFORE** powering on the Additional Wi-Fi Point. 
 3. Plug into an outlet, in an area of the room where the google device will be left
- * There should be a [maximum](https://support.google.com/googlenest/answer/7182840?hl=en#zippy=%2Cgoogle-wifi-coverage) of 5 wi-fi points for the network. Anymore, and the connection will be weakened. 
- * [Spacing](https://support.google.com/googlenest/answer/7183150?hl=en#zippy=%2Cplace-a-new-wifi-router-or-add-on-point%2Cwhere-to-set-up-google-wifi-devices%2Cwhere-to-set-up-nest-wifi-devices) is important too. Keep the wi-fi points in separate areas of the room. No more than 2 are necessary to maximize wi-fi connection. 
+   * There should be a [maximum](https://support.google.com/googlenest/answer/7182840?hl=en#zippy=%2Cgoogle-wifi-coverage) of 5 wi-fi points for the network. Anymore, and the connection will be weakened. 
+   * [Spacing](https://support.google.com/googlenest/answer/7183150?hl=en#zippy=%2Cplace-a-new-wifi-router-or-add-on-point%2Cwhere-to-set-up-google-wifi-devices%2Cwhere-to-set-up-nest-wifi-devices) is important too. Keep the wi-fi points in separate areas of the room. No more than 2 are necessary to maximize wi-fi connection. 
 4. Download the Google Home application and sign in with the lab's credentials (Audrey has them stored on Nordpass). 
 5. Go to the ‘Devices’ tab, and select ‘Add’
 6. Select ‘Google Nest or partner device’
@@ -51,30 +51,30 @@ At minimum, there should be two Wi-Fi Points in the Brain Game Center. The first
 8. The application will now search for the First Wi-Fi Point. At this point, it should connect on its own.
 9. Follow the instructions and complete the setup process as the Google Home application navigates you.
 10. Ensure that the device is assigned to the correct location (e.g. 130 General Room, A127 Router, etc.). 
- * If the room you are setting up in is not present, create a new room and assign it.
+   * If the room you are setting up in is not present, create a new room and assign it.
 11. The application will start a connection/speed test. Allow it to finish and ensure that proper speeds are present for downloading and uploading.
 
 ## Troubleshooting
 ### Initial Setup Troubleshooting
 1. If it cannot find a connection point, it will ask “What are you setting up”
- * Select ‘Wi-Fi’ → ‘Nest Wi-Fi Point’
- * Follow it’s instructions and it will begin the search again.
+   * Select ‘Wi-Fi’ → ‘Nest Wi-Fi Point’
+   * Follow it’s instructions and it will begin the search again.
 2. If it prompts you again, this means the initial setup of the pod was unsuccessful
- * Check all connections: Power adapter and ethernet cable
- * Ensure the Google Nest is blinking blue
- * If it is blinking or a solid orange color, refer to ‘Post-Setup Troubleshooting #3’
+   * Check all connections: Power adapter and ethernet cable
+   * Ensure the Google Nest is blinking blue
+   * If it is blinking or a solid orange color, refer to ‘Post-Setup Troubleshooting #3’
 
 ### Post-Setup Troubleshooting
 1. In the event connection has been dropped, or the network is not discoverable:
- * Check that all power cords are properly plugged in
- * Check that the ethernet cable has not been disconnected for the First Wi-Fi Point
+   * Check that all power cords are properly plugged in
+   * Check that the ethernet cable has not been disconnected for the First Wi-Fi Point
 2. If the problem persists, a factory reset of the network may be necessary:
- * Navigate to the Google Home App and click on the Green Wi-Fi icon located in the Favorites Tab
- * Click ‘Network Settings’
- * Click ‘Factory Reset Entire Network’
+   * Navigate to the Google Home App and click on the Green Wi-Fi icon located in the Favorites Tab
+   * Click ‘Network Settings’
+   * Click ‘Factory Reset Entire Network’
 3. In the event that the mesh network has been factory reseted and no longer appears in the Google Home application. 
- * Follow the Instructions for ‘Setting Up the First Wi-Fi Point’
- * Reset the [Additional Wi-Fi Points](https://www.youtube.com/watch?v=_Xrkuk1-I7E).Unplug the wi-fi point and wait 15 seconds.Hold down the button located on the back of the Google Wi-Fi Device
+   * Follow the Instructions for ‘Setting Up the First Wi-Fi Point’
+   * Reset the [Additional Wi-Fi Points](https://www.youtube.com/watch?v=_Xrkuk1-I7E).Unplug the wi-fi point and wait 15 seconds.Hold down the button located on the back of the Google Wi-Fi Device
 Plug in the Power Cord → continue to hold down the button until the device flashes blue.
 Wait 10 minutes for the device to reset. Follow the instructions for ‘Setting Up Additional Wi-Fi Points’
 
