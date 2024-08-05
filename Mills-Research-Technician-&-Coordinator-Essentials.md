@@ -26,8 +26,8 @@ Obtaining a key is necessary to access the lab space at Mills. Requesting a key 
 > Note: NSB keys are universal and open to all labs in the building so only staff members (full-time, part-time, and co-ops) are allowed to possess keys. Unpaid lab-members such as RA’s are not allowed to be in the possession of keys at any point.
 
 ### Key Request Email Template
-<br> Subject: Request for Access Keys to NSB
-<br> Body:
+**Subject**: Request for Access Keys to NSB
+<br> **Body**:
 <br> Hello, 
 <br>
 <br>I hope this message finds you well. My name is **[Your Name]**, and I am a **[Job Title]** at the Brain Game Center & SoundMind Collaboratory, headed by Dr. Seitz and Dr. Jaeggi.
@@ -43,9 +43,7 @@ Obtaining a key is necessary to access the lab space at Mills. Requesting a key 
 <br>Email: **[Your Email]**
 <br>Employee ID: **[Your Employee ID]**
 <br>
-<br>Please let me know if you need any additional information or if there are any further steps I need to take to facilitate this request.
-<br>
-<br>Thank you for your attention to this matter. I look forward to your response.
+<br>Please let me know if you need any additional information or if there are any further steps I need to take to facilitate this request. Thank you for your attention to this matter and I look forward to your response.
 <br>
 <br>Best regards,
 <br>
@@ -55,36 +53,44 @@ Obtaining a key is necessary to access the lab space at Mills. Requesting a key 
 
 
 ## Parking Services
-If you drive to work you are required to have a parking permit. Once you [request a permit](https://grs-reservationserviceesb.lazparking.com/checkout/?l=155882&wk=26ae6aca40714c278c51bda93e0f6a09) it should be ready for pick-up in about an hour. If there are issues using the parking portal go to the [Parking Office](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials#campus-map) for help.
-<br>`Note: The Parking Office is only open M-W from 8am-5pm`
+### Staff Parking
+Mills at Northeastern is a closed campus, requiring all vehicles to display a valid parking permit. To obtain a permit, use the [LAZ Parking portal](https://grs-reservationserviceesb.lazparking.com/checkout/?l=155882&wk=26ae6aca40714c278c51bda93e0f6a09) to submit your request. Once your request is processed, your permit will be ready at the [Parking Office](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials#campus-map) within approximately an hour.
+> Note: The Parking Office is only open M-W from 8am-5pm. Only paid staff members are able to obtain a parking permit. 
+
+### Participant/Visitor Parking
+Coming soon...
+
 ## Printing 
 ### Requirements to Print
-1. Full-Time Staff Member
-2. Workday Location Set to Oakland
-3. NU ID
-4. NU Lab Macbook
+On-campus printing at Mills is limited to the printer in the NSB Faculty Office Copy Room. To access this printer, you must be a Full-Time Staff Member located in Oakland, and have a NU ID and an account on the BGC’s Lab Macbook.
 ### Changing Your Workday Location
-1. Submit an [HR Ticket](https://service.northeastern.edu/hr?id=sc_cat_item&sys_id=9a40577cdbcbd4501aceaf6d1396197b&sysparm_category=d0d3da6fc3022200b599b4ad81d3ae9c), stating your situation clearly and making note that the change is to gain access to the Mills Printer.
-2. After your location has changed, it will take 2-3 days for the change to reflect on NU's Printing server
+If your Workday location is not currently set to Oakland, you will need to submit an HR request to have it changed to Oakland before you are able to print. You can check your current work location by selecting “View Profile” on Workday and checking your location within the “Job Details” section of the page.
+<br>
+<br>To change your location, submit an [HR Ticket](https://service.northeastern.edu/hr?id=sc_cat_item&sys_id=9a40577cdbcbd4501aceaf6d1396197b&sysparm_category=d0d3da6fc3022200b599b4ad81d3ae9c), stating your situation clearly and making note that the change is to gain access to the Mills Printer. After your location has changed, it will take 2-3 days for the change to reflect on NU's Printing servers.
+<br>
+<br>**_HR Ticket Template_**
+<br>
+> Category - Workday
+> <br>Nature of Data Inquiry - 
+> <br>I am writing to request a change in my job location from Boston to Oakland on Workday. Although my current Workday location is set to Boston, I work at a research lab in Oakland at Mills College. This discrepancy prevents me from utilizing the campus facilities properly, specifically the printer.
 ### Creating an NU Lab Macbook Profile
-1. Take the Lab Macbook (located in the lab's office) to the [Prieto Tech Bar](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials#campus-map)
-2. Request help creating your User Profile
-### Where to Print
-NSB Faculty Office --> Copy/Print Room
+The Lab Macbook is a Northeastern University secured laptop, which is only accessible through a NU account. Its main use is to access other NU Secure services, such as secure printing. Prior to printing, you will first need help creating a profile on the Macbook. Take the Lab Macbook (located in the lab's office) to the [Prieto Tech Bar](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials#campus-map), open from 8am-6pm daily, to request help creating a User Profile on the Mac.
 ### How to Print
-1. Log into your NU Lab Macbook account
-2. Save your file as a PDF
-3. Scan your ID to access the black printer
-4. Print the PDF from your Lab Macbook
-5. From the different printers listed, select "Secure Printer" and click Print
-6. On the printer screen, click "Print All Secure Jobs"
-## Mail and Packages
-### Mailing Address
-_Name_ 
-<br>Psychology Department
-<br>5000 MacArthur Blvd.
-<br>Oakland, CA 94613
-### Picking Up Mail
-When your package has arrived and been processed you will receive an email. Head to the [Mail and Copy Center](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials#campus-map) with your Husky Card to retrieve your mail.
+Once you meet all the requirements, you can finally print! Follow the steps below to print: 
+Log into your Lab Macbook account and save any files you want printed as PDFs. 
+Head over to the Copy Room in the NSB Faculty Office area, turn on the black printer, and scan your ID. 
+On your Mac, select “Secure Printer” from the available printers and then select print. 
+On the printer’s screen, select “Print All Secure Jobs”.
 
+
+## Mail and Packages
+### Picking Up Mail
+All mail and packages sent to Mills at Northeastern are sent to the [Mail and Copy Center](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials#campus-map). As an RT, any mail/packages sent to the lab will be sent under your name. When a package has arrived and been processed, you will receive an email from [oaklandcampusmail@northeastern.edu](mailto:oaklandcampusmail@northeastern.edu). Head to the Mail and Copy Center with your Husky Card to retrieve your mail.
+> Note: You are only allowed to pick-up packages that have been addressed to you. You are unable to pick-up packages for others and other RA’s or staff members will be unable to pick-up packages for you.
+### Mailing Address
+Use the template below as your mailing address. Sometimes you may also be asked to input your email and phone number. Use your personal cell and your NU email address.
+>_Name_ 
+> <br>Psychology Department
+> <br>5000 MacArthur Blvd.
+> <br>Oakland, CA 94613
 
