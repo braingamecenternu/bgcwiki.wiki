@@ -7,6 +7,10 @@ The lab has subscriptions to a variety of services. Below, you'll find a list of
 * Store all lab account information (e.g., email, username, password, and other relevant details) in our secure password manager, [NordPass](https://github.com/braingamecenternu/bgcwiki/wiki/Lab-Accounts,-Licenses,-&-Subscriptions#nordpass).
 * Always check for non-profit or academic discounts before purchasing any services or subscriptions to ensure we're getting the best value. 
 
+# Figma 
+
+We have a [professional plan ](https://www.figma.com/professional/) that is free through the educators discount. If you need access to the account credentials, please request from Audrey or the RTs. 
+  
 # Lab Websites 
 
 We currently have two lab websites: one for UCR and one for Northeastern, both hosted on WordPress. To make changes to the websites, you must have admin permissions. Audrey can provide access to either account, but approval from the PIs is required beforehand. If you notice any issues or updates needed on the website, please report them in our website update Slack channel.
