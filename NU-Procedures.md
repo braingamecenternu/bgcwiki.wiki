@@ -1,4 +1,4 @@
-### Requesting NIH eraCommons Account
+# Requesting NIH eraCommons Account
 
 Personnel who are being paid through an NIH grant for at least one month must have an NIH eRA Commons account. To request an account, please follow the steps below:
 
