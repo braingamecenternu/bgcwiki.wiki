@@ -1,12 +1,30 @@
 # Purchasing
 
-## Claiming Tax Exempt Status
+Northeastern faculty and staff sometimes must buy goods or services for work-related purposes. Northeastern’s preferred channel for purchasing goods or services is the online portal [myMarketplace](https://docs.google.com/document/d/1uxZLG8tg1swl1ko20nAGXzXmcTlffsBkw0fw46DHPZQ/edit#heading=h.iueupy1breqe). 
+
+If you can’t make a purchase in myMarketplace, you must use a requisition (for purchases greater than $5,000) or an [AMEX card](https://docs.google.com/document/d/1uxZLG8tg1swl1ko20nAGXzXmcTlffsBkw0fw46DHPZQ/edit#heading=h.ojlsxzk0qj0f). 
+
+Another payment tool, Direct Pay, is an option of last resort for purchases less than $5,000. Keep reading [here](https://finance.northeastern.edu/tasks/buy-pay-for-goods-or-services/buy-pay-for-goods-or-services/) to determine which purchasing method is best for you.
+
+## myMarketplace
+### Request Access to myMarketplace
+
+myMarketplace is Northeastern's preferred purchasing platform. You can learn more about Marketplace here: https://finance.northeastern.edu/tools/mymarketplace/access
+
+Go to: https://northeastern.onk2.com/Runtime/Runtime/Form/myMarketplace.Dashboard/
+Select: New Access - Full Time Faculty/Staff.
+Mailing Address is ALWAYS: ISEC Room 129. 
+Items will be delivered to ISEC Mailroom. Joe (delivery man) will deliver the item to Virginia → to us.
+Shipping: Boston Main Campus (default).
+
+## Tax Exempt Status
 
 Northeastern university is exempt from sales tax for the state of Massachusetts. Additionally, NU is sales tax 
 exempt for certain other states. If the state is not listed on the below linked website, then Northeastern is not sales tax exempt for that state. See here for [state tax exemption forms](https://finance.northeastern.edu/forms/#how-do-i-buypay-for-goods-or-services_tax-exemption-forms).
 
 To receive tax exempt status, vendors typically require, the [Northeastern Tax Exempt Determination Letters](https://finance.northeastern.edu/wp-content/uploads/Northeastern-Tax-Exempt-Determination-Letters.pdf) and the status specific forms. For example, Massachusetts requires: [ST-2 Form (Massachusetts)](https://finance.northeastern.edu/wp-content/uploads/ST-2-Form.jpg) and [ST-5 Form (Massachusetts)](https://finance.northeastern.edu/wp-content/uploads/st5_signed_040821.pdf).
  
+
 # Shipping & Receiving 
 ## Shipping Packages out of NU
 We can ship packages through the mailroom in the Renaissance Park Building using USPS or UPS. Please follow these steps:
