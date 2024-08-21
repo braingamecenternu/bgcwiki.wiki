@@ -1,3 +1,27 @@
+# Lab Directions
+Although Mills is a small campus, it can be hard to navigate due to the trees and spread out buildings. Below are directions to find our lab.
+<br> <img width="500" alt="Mills Lab Directions" src="https://github.com/user-attachments/assets/a65c78d7-3aab-4bb3-afed-c91b67f5b149">
+<br> 
+<br>Enter through the main entrance and pass through the security gate. Go straight down Richards Rd. and take a left of Kappiolani. Make a right on Post Rd. and park in one of the designated parking areas (marked w/ a P on the map). Enter NSB (circled on the map).
+<br>
+<br>Once in NSB, walk to the end of the building and turn right. Walk to the end of the hallway, and you will be led into an outdoor courtyard. Turn left and walk till the end of the courtyard and take the steps to your right down to the basement level. Our lab is in room 149, 150, and 151 in the basement.
+
+# Lab Space
+The Mills Brain Game Center comprises 3 rooms: 149, 150, and 151.
+<br><img width="350" alt="Mills Hall" src="https://github.com/user-attachments/assets/f294b66c-951b-4a0b-afd7-63410d6649bd">
+## Office: 149
+The office space serves as a dedicated work area for staff and research assistants throughout the day. It is also the designated location for participant check-ins and check-outs. All lab materials (technology, cleaning supplies, batteries, office supplies etc.) other than materials that need to be kept in another room for a specific study are stored here.
+<br><img width="300" alt="Room 149 #1" src="https://github.com/user-attachments/assets/0cfd78fd-16e4-4dd9-93ac-556a9204e079">
+<img width="400" alt="Room 149 #2" src="https://github.com/user-attachments/assets/3df73ec9-1c93-4a51-9f06-c92baaefb350">
+## MNRead and Training Room: 150
+Room 150 is designated for administering PL Fest assessments, including MNRead, Eye Chart tests, and other tasks that don't require a controlled environment, such as Recollect, BGC Science, and surveys. Future studies such as WIRCS may also make use of the training room. Study materials related to these activities, like MNRead charts, eye charts, styluses, and pens, are stored in the file organizer by the window.
+<br><img width="300" alt="Room 150 #1" src="https://github.com/user-attachments/assets/bfa62f15-399b-4c19-ae0e-c5302745bb38">
+<img width="300" alt="Room 150 #2" src="https://github.com/user-attachments/assets/3f58a6a0-7f4a-44fa-ba86-108a2f440f32">
+## PLFest Stations: 151
+Room 151 has no windows or external light, and as such it is currently used as a PLFest training room. There are a total of 3 stations with puck lights on the wall to the right of the door. Each station has its own iPad, headphones, and keyboard. Any materials and technology in Room 151 should stay at their appropriate station at all times.
+<br><img width="300" alt="Screenshot 2024-08-21 at 3 34 24 PM" src="https://github.com/user-attachments/assets/5a60ef2a-9041-4ae8-9d0e-05f7a38b6abc">
+
+
 
 # Campus Map
 <img width="500" alt="Screenshot 2024-07-18 at 2 25 08 PM" src="https://github.com/user-attachments/assets/98387cbe-3cc6-4086-9593-c66c30ab16aa">
@@ -94,3 +118,8 @@ Use the template below as your mailing address. Sometimes you may also be asked 
 > <br>5000 MacArthur Blvd.
 > <br>Oakland, CA 94613
 
+
+##Husky Card Services
+An NU ID, also known as a Husky Card, is required for accesing most on-campus services including printing, package pick-up, and entering certain buildings after they have been locked for the day. Given its importance, obtaining your Husky Card should be one of your top priorities as a member of the NU Mills team. 
+###How to Get Your Husky Card
+To obtain your Husky Card, visit Husky Card Services in [Sage Hall](https://docs.google.com/document/d/1lIjdy27vqLsfTXugFhvFnQnvDeH9C48EgWNtmO6xuUo/edit?usp=sharing). You will need your Employee ID, which can be found in your profile on Workday profile under “Employee ID”. Be prepared to have your picture taken, as you ID will be printed on the spot within a few minutes.
