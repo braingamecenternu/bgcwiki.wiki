@@ -1,3 +1,11 @@
+# Lab Space
+
+## Hurtig
+
+### Requesting Keys
+
+Lab space keys can be requested by the Hurtig lab manager, Max Tang, by emailing [Andres Jorge Sanz Guillen](a.sanzguillen@northeastern.edu). 
+ 
 # Purchasing
 
 Northeastern faculty and staff sometimes must buy goods or services for work-related purposes. Northeastern’s preferred channel for purchasing goods or services is the online portal [myMarketplace](https://docs.google.com/document/d/1uxZLG8tg1swl1ko20nAGXzXmcTlffsBkw0fw46DHPZQ/edit#heading=h.iueupy1breqe). 
