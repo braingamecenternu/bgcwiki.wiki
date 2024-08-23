@@ -12,3 +12,4 @@ To add an article, first select “Posts” from the left column of your [dashbo
 <br>5. **Featured Image:** Save an image from the article, select “Set Featured Image”, drag your image into the Media Library, select it, and press “Set Featured Image”. If the article doesn’t have a picture, find a relevant image online instead.
 <br>
 <br>Once done, click “Publish” in the top right corner. Head to the website’s home page and double check that your article has uploaded and is working properly.
+<br> [![Tutorial](https://img.youtube.com/vi/vcl-Sj2vq1s/0.jpg)](https://www.youtube.com/watch?v=vcl-Sj2vq1s)
