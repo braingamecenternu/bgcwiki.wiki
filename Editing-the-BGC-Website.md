@@ -2,9 +2,9 @@ The Northeastern BGC [website](https://bgc.provost.northeastern.edu/) is managed
 
 # Choosing a Page to Edit
 To navigate to the page you want to edit, first open to your [dashboard](https://bgc.provost.northeastern.edu/wp-admin/) and select “Pages” from the column on the left. Next, locate the page you wish to edit and click 'Edit With Divi Builder’.
+> Note: Always click Save before exiting the webpage editor or your changes will be lost.
 
 # General Page Elements
-> Note: Always click Save before exiting the editor or your changes will be lost.
 ## Rows
 Rows are what decide the layout of a page or a section of a page. To create a row, hover over the screen till you find a green plus symbol and then click it. A variety of options will appear, and select the layout you want.
 <br>
