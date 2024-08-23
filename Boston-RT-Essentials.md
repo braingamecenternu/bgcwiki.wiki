@@ -1,3 +1,7 @@
+# Events 
+
+* [Showcase of Opportunities for Undergraduate Research and Creative Endeavor (Source)](http://undergraduate.northeastern.edu/research/news/source2024/) typically takes place early in the Fall semester. 
+
 # Lab Space
 
 ## Hurtig
