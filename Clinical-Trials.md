@@ -1,3 +1,5 @@
+# BGC Registered Clinical Trials
+
 We have a number of clinical registrations that are currently in data collection or completed. Below are the links to the registrations: 
 
 ## Auditory Training 
@@ -16,3 +18,7 @@ We have a number of clinical registrations that are currently in data collection
 
 * [Factors in Learning and Plasticity: Healthy Vision (FLAP)](https://clinicaltrials.gov/study/NCT05439759?locStr=Riverside,%20CA&country=United%20States&state=California&city=Riverside&aggFilters=status:not%20rec&intr=vision&rank=1)
 * [Moderators and Mediators of Perceptual Training (PL Fest)](https://clinicaltrials.gov/study/NCT05894967?term=NCT05894967&rank=1)
+
+# Obtaining Clinicaltrial.gov PRS Account at Northeastern 
+
+ClinicalTrials.gov Protocol Registration and Results System (PRS) accounts are necessary for registering clinical trials. To request an account, please contact [Madison Leary ](mailto:m.leary@northeastern.edu) with a cc to [Curtis Van Slyck](mailto:c.vanslyck@northeastern.edu).
