@@ -5,6 +5,7 @@ To navigate to the page you want to edit, first open to your [dashboard](https:/
 > Note: Always click Save before exiting the webpage editor or your changes will be lost.
 
 # General Page Elements
+<br> [![Tutorial](https://img.youtube.com/vi/qAZcGzGeAsE/0.jpg)](https://www.youtube.com/watch?v=qAZcGzGeAsE)
 ## Rows
 Rows are what decide the layout of a page or a section of a page. To create a row, hover over the screen till you find a green plus symbol and then click it. A variety of options will appear, and select the layout you want.
 <br>
@@ -14,12 +15,14 @@ Modules are subsections within rows where you can add different content, media, 
 
 # Types of Modules
 ## Text
+<br> [![Tutorial](https://img.youtube.com/vi/YOLfLZHvQW8/0.jpg)](https://www.youtube.com/watch?v=YOLfLZHvQW8)
 ### Adding a New Text Box
 To add a new text box, hover over the screen till you see a gray plus sign. Click the plus to create a new module. From the search bar, type in “Text” and scroll to the bottom to select the Text module option. A Text Box should appear on the screen.
 > Note: Text boxes may appear in different parts of the screen at different sizes depending on formatting of a “Row”. If you wish for the text box to appear differently, first change the Row’s layout. 
 ### Editing Text
 Text can be edited by clicking on the contents of the text box and adding in text, but this can lead to issues with formatting. Instead, to ensure proper and consistent formatting, hover of the text box till you see a gray bar appear and click on the Gear symbol. This will open to a text box that allows for more formatting options. From here, add/adjust any content and click the green check to accept changes.
 ## Images
+<br> [![Tutorial](https://img.youtube.com/vi/wITa8OwHFI/0.jpg)](https://www.youtube.com/watch?v=wITa8OwHFI)
 ### Adding Images
 To add an image, find and click on the gray circle in an empty row. Search and select “Image”. Click on the gray landscape, drag your photo into the Media Library, select your photo, and click Upload an Image.
 > Note: If you are trying to match the size of an image to others, you will have to resize the image’s dimensions (in pixels) to match the existing image. Image size cannot be changed within the website editor, so you will need to adjust this prior to upload.
@@ -28,6 +31,7 @@ Create an image border or round edges by selecting the module’s Gear icon and 
 <br>
 <br>To crop the image down into a perfect circle, you will need to do a few extra steps. Your image should first be cropped to a perfect square. This can be done using [this website](https://imageresizer.com/crop-image). Once your image is a square, add the image onto the website. In the “Rounded Corners” section, change all for corners to 100%. Double check that it is a percentage, not a pixel count. Then press the check mark and check your changes.
 ## Accordions
+<br> [![Tutorial](https://img.youtube.com/vi/tsnFQkxfWxo/0.jpg)](https://www.youtube.com/watch?v=tsnFQkxfWxo)
 The Accordion module is used on our Publications page and allows you to separate boxes of text into small sections which can be expanded once clicked. To create a new accordion, click the gray plus and search for “Accordion”. From the gray bar, click the gear icon and add a new accordion item w/ relevant info.
 ### Editing Accordion Items
 To edit an item within an accordion, select that item’s gear icon within the main module’s settings. From here you can edit the design and content of a singular accordion item.
