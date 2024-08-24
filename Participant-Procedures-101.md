@@ -18,3 +18,6 @@ Thank you once again for your participation.
 
 # Recruitment Databases
 Really important info about different recruitment databases we have used now and in the past. 
+
+# Working with challenging participants 
+coming soon from vy :) 
