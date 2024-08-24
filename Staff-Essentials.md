@@ -9,4 +9,11 @@
 - what to expect during the goal meeting / what to come prepared with 
 
 ## Mid-Cycle Check in
+- coming soon :) 
 ## Performance Evaluation 
+- coming soon :) 
+
+# Professional Development 
+- we support this for staff (from courses, conferences, certificates, and much more!)
+- process for requesting  
+- opportunities through NU - tuition stuff/ learning through workday
