@@ -1,4 +1,4 @@
-# BGC Registered Clinical Trials
+# Registered Clinical Trials
 
 We have a number of clinical registrations that are currently in data collection or completed. Below are the links to the registrations: 
 
@@ -22,3 +22,5 @@ We have a number of clinical registrations that are currently in data collection
 # Obtaining Clinicaltrial.gov PRS Account at Northeastern 
 
 ClinicalTrials.gov Protocol Registration and Results System (PRS) accounts are necessary for registering clinical trials. To request an account, please contact [Madison Leary ](mailto:m.leary@northeastern.edu) with a cc to [Curtis Van Slyck](mailto:c.vanslyck@northeastern.edu).
+
+# Research Performance Progress Report (RPPR) 
