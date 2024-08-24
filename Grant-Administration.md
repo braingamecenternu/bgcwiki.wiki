@@ -8,7 +8,7 @@ You may use this [template](https://docs.google.com/document/d/16g3W3cnzn-hFCsgS
 
 If you come across valuable insights regarding what should be included in a specific section or find any helpful resources, please incorporate them into the template so that other team members can benefit.
 
-Once your draft is complete, Aaron and Susanne will review it and provide the necessary approvals for posting the registration on clinicaltrials.gov. Please remember that clinical trials must be registered within 30 days of enrolling the first participant.
+Once your draft is complete, Aaron and Susanne will review it and provide the necessary approvals for posting the registration on clinicaltrials.gov. Please remember that clinical trials must be registered within 30 days of enrolling the first participant. You will need a PRS account to be created for you before you can register the trial. See [these](https://github.com/braingamecenternu/bgcwiki/wiki/Grant-Administration#obtaining-clinicaltrialgov-prs-account-at-northeastern) sections for instructions on how to obtain a PRS account. 
 
 ## Registered Clinical Trials
 
