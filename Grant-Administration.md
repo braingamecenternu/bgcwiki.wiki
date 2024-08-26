@@ -4,7 +4,7 @@
 
 Our approach to drafting clinical trial registrations involves a research technician, graduate student, and/or postdoctoral researcher taking the initial step in preparing the registration. When drafting the clinical trial registration, make sure you have access to the relevant grant and IRB application that pertains to the trial.
 
-You may use this [template](https://docs.google.com/document/d/16g3W3cnzn-hFCsgSV7QPXdmpGPRjqq8o/edit?usp=sharing&ouid=117426374589274713264&rtpof=true&sd=true) as a guide for your draft. However, it's essential to check the registration site for any updates, such as new sections being added or existing ones being removed. If you notice any changes, promptly update the template to reflect them.
+You may use this [template](https://docs.google.com/document/d/16g3W3cnzn-hFCsgSV7QPXdmpGPRjqq8o/edit?usp=sharing&ouid=117426374589274713264&rtpof=true&sd=true) as a guide for your draft. However, it's essential to check the registration site for any updates, such as new sections being added or existing ones being removed. If you notice any changes, promptly update the template with track changes to reflect them.
 
 If you come across valuable insights regarding what should be included in a specific section or find any helpful resources, please incorporate them into the template so that other team members can benefit.
 
