@@ -7,6 +7,11 @@ The lab has subscriptions to a variety of services. Below, you'll find a list of
 * Store all lab account information (e.g., email, username, password, and other relevant details) in our secure password manager, [NordPass](https://github.com/braingamecenternu/bgcwiki/wiki/Lab-Accounts,-Licenses,-&-Subscriptions#nordpass).
 * Always check for non-profit or academic discounts before purchasing any services or subscriptions to ensure we're getting the best value. 
 
+# Apple Developer
+
+As of 8/26/24, we have an Apple Developer account hosted by UCR with the following apps: BGC Science, P.A.R.T., and Recollect the Study. This account is needed to push builds to TestFlight and the App Store. 
+
+Michael Kennedy (michael.kennedy@ucr.edu) is the Admin Account Holder. He can assist with various requirements, such as accepting updated agreements mandated by Apple, providing the necessary iOS distribution certificates, and other admin related tasks.
 # Figma 
 
 We have a [professional plan ](https://www.figma.com/professional/) that is free through the educators discount. If you need access to the account credentials, please request from Audrey or the RTs. 
