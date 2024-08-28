@@ -38,8 +38,8 @@ Create an image border or round edges by selecting the module’s Gear icon and 
 <br>To crop the image down into a perfect circle, you will need to do a few extra steps. Your image should first be cropped to a perfect square. This can be done using [this website](https://imageresizer.com/crop-image). Once your image is a square, add the image onto the website. In the “Rounded Corners” section, change all for corners to 100%. Double check that it is a percentage, not a pixel count. Then press the check mark and check your changes.
 
 ## Accordions
-<br> [![Tutorial](https://github.com/user-attachments/assets/384ba05c-9a2b-4123-8695-26d4c25b4597)](https://www.youtube.com/watch?v=tsnFQkxfWxo)
-The Accordion module is used on our Publications page and allows you to separate boxes of text into small sections which can be expanded once clicked. To create a new accordion, click the gray plus and search for “Accordion”. From the gray bar, click the gear icon and add a new accordion item w/ relevant info.
+[![Tutorial](https://github.com/user-attachments/assets/384ba05c-9a2b-4123-8695-26d4c25b4597)](https://www.youtube.com/watch?v=tsnFQkxfWxo)
+<br> The Accordion module is used on our Publications page and allows you to separate boxes of text into small sections which can be expanded once clicked. To create a new accordion, click the gray plus and search for “Accordion”. From the gray bar, click the gear icon and add a new accordion item w/ relevant info.
 
 ### Editing Accordion Items
 To edit an item within an accordion, select that item’s gear icon within the main module’s settings. From here you can edit the design and content of a singular accordion item.
