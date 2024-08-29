@@ -102,6 +102,7 @@ At minimum, there should be two Wi-Fi Points in the Brain Game Center. The first
 Plug in the Power Cord → continue to hold down the button until the device flashes blue.
 Wait 10 minutes for the device to reset. Follow the instructions for ‘Setting Up Additional Wi-Fi Points’
 
-
-
- 
+# Participant Parking Permits
+Participants who require a parking permit are allowed to park in the “Psychology Client” parking spots at the front of Lot 6. Parking permits are given to participants when they enter the lab, and should be returned to their appropriate location once their session is done for the day. Participant parking permits are limited, and should not be offered to participants unless they have no other mode of transportation.
+## Requesting Another Participant Parking Permit
+The BGC currently has one permit in Olmsted and one in the Psychology lab. If more permits are needed, they can be requested at the Psychology office. Inform whoever is at the front desk that you are a staff member at the Brain Game Center (Seitz Lab) in Olmsted and the lab needs another Psychology Client parking for our participants. They will take note of your name and hand you a laminated parking permit.
