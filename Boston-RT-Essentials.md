@@ -1,6 +1,8 @@
 # Events 
 
-* [Showcase of Opportunities for Undergraduate Research and Creative Endeavor (Source)](http://undergraduate.northeastern.edu/research/news/source2024/) typically takes place early in the Fall semester. 
+* CAMD Co-Op Expo typically takes place early each semester. It is highly encouraged that our current co-op students attend, so attendees can hear directly from their peers.
+* [Showcase of Opportunities for Undergraduate Research and Creative Endeavor (Source)](http://undergraduate.northeastern.edu/research/news/source2024/) typically takes place early in the Fall semester.
+ 
 
 # Lab Space
 
