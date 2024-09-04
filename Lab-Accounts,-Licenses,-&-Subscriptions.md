@@ -74,6 +74,10 @@ We have a shared [shared Qualtrics ](https://qualtrics.northeastern.edu/) at Nor
 Our Qualtrics account was set up by admin higher the the NU IT department. For any issues with our account, we should reach out to [Nischal Ravichandran](n.ravichandran@northeastern.edu) and [Harry Hoffman](h.hoffman@northeastern.edu) in most cases, especially if it is related to login issues. However, confirm with Audrey.
 > Note: Per Aaron @ 7/23/24 Staff Meeting 
 
+# Scistarter 
+
+[Scistarter](https://scistarter.org) is a citizen science participant recruitment platform that we used for our ORT2 study. We have a shared account with the ucr lab email. For access to this account, please contact Audrey. 
+
 # YouTrack
 
 [YouTrack](https://bgc.youtrack.cloud/hub/auth/login?response_type=token&client_id=5a8efb7d-7d2a-406c-a04c-446a63c9c0e0&redirect_uri=https:%2F%2Fbgc.youtrack.cloud%2Foauth%3Fv2&scope=5a8efb7d-7d2a-406c-a04c-446a63c9c0e0%20Upsource%20TeamCity%20YouTrack%2520Slack%2520Integration%200-0-0-0-0&state=d817376b-044b-427b-98e8-9afc6a7ac003) is used by our programmers and software testers as a ticketing system to manage programming assignments, track bugs, and oversee software testing. All programmers should have access to YouTrack. However, access for testing purposes should be restricted to senior staff. Undergraduate research assistants are generally not granted access, with the exception of ARCs who are extensively involved in testing. 
