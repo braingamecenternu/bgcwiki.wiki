@@ -9,4 +9,4 @@ Here is an example of the email addresses:
 
 # Free Printing
 
-For general information about campus printing, please refer to this link. As a graduate student, you are allocated $120 of free printing credit each semester. To print documents, upload them through the designated [site](https://papercut.northeastern.edu/user). You can then collect your print job at any PaperCut print station across campus.
+For general information about campus printing, please refer to this [link](https://coe.northeastern.edu/computer/general-resources/printing/). As a graduate student, you are allocated $120 of free printing credit each semester. To print documents, upload them through the designated [site](https://papercut.northeastern.edu/user). You can then collect your print job at any PaperCut print station across campus.
