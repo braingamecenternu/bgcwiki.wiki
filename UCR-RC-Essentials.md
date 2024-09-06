@@ -106,3 +106,14 @@ Wait 10 minutes for the device to reset. Follow the instructions for ‘Setting 
 Participants who require a parking permit are allowed to park in the “Psychology Client” parking spots at the front of Lot 6. Parking permits are given to participants when they enter the lab, and should be returned to their appropriate location once their session is done for the day. Participant parking permits are limited, and should not be offered to participants unless they have no other mode of transportation.
 ## Requesting Another Participant Parking Permit
 The BGC currently has one permit in Olmsted and one in the Psychology lab. If more permits are needed, they can be requested at the Psychology office. Inform whoever is at the front desk that you are a staff member at the Brain Game Center (Seitz Lab) in Olmsted and the lab needs another Psychology Client parking for our participants. They will take note of your name and hand you a laminated parking permit.
+
+# Slack Workflows
+Slack workflows enable users to automate routine tasks within a Slack workspace, streamlining communication and productivity. With workflows, you can set up processes like sending reminders, adding new members to channels, or collecting information using forms, all without leaving Slack. These automations simplify everyday tasks, allowing teams to focus on more important work.
+## Accessing Workflows
+To access workflows you have created or been given access to, start by clicking your workspace’s title in the top left corner of your slack. From the dropdown menu, select “Tools & settings”, and then click “Workflow Builder”.
+<br> 
+<img width="300" alt="Screenshot 2024-09-06 at 10 38 35 AM" src="https://github.com/user-attachments/assets/b4e921c1-f5bd-4099-95d9-8c26fe747847">
+## Managing Workflow Permissions
+Users can be given viewing and managing permissions on Workflows you have created. To give permissions, click on a workflow and select “Edit”. In the pop-up window, select the 3 dots in the top right corner, and select “Settings”. From here, you can edit your workflow managers.
+## (Un)Publishing Workflows
+When a workflow is published it will perform its intended task whenever triggered. Some workflows don’t need to be run all the time, in which case you may need to re-publish them when needed. If you would like to use an inactive workflow, click on the workflow, select “Edit”, and click “Publish” on the top of the pop-up window. To unpublish a workflow, click the three dots on the pop-up window and select “Unpublish Workflow” from the dropdown.
