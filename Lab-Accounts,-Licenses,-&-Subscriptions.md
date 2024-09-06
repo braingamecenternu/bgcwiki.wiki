@@ -136,6 +136,12 @@ JetBrains is one of the vendors with whom Northeastern University doesn't approv
 
 2. You can find the Request ID and status of your request listed in the table.
 
+# Psylink
+Psylink is a participant recruitment portal used by Northeastern students in Boston and Oakland. Many lower division courses require students to earn a certain amount of credits through Psylink studies, but studies with monetary compensation are also available. Psylink takes care of most aspects of the recruitment process, from finding participants to scheduling sessions and awarding compensation.
+## Creating a Researcher Account
+To use Psylink for participant recruitment, you will need a researcher account. Request a researcher account through [this form](https://forms.office.com/Pages/ResponsePage.aspx?id=gcLuqKOqrk2sm5o5i5IV55yRedJ5u1VFr8VP1SLSbPBUMlY3NjY5RzlRRDhTMVFNNUJWSU1QNUFNRiQlQCN0PWcu). Your account should be approved within a week but if not reach out to Allison Baker ([a.baker@northeastern.edu](mailto:a.baker@northeastern.edu)) to follow up on your account request. Once you have received your Psylink account, you can log in to Psylink [here](https://nu-psylink.sona-systems.com/Default.aspx?ReturnUrl=%2f).
+
+
 
 
 
