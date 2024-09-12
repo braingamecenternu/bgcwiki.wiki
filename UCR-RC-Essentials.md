@@ -51,7 +51,7 @@ The Grade Report includes essential student information such as ID, units, PSYC/
 
 If Aaron has already reached out requesting grades for the quarter, reply all to that email (cc audrey if she’s not included; [a.carrillo@northeastern.edu](mailto:a.carrillo@northeastern.edu)) with the body portion of the template below. If Aaron has NOT reached out, email him from your own work email using the following template:
 
-`To: [a.seitz@northeastern.edu](mailto:a.seitz@northeastern.edu)
+To: [a.seitz@northeastern.edu](mailto:a.seitz@northeastern.edu)
 CC: [a.carrillo@northeastern.edu](mailto:a.carrillo@northeastern.edu) 
 
 Subject Line: Quarter Year Grades
@@ -70,7 +70,9 @@ UCR Brain Game Center
 University of California, Riverside
 https://braingamecenter.ucr.edu/ 
 
-(your own signature works fine up here as well)`
+(your own signature works fine up here as well)
+
+Keep an eye on your email in case there is a need for any revisions, otherwise, you’re all done! 
 
 # Shipping and Receiving 
 ## Shipping Packages out of UCR
