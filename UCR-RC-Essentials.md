@@ -23,14 +23,12 @@ For a video walkthrough, please watch the following video: https://drive.google.
 
 The Grade Report includes essential student information such as ID, units, PSYC/CBNS registration, and grading options (letter grade or S/NC), along with their final grades. Once completed, the report is emailed to Professor Aaron Seitz for submission. Please follow the instructions below to prepare the Grade Report for your quarter:
  
-Go to the Grade Folder on the research drive
-* My Drive > Coordinators > Assistant Research Coordinator > Research Assistants > Unit Enrollment > Grades
-
-Create a copy of the GradeReport_Template and rename your copy to GradeReport_QuarterYear (e.g., GradeReport_Summer2024)
-Go to the Enrollment Inquiry folder
-* This folder is located inside the Unit Enrollment folder (one folder back from Grades, see path above)
-
-Select the quarter folder you want to submit grades for. 
+1. Go to the Grade Folder on the research drive
+   * My Drive > Coordinators > Assistant Research Coordinator > Research Assistants > Unit Enrollment > Grades
+2. Create a copy of the GradeReport_Template and rename your copy to GradeReport_QuarterYear (e.g., GradeReport_Summer2024)
+3. Go to the Enrollment Inquiry folder
+   * This folder is located inside the Unit Enrollment folder (one folder back from Grades, see path above)
+4. Select the quarter folder you want to submit grades for. 
 
 
 # Shipping and Receiving 
