@@ -2,7 +2,7 @@
 
 Students working in the lab can register for units either at the beginning of the quarter or at the end of the previous quarter. Unit limits are determined by probationary status: probationary students can enroll in 1 unit, while others may enroll in up to 4 units. Enrollment options include choosing a letter grade or S/NC grading, and this can be done through CHASS or CBNS.
 
-The Grade Report serves as a comprehensive record of lab students’ information and their unit-related requests, which is essential for submitting grades. Although grades are usually submitted during the week after Finals Week, it's preferable to finalize the Grade Report by the Friday of Finals Week. For more detailed information on your quarter’s finals week and grade availability dates, please refer to the academic calendar linked here. 
+The Grade Report serves as a comprehensive record of lab students’ information and their unit-related requests, which is essential for submitting grades. Although grades are usually submitted during the week after Finals Week, it's preferable to finalize the Grade Report by the Friday of Finals Week. For more detailed information on your quarter’s finals week and grade availability dates, please refer to the academic calendar linked [here](https://registrar.ucr.edu/calendar#finals-and-grades). 
 
 For students who will receive a grade, please refer to RAs overall percentage on the attendance tracker sheet. Their percentage will determine their grade based on the rubric below. The rubric is based on the current syllabus (Summer 2024). Please update if the current syllabus reflects differently. 
 
@@ -17,7 +17,7 @@ S/NC
 * S   = >70%
 * NC = <70% 
 
-For a video walkthrough, please watch the following video: https://drive.google.com/file/d/1RaIAiEerTN8lQFALWF_EG1i5_C1kupMg/view?usp=sharing
+For a video walkthrough, please watch the following [video](https://drive.google.com/file/d/1RaIAiEerTN8lQFALWF_EG1i5_C1kupMg/view?usp=sharing).
 
 ## Creating the Grade Report
 
