@@ -30,6 +30,15 @@ The Grade Report includes essential student information such as ID, units, PSYC/
    * This folder is located inside the Unit Enrollment folder (one folder back from Grades, see path above)
 4. Select the quarter folder you want to submit grades for. 
 
+## Completing the GradeReport
+
+1. Open the enrollment form for that quarter which should be filled out. 
+2. Copy the names from both PSYC and CBNS tabs from the enrollment sheet and paste them into your new GradeReport sheet as shown in the video (Timestamp 0:49).
+   * By creating an extra column left of column A on the GradeReport sheet, you can use the split function to separate everyone’s first and last name.
+   * Enter this formula underneath the first name column (now column B) `=split(A2, “ “) `
+   * Copy and special paste the values of the first and last names in the same cells they are in to leave the values and remove the formulas. 
+   * If there is any RA with more than one last or first name, add that name into the appropriate cell. 
+
 
 # Shipping and Receiving 
 ## Shipping Packages out of UCR
