@@ -10,7 +10,7 @@
 
 ### Requesting Keys
 
-Lab space keys can be requested by the Hurtig lab manager, Max Tang, by emailing [Andres Jorge Sanz Guillen](a.sanzguillen@northeastern.edu). Please provide Max with your NUID for the request.
+Lab space keys can be requested by the Hurtig lab manager, Max Tang, by emailing [Andres Jorge Sanz Guillen](a.sanzguillen@northeastern.edu). Please provide Max with your NUID for the request. The keys can be picked up from Andres at Richards Hall 135A.
  
 # Purchasing
 
