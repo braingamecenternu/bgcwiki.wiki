@@ -1,6 +1,35 @@
 # RA Grades 
 
-put your grade info here Diego :)
+Students working in the lab can register for units either at the beginning of the quarter or at the end of the previous quarter. Unit limits are determined by probationary status: probationary students can enroll in 1 unit, while others may enroll in up to 4 units. Enrollment options include choosing a letter grade or S/NC grading, and this can be done through CHASS or CBNS.
+
+The Grade Report serves as a comprehensive record of lab students’ information and their unit-related requests, which is essential for submitting grades. Although grades are usually submitted during the week after Finals Week, it's preferable to finalize the Grade Report by the Friday of Finals Week. For more detailed information on your quarter’s finals week and grade availability dates, please refer to the academic calendar linked here. 
+
+For students who will receive a grade, please refer to RAs overall percentage on the attendance tracker sheet. Their percentage will determine their grade based on the rubric below. The rubric is based on the current syllabus (Summer 2024). Please update if the current syllabus reflects differently. 
+
+Letter Grade 
+* A > 90%
+* B > 80%
+* C > 70%
+* D > 60%
+* F < 60%
+
+S/NC
+* S   = >70%
+* NC = <70% 
+
+For a video walkthrough, please watch the following video: https://drive.google.com/file/d/1RaIAiEerTN8lQFALWF_EG1i5_C1kupMg/view?usp=sharing
+
+## Creating the Grade Report
+
+The Grade Report includes essential student information such as ID, units, PSYC/CBNS registration, and grading options (letter grade or S/NC), along with their final grades. Once completed, the report is emailed to Professor Aaron Seitz for submission. Please follow the instructions below to prepare the Grade Report for your quarter:
+ 
+Go to the Grade Folder on the research drive
+1. My Drive > Coordinators > Assistant Research Coordinator > Research Assistants > Unit Enrollment > Grades
+> Create a copy of the GradeReport_Template and rename your copy to GradeReport_QuarterYear (e.g., GradeReport_Summer2024)
+2. Go to the Enrollment Inquiry folder
+> This folder is located inside the Unit Enrollment folder (one folder back from Grades, see path above)
+3. Select the quarter folder you want to submit grades for. 
+
 
 # Shipping and Receiving 
 ## Shipping Packages out of UCR
