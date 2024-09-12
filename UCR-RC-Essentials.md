@@ -35,10 +35,42 @@ The Grade Report includes essential student information such as ID, units, PSYC/
 1. Open the enrollment form for that quarter which should be filled out. 
 2. Copy the names from both PSYC and CBNS tabs from the enrollment sheet and paste them into your new GradeReport sheet as shown in the video (Timestamp 0:49).
    * By creating an extra column left of column A on the GradeReport sheet, you can use the split function to separate everyone’s first and last name.
-   * Enter this formula underneath the first name column (now column B) `=split(A2, “ “) `
+   * Enter this formula underneath the first name column (now column B) `=split(A2, “ “)`
    * Copy and special paste the values of the first and last names in the same cells they are in to leave the values and remove the formulas. 
    * If there is any RA with more than one last or first name, add that name into the appropriate cell. 
+3. Enter the rest of the information listed on the report: 
+   * Student ID, units, grading basis, PSYC 097/197 or CBNS 197, Supervisor (Audrey Carrillo), 
+4. Compare the sent unit enrollment form (beginning of quarter) with the grade report you just filled out to check for any discrepancies. 
+5. Give the appropriate grade to those who asked for a letter grade or S/NC.
+   * Refer to your quarter's current grading rubric which can be found on the lab syllabus.  
+6. Do the following before sending the form to Aaron. 
+   * Sort the PSYC column from A-Z. 
+   * Change access permissions to “Editor” for “Anyone with the link”.
 
+## Submit the GradeReport to Aaron & Audrey
+
+If Aaron has already reached out requesting grades for the quarter, reply all to that email (cc audrey if she’s not included; [a.carrillo@northeastern.edu](mailto:a.carrillo@northeastern.edu)) with the body portion of the template below. If Aaron has NOT reached out, email him from your own work email using the following template:
+
+> To: [a.seitz@northeastern.edu](mailto:a.seitz@northeastern.edu) 
+CC: [a.carrillo@northeastern.edu](mailto:a.carrillo@northeastern.edu) 
+
+Subject Line: Quarter Year Grades
+
+Body: 
+
+Hi Aaron, 
+
+Here is the link to the [Quarter Year] grades for our UCR research assistants.
+[insert hyperlinked link]
+
+Sincerely,
+Your Name
+Your Title
+UCR Brain Game Center
+University of California, Riverside
+https://braingamecenter.ucr.edu/ 
+
+(your own signature works fine up here as well ^^)
 
 # Shipping and Receiving 
 ## Shipping Packages out of UCR
