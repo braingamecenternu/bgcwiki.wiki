@@ -219,3 +219,10 @@ To access workflows you have created or been given access to, start by clicking 
 Users can be given viewing and managing permissions on Workflows you have created. To give permissions, click on a workflow and select “Edit”. In the pop-up window, select the 3 dots in the top right corner, and select “Settings”. From here, you can edit your workflow managers.
 ## (Un)Publishing Workflows
 When a workflow is published it will perform its intended task whenever triggered. Some workflows don’t need to be run all the time, in which case you may need to re-publish them when needed. If you would like to use an inactive workflow, click on the workflow, select “Edit”, and click “Publish” on the top of the pop-up window. To unpublish a workflow, click the three dots on the pop-up window and select “Unpublish Workflow” from the dropdown.
+
+#Purchasing Lab Items
+Office supplies are used daily and require regular restocking. Additionally, if equipment has been damaged, it may be necessary to order new items. Follow the steps below to request items that are running low or new items that are needed in the lab: 
+How to request 
+
+Access the Master Supply List on the research drive and search for the item that needs to be repurchased (Column B). Check the link to see if it is valid or needs to be replaced (Column H). If the link is functional and the option is the most cost-effective, send the link along with the required quantity to Audrey for approval. If the item is not listed, conduct an online search to find the desired product.
+
