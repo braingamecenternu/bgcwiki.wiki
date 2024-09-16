@@ -1,7 +1,7 @@
 # Events 
 
 * CAMD Co-Op Expo typically takes place early each semester. It is highly encouraged that our current co-op students attend, so attendees can hear directly from their peers.
-* [Showcase of Opportunities for Undergraduate Research and Creative Endeavor (Source)](http://undergraduate.northeastern.edu/research/news/source2024/) typically takes place early in the Fall semester.
+* [Showcase of Opportunities for Undergraduate Research and Creative Endeavor (Source)](http://undergraduate.northeastern.edu/research/news/source2024/) typically takes place early in the Fall semester. We submit applications for both the BGC and SMC events. RTs and programmers represent the BGC table, while grad students and post-docs manage the SMC table. Our applications from 2024 can be found [here](https://docs.google.com/document/d/1EZahzYyeZoTeNHsPJdFFzNXOFXGQqTxa93KMAcWdUAE/edit).  
  
 
 # Lab Space
