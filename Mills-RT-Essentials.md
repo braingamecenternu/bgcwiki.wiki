@@ -123,3 +123,11 @@ Use the template below as your mailing address. Sometimes you may also be asked 
 An NU ID, also known as a Husky Card, is required for accesing most on-campus services including printing, package pick-up, and entering certain buildings after they have been locked for the day. Given its importance, obtaining your Husky Card should be one of your top priorities as a member of the NU Mills team. 
 ### How to Get Your Husky Card
 To obtain your Husky Card, visit Husky Card Services in [Sage Hall](https://docs.google.com/document/d/1lIjdy27vqLsfTXugFhvFnQnvDeH9C48EgWNtmO6xuUo/edit?usp=sharing). You will need your Employee ID, which can be found in your profile on Workday profile under “Employee ID”. Be prepared to have your picture taken, as you ID will be printed on the spot within a few minutes.
+
+# Lab Accounts
+## millsbraingamecenter@gmail.com
+The Mills gmail is used primarily for documents that should be accessible to RA’s. This includes scanned/uploaded documents and data and study materials.
+## bgc_oak@northeastern.edu
+This email is the primary email for contacting participants, sending out professor emails, or any other Mills lab related messages. Access must be granted by Diya, Audrey, or Vy, and this email can only be used by Staff Members.
+## braingamecenter.nu@gmail.com
+The BGC NU drive is where we keep any information RA’s shouldn’t have access to. This includes RA interview notes, RA interest forms, attendance, etc. 
