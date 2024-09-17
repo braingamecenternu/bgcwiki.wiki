@@ -141,6 +141,15 @@ Psylink is a participant recruitment portal used by Northeastern students in Bos
 ## Creating a Researcher Account
 To use Psylink for participant recruitment, you will need a researcher account. Request a researcher account through [this form](https://forms.office.com/Pages/ResponsePage.aspx?id=gcLuqKOqrk2sm5o5i5IV55yRedJ5u1VFr8VP1SLSbPBUMlY3NjY5RzlRRDhTMVFNNUJWSU1QNUFNRiQlQCN0PWcu). Your account should be approved within a week but if not reach out to Allison Baker ([a.baker@northeastern.edu](mailto:a.baker@northeastern.edu)) to follow up on your account request. Once you have received your Psylink account, you can log in to Psylink [here](https://nu-psylink.sona-systems.com/Default.aspx?ReturnUrl=%2f).
 
+# Lab Emails
+Using an email with a @northeastern.edu domain is important as it ensures those you are reaching out to that you are affiliated with Northeastern University. Using a non-northeastern domain may result in your emails being marked as spam. 
+## Creating a New Lab Email
+To create a new lab email, fill out this [request form](https://service.northeastern.edu/tech?id=kb_article_view&table=kb_knowledge&sys_kb_id=0d8b0dec872d8254878b0edc0ebb355f). After submitting a request, you will receive a follow-up email within a few days with instructions on how to access your new mailbox and give others permissions.
+## Accessing Your New Mailbox
+When you request a new mailbox, the account is given a separate email address and inbox but it can only be accessed if you already have a Northeastern account. Log in to Outlook and select “Open another mailbox”. Start typing your new email’s email address and select it from the drop downs. A new tab should appear with the email’s inbox.
+## Managing Mailbox Permissions
+Email permissions should only be given to those who need it and are privy to the information within a certain email’s inbox. To give a user permissions, follow [these steps](https://service.northeastern.edu/tech?id=kb_article_view&sysparm_article=KB0013942&sys_kb_id=8f52853e47a8d2d4c1c8874c346d4370&spa=1).
+> Note: Only Northeastern accounts can be given permissions to a Northeastern mailbox.
 
 
 
