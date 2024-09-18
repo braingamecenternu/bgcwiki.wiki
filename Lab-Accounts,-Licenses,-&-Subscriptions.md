@@ -15,6 +15,17 @@ Michael Kennedy (michael.kennedy@ucr.edu) is the Admin Account Holder. He can as
 # Figma 
 
 We have a [professional plan ](https://www.figma.com/professional/) that is free through the educators discount. If you need access to the account credentials, please request from Audrey or the RTs. 
+
+# Lab Emails
+Using an email with a @northeastern.edu domain is important as it ensures those you are reaching out to that you are affiliated with Northeastern University. Using a non-northeastern domain may result in your emails being marked as spam. 
+## Creating a New Lab Email
+To create a new lab email, fill out this [request form](https://service.northeastern.edu/tech?id=kb_article_view&table=kb_knowledge&sys_kb_id=0d8b0dec872d8254878b0edc0ebb355f). After submitting a request, you will receive a follow-up email within a few days with instructions on how to access your new mailbox and give others permissions.
+## Accessing Your New Mailbox
+When you request a new mailbox, the account is given a separate email address and inbox but it can only be accessed if you already have a Northeastern account. Log in to Outlook and select “Open another mailbox”. Start typing your new email’s email address and select it from the drop downs. A new tab should appear with the email’s inbox.
+## Managing Mailbox Permissions
+Email permissions should only be given to those who need it and are privy to the information within a certain email’s inbox. To give a user permissions, follow [these steps](https://service.northeastern.edu/tech?id=kb_article_view&sysparm_article=KB0013942&sys_kb_id=8f52853e47a8d2d4c1c8874c346d4370&spa=1).
+> Note: Only Northeastern accounts can be given permissions to a Northeastern mailbox.
+
   
 # Lab Websites 
 
@@ -27,6 +38,10 @@ Once granted admin permission, you can log in [here](https://bgc.provost.northea
 ## UCR 
 
 Once granted admin permission, you can log in [here](https://braingamecenter.ucr.edu/wp-admin/).  
+
+# MatLab 
+
+Northeastern students can access Matlab for free [here](https://www.mathworks.com/academia/tah-portal/northeastern-university-30294223.html) to install on their personal computers. For assistance with installation, visit the IT department at Snell Library with your device. If you need to install Matlab on a shared lab computer, please reach out to an RT for help using the b.center@northeastern.edu account, following the same guidelines mentioned above.
 
 # MetaQuest Development Organization 
 
@@ -64,6 +79,11 @@ We have two [MNRead](https://mnread.umn.edu) licenses that can be used with an i
 # Nordpass 
 
 Nordpass serves as our team's password manager in the lab. All research technicians and Audrey have access to it and can provide you with the necessary credentials to access any account. If you're creating a new account for the lab, please share the account details (such as email, username, password, and any other relevant information) with the research technicians so they can add them to Nordpass for future use. 
+
+# Psylink
+Psylink is a participant recruitment portal used by Northeastern students in Boston and Oakland. Many lower division courses require students to earn a certain amount of credits through Psylink studies, but studies with monetary compensation are also available. Psylink takes care of most aspects of the recruitment process, from finding participants to scheduling sessions and awarding compensation.
+## Creating a Researcher Account
+To use Psylink for participant recruitment, you will need a researcher account. Request a researcher account through [this form](https://forms.office.com/Pages/ResponsePage.aspx?id=gcLuqKOqrk2sm5o5i5IV55yRedJ5u1VFr8VP1SLSbPBUMlY3NjY5RzlRRDhTMVFNNUJWSU1QNUFNRiQlQCN0PWcu). Your account should be approved within a week but if not reach out to Allison Baker ([a.baker@northeastern.edu](mailto:a.baker@northeastern.edu)) to follow up on your account request. Once you have received your Psylink account, you can log in to Psylink [here](https://nu-psylink.sona-systems.com/Default.aspx?ReturnUrl=%2f).
 
 # Qualtrics @ NU
 
@@ -136,20 +156,8 @@ JetBrains is one of the vendors with whom Northeastern University doesn't approv
 
 2. You can find the Request ID and status of your request listed in the table.
 
-# Psylink
-Psylink is a participant recruitment portal used by Northeastern students in Boston and Oakland. Many lower division courses require students to earn a certain amount of credits through Psylink studies, but studies with monetary compensation are also available. Psylink takes care of most aspects of the recruitment process, from finding participants to scheduling sessions and awarding compensation.
-## Creating a Researcher Account
-To use Psylink for participant recruitment, you will need a researcher account. Request a researcher account through [this form](https://forms.office.com/Pages/ResponsePage.aspx?id=gcLuqKOqrk2sm5o5i5IV55yRedJ5u1VFr8VP1SLSbPBUMlY3NjY5RzlRRDhTMVFNNUJWSU1QNUFNRiQlQCN0PWcu). Your account should be approved within a week but if not reach out to Allison Baker ([a.baker@northeastern.edu](mailto:a.baker@northeastern.edu)) to follow up on your account request. Once you have received your Psylink account, you can log in to Psylink [here](https://nu-psylink.sona-systems.com/Default.aspx?ReturnUrl=%2f).
 
-# Lab Emails
-Using an email with a @northeastern.edu domain is important as it ensures those you are reaching out to that you are affiliated with Northeastern University. Using a non-northeastern domain may result in your emails being marked as spam. 
-## Creating a New Lab Email
-To create a new lab email, fill out this [request form](https://service.northeastern.edu/tech?id=kb_article_view&table=kb_knowledge&sys_kb_id=0d8b0dec872d8254878b0edc0ebb355f). After submitting a request, you will receive a follow-up email within a few days with instructions on how to access your new mailbox and give others permissions.
-## Accessing Your New Mailbox
-When you request a new mailbox, the account is given a separate email address and inbox but it can only be accessed if you already have a Northeastern account. Log in to Outlook and select “Open another mailbox”. Start typing your new email’s email address and select it from the drop downs. A new tab should appear with the email’s inbox.
-## Managing Mailbox Permissions
-Email permissions should only be given to those who need it and are privy to the information within a certain email’s inbox. To give a user permissions, follow [these steps](https://service.northeastern.edu/tech?id=kb_article_view&sysparm_article=KB0013942&sys_kb_id=8f52853e47a8d2d4c1c8874c346d4370&spa=1).
-> Note: Only Northeastern accounts can be given permissions to a Northeastern mailbox.
+
 
 
 
