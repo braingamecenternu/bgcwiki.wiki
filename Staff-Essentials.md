@@ -1,3 +1,7 @@
+# Early Holiday Release 
+
+Northeastern University generally announces early dismissal for staff on the day before a holiday, contingent upon supervisor approval.Our policy is that staff can be released if there is no participants, urgent tasks, or important meetings. Participants should not be re-scheduled in order to leave early. 
+
 # Performance Review Cycles 
 - general intro about the performance review cycle. 
 - https://policies.northeastern.edu/policy416/
