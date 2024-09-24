@@ -65,25 +65,7 @@ The Grade Report includes essential student information such as ID, units, PSYC/
 
 If Aaron has already reached out requesting grades for the quarter, reply all to that email (cc audrey if she’s not included; [a.carrillo@northeastern.edu](mailto:a.carrillo@northeastern.edu)) with the body portion of the template below. If Aaron has NOT reached out, email him from your own work email using the following template:
 
-
-| **To:** [a.seitz@northeastern.edu](mailto:a.seitz@northeastern.edu) CC: [a.carrillo@northeastern.edu](mailto:a.carrillo@northeastern.edu) |
-| ------------- |
-| **Subject Line:** Quarter Year Grades |
-| **Body:** |
-| Hi Aaron, 
-Here is the link to the [Quarter Year] grades for our UCR research assistants. 
-[insert hyperlinked link] 
-Sincerely, 
-Your Name 
-Your Title 
-UCR Brain Game Center 
-University of California, Riverside 
-https://braingamecenter.ucr.edu/ |
-
-Alternatively you could use your own work email signature instead. 
-
-***
-
+```
 To: [a.seitz@northeastern.edu](mailto:a.seitz@northeastern.edu)
 CC: [a.carrillo@northeastern.edu](mailto:a.carrillo@northeastern.edu) 
 
@@ -102,12 +84,11 @@ Your Title
 UCR Brain Game Center
 University of California, Riverside
 https://braingamecenter.ucr.edu/ 
+```
 
 Alternatively you could use your own work email signature instead. 
-
-***
-
 Keep an eye on your email in case there is a need for any revisions, otherwise, you’re all done! 
+
 
 
 # Shipping and Receiving 
