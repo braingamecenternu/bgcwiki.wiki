@@ -82,7 +82,7 @@ Mills at Northeastern is a closed campus, requiring all vehicles to display a va
 > Note: The Parking Office is only open M-W from 8am-5pm. Only paid staff members are able to obtain a parking permit. 
 
 ### Participant/Visitor Parking
-Coming soon...
+Parking at Mills is currently free for those who are not affiliated with the college. When you reach the front gate, enter the left lane designated for Visitors. Provide legal identification (Drivers License, Government ID) to security to enter the campus. After passing the gate, visitors can park anywhere not designated for Staff/Faculty.
 
 ## Printing 
 ### Requirements to Print
