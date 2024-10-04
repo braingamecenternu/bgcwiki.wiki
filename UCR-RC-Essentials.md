@@ -158,7 +158,7 @@ The Psychology Department is unable to process payments via gift card for studen
 * Name 
 * Email 
 
-> Note: For payments under 5, we are encouraged to use payroll or alternative methods whenever feasible. This is because applying smaller amounts to student accounts can negatively affect students' Middle Class Scholarships, which over half of our students qualify for. 
+> Note: For payments under 75, we are encouraged to use payroll or alternative methods whenever feasible. This is because applying smaller amounts to student accounts can negatively affect students' Middle Class Scholarships, which over half of our students qualify for. 
 
 ### Payroll 
 
