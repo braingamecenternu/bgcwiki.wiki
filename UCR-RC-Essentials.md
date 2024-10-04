@@ -131,6 +131,44 @@ Riverside, CA 92521
 
 All mail and packages addressed to Aaron or the Brain Game Center at UCR are initially sent to campus receiving and then delivered to the Psychology Office's mailroom. Once there, retrieve the items addressed to Aaron or the Brain Game Center, sign and date the pickup slip, and return it to the student worker mailbox.
 
+# Subject Payment
+
+Participants can receive compensation through UCR via Amazon gift cards, their student portal account, or through their university paycheck. Regardless of the payment method, participants cannot earn more than $600 in a calendar year for their involvement. Below are the rules and procedures associated with each payment option:
+
+## Amazon Gift Cards
+
+Amazon Gift Cards cannot be sent to UCR employees or students. Therefore, we typically pay them through NU. Anyone receiving an an Amazon gift card as compensation must fill out a payment agreement on  Qualtrics. To request gift cards, this spreadsheet must be filled out and sent to Renee. A copy of the spreadsheet must also be sent but should have the Participant’s name redacted and the email as well. 
+
+* For redaction, please follow these guidelines:
+  * For names, use the format: Taylor Swift should be redacted as Txxxx Sxxxx.
+* For emails, format as follows:
+  * [Taylorswift@gmail.com](mailto:Taylorswift@gmail.com) should be redacted to [Txxxxsxxxx@gmail.com](mailto:Txxxxsxxxx@gmail.com).
+  * If the participant's initials are in the email, do not change them. For example, if the email is [ilovecats@gmail.com](mailto:ilovecats@gmail.com), it should be redacted as [xxxxxxxxx@gmail.com](mailto:xxxxxxxxx@gmail.com).
+
+## Student Account / Payroll Payments 
+
+### Student Account 
+
+The Psychology Department is unable to process payments via gift card for students and employees. However, students without a campus job can receive payments through their student accounts. To facilitate this, please provide the following information to Andrew Alonso:
+
+* Payment Amount
+* Dates of Data Collection 
+* Student ID
+* Subject ID
+* Name 
+* Email 
+
+> Note: For payments under 5, we are encouraged to use payroll or alternative methods whenever feasible. This is because applying smaller amounts to student accounts can negatively affect students' Middle Class Scholarships, which over half of our students qualify for. 
+
+### Payroll 
+
+Students and staff are eligible to receive payment via payroll if they are employed by UCR. UCR employees can receive payment through payroll by providing the following info to Andrew Alonso: 
+
+* Payment Amount
+* Dates of Data Collection 
+* Subject ID
+* Name 
+* Email
 
 # Wi-Fi Setup Protocol
 
