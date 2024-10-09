@@ -131,6 +131,19 @@ Riverside, CA 92521
 
 All mail and packages addressed to Aaron or the Brain Game Center at UCR are initially sent to campus receiving and then delivered to the Psychology Office's mailroom. Once there, retrieve the items addressed to Aaron or the Brain Game Center, sign and date the pickup slip, and return it to the student worker mailbox.
 
+# SONA
+
+## Requesting SONA Research Account 
+
+### Full Time Staff
+
+To request a SONA researcher account, email the psychology department with the staff members full email address: firstname.lastname@ucr.edu. 
+
+### Student Staff 
+
+To request a SONA researcher account, email the psychology department with the staff members full email address: firstname.lastname@ucr.edu and SID#. 
+
+To 
 # Subject Payment
 
 Participants can receive compensation through UCR via Amazon gift cards, their student portal account, or through their university paycheck. Regardless of the payment method, participants cannot earn more than $600 in a calendar year for their involvement. Below are the rules and procedures associated with each payment option:
