@@ -46,3 +46,28 @@ All Northeastern staff members have the option to receive tuition assistance for
 
 ### Workday Courses
 Whether you are looking for courses to refine your current skill set or you are interested in learning something new, Workday’s learning center hosts a variety of courses that can be used for further development. To find these courses, open Workday and select the “Learn” app from your menu. 
+
+# Time Off
+There are many types of paid time off, each with their own policies. Refer to [Northeastern’s Human Resource Knowledge Base](https://service.northeastern.edu/hr?id=kb_article&sys_id=55462db2973f8ed007f136f6f053af26&table=kb_knowledge) and [Policy on Paid Time Off](https://policies.northeastern.edu/policy424/) for up-to-date information.
+<br>
+<br>
+`Disclaimer: Any information provided below may not be accurate and up-to-date. Please confirm with HR for the most current policies.`
+
+## Jury Duty
+If you are called in for Jury Duty, any jury duty time that coincides with your work hours should be reported as a “Jury Duty” absence on Workday. 
+
+### Compensation for Jury Duty
+Each state has different laws for when the court begins to compensate jurors. California, for example, compensates jurors $15 a day starting from their second day of service, while in Massachusetts jurors are compensated $50 starting from their 4th day of service. Northeastern subtracts juror pay and pays employee the remainder for any days you attended jury duty (not including travel compensation).
+
+### Requesting Jury Duty Compensation
+If you received jury service compensation from the court, Northeastern will compensate you with the remaining amount to meet your regular wage. To receive this money, you will need to mail a Record of Performance (or a similar document depending on your state) as well as the check you received from the court to the Boston Payroll team. Address your letter as shown below:
+<br>
+<br>
+_Northeastern University Payroll_
+<br> _360 Huntington Ave, 216-110_
+<br> _Boston, MA 02115_
+<br>
+<br>
+Once your letter has been received, payroll may reach out to you regarding more information. If your check is not itemized, be prepared to provide information breaking down the amount of travel compensation and juror compensation on your check. Once this has been completed, you will receive your compensation in your paycheck.
+
+
