@@ -124,6 +124,21 @@ An NU ID, also known as a Husky Card, is required for accesing most on-campus se
 ### How to Get Your Husky Card
 To obtain your Husky Card, visit Husky Card Services in [Sage Hall](https://docs.google.com/document/d/1lIjdy27vqLsfTXugFhvFnQnvDeH9C48EgWNtmO6xuUo/edit?usp=sharing). You will need your Employee ID, which can be found in your profile on Workday profile under “Employee ID”. Be prepared to have your picture taken, as you ID will be printed on the spot within a few minutes.
 
+## Waste Disposal
+Depending on the type of trash you are disposing of, there are different locations on campus where they must be taken.
+### In-Lab
+The trash can in Room 149 in-lab is emptied and replaced once a week.
+### Bulk Trash and Recycle
+For larger items such as empty boxes or packaging, there are multiple trash and recycle bins in front of the Natural Sciences Building. Boxes should be flattened before being placed in the recycle bin.
+### Shred
+All sensitive documents related to participants should be shredded after being scanned and uploaded to the appropriate drive. In the Faculty Copy Room, there is a bin labeled shred.
+### Lithium Waster
+Lithium batteries are flammable and should be disposed of separately from other trash. Any old batteries should be collected and placed in the box labeled “Old Batteries” next to the new batteries found in Room 149. Once old batteries have accumulated, they can be disposed of in the Faculty Copy Room where there is a large plastic jar labeled “Old Batteries”.
+
+## Facility Work Orders
+If there is a problem with the lab such as issues with the locks, doors, AC, etc., submit a [work order](https://service.northeastern.edu/facilities) and facilities will promptly provide the help requested.
+
+
 # Lab Accounts
 ## millsbraingamecenter@gmail.com
 The Mills gmail is used primarily for documents that should be accessible to RA’s. This includes scanned/uploaded documents and data and study materials.
