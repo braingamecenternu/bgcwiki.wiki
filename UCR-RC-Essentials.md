@@ -1,3 +1,28 @@
+# Disposing Electronics 
+
+The psychology department can assist us in responsibly disposing of electronic devices. Any devices that can no longer run our apps, are damaged, or are no longer useful in the lab must be thoroughly wiped of all data prior to disposal. Follow the instructions below to prepare devices for disposal. 
+
+## Factory Reset Device
+
+All devices should undergo a factory reset, which  restores a device to its original system state, removing all personal data, apps, and settings. This ensures that sensitive information is deleted and protects against unauthorized access. Below are the instructions to factory reset a device: 
+
+### Mac Devices
+
+For older Mac devices, you must uninstall the old OS by selecting the Apple menu, selecting restart and press and hold command R immediately afterwards. 
+
+For newer Mac devices, Select the “Apple”(Apple icon) menu, then select “System Settings”, then click General  in the sidebar(may need to scroll down a bit). Select Transfer/Reset button and click the “Erase All Content and Settings” option. In Erase Assistant, enter your administrator information, then click Unlock. Review the list of items to be removed in addition to your content and settings.If the Mac device has multiple user accounts, click the arrow next to your Mac user name to review the items. Click Continue, then follow the onscreen instructions.
+
+When the erase process is complete, your Mac displays “Hello” on the screen. The Mac can now be set up for a new user.
+
+### Android Devices
+
+Swipe down twice from the top of the screen to show Quick Settings. Tap the Settings icon. Tap Device Options, and then tap Reset to Factory Defaults.
+
+## Deliver to Psychology 
+
+Please bring all electronics to the Psychology Building, specifically to the Business Office in PSYC 1111. Let the staff know that these items need to be disposed of, and they will guide you to the appropriate drop-off location.
+
+
 # Participant Parking Permits
 Participants who require a parking permit are allowed to park in the “Psychology Client” parking spots at the front of Lot 6. Parking permits are given to participants when they enter the lab, and should be returned to their appropriate location once their session is done for the day. Participant parking permits are limited, and should not be offered to participants unless they have no other mode of transportation.
 ## Requesting Another Participant Parking Permit
