@@ -146,3 +146,9 @@ The Mills gmail is used primarily for documents that should be accessible to RA�
 This email is the primary email for contacting participants, sending out professor emails, or any other Mills lab related messages. Access must be granted by Diya, Audrey, or Vy, and this email can only be used by Staff Members.
 ## braingamecenter.nu@gmail.com
 The BGC NU drive is where we keep any information RA’s shouldn’t have access to. This includes RA interview notes, RA interest forms, attendance, etc. 
+
+# Participant Recruitment
+## Younger Adult Recruitment
+Young adult participants are primarily recruited on the Mills campus through flyers. Study flyers can be found on the Mills Google Drive, and should be put up once a month when the previous flyers expire. Flyers must be printed in advance and stamped at Cowell building before posting. Refer to the [flyering protocol](https://docs.google.com/document/d/1v3t4V3QDuC5t2bTL6gHKAIs3cQjkq1BMeC6Yaw_C5yw/edit?usp=sharing) for more information on stamping and posting locations.
+## Older Adult Recruitment
+Coming soon :)
