@@ -152,3 +152,6 @@ The BGC NU drive is where we keep any information RA’s shouldn’t have access
 Young adult participants are primarily recruited on the Mills campus through flyers. Study flyers can be found on the Mills Google Drive, and should be put up once a month when the previous flyers expire. Flyers must be printed in advance and stamped at Cowell building before posting. Refer to the [flyering protocol](https://docs.google.com/document/d/1v3t4V3QDuC5t2bTL6gHKAIs3cQjkq1BMeC6Yaw_C5yw/edit?usp=sharing) for more information on stamping and posting locations.
 ## Older Adult Recruitment
 Coming soon :)
+
+# RA Recruitment
+Research assistants are primarily recruited on the Mills campus through flyers. Recruitment should start at the beginning of the quarter so that there is ample time to interview and train RAs. Flyers can be found on the Mills Google Drive, and should be put up once a month when the previous flyers expire. Flyers must be printed in advance and stamped at Cowell building before posting. Refer to the [flyering protocol](https://docs.google.com/document/d/1v3t4V3QDuC5t2bTL6gHKAIs3cQjkq1BMeC6Yaw_C5yw/edit?usp=sharing) for more information on stamping and posting locations.
