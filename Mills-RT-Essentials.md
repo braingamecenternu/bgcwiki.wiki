@@ -146,6 +146,8 @@ The Mills gmail is used primarily for documents that should be accessible to RA�
 This email is the primary email for contacting participants, sending out professor emails, or any other Mills lab related messages. Access must be granted by Diya, Audrey, or Vy, and this email can only be used by Staff Members.
 ## braingamecenter.nu@gmail.com
 The BGC NU drive is where we keep any information RA’s shouldn’t have access to. This includes RA interview notes, RA interest forms, attendance, etc. 
+## WiFi Account
+The Brain Game Center has a dedicated WiFi account accessible on Oakland campus. To connect, select the eduroam network and log in with the credentials stored under “Northeastern BGC WiFi” in NordPass. All lab devices should use this account for network access.
 
 # Participant Recruitment
 ## Younger Adult Recruitment
