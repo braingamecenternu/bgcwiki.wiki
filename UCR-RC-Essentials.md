@@ -35,7 +35,70 @@ How to request
 
 Access the Master Supply List on the research drive and search for the item that needs to be repurchased (Column B). Check the link to see if it is valid or needs to be replaced (Column H). If the link is functional and the option is the most cost-effective, send the link along with the required quantity to Audrey for approval. If the item is not listed, conduct an online search to find the desired product.
 
- 
+# Unit Enrollment
+
+The Brain Game Center manages RA enrollment in conjunction with the CHASS (PSYC) and CBNS departments. All graduate students, post-doctorates, and staff members are allowed to recruit RAs and must be contacted to (1) alert them of the enrollment deadlines, and (2) obtain the required information from the RAs they wish to enroll.
+
+UCR students are allowed to volunteer in the lab and receive unit credit to be applied toward their bachelor’s degree. The administrative goal is to (1) gather information from all research assistants interested in enrolling for unit credit, (2) submit this information to the PSYC and CBNS departments’ RA enrollment manager, and (3) confirm enrollment with students.
+
+## Enrollment Requirements
+The Brain Game Center, in particular, maintains a syllabus that is subject to change between and during each quarter. In addition to UCR’s requirements, the BGC syllabus sets its own requirements for enrollment.
+
+The main requirements are mandated by UCR:
+1. Freshman and Sophomores may only enroll in the lower-division course (e.g., PSYC096) and a maximum of 2 units on a Pass/No Pass (S/NC) grading basis.
+2. Juniors and Seniors may enroll in the upper division course (e.g., PSYC197, CBNS197) and a maximum of 4 units on either a S/NC or Letter Grade grading basis.
+3. Generally, each 1 unit of credit requires 3 hours of work per week
+4. Students obtaining letter grades must produce a tangible result with clearly defined grading guidelines to justify the grade they received.
+
+Requirements additionally set by the BGC syllabus (last confirmed Fall 2024)
+1. RA’s are allowed to enroll in up to a max of 4 units for S/NC or a Letter Grade by completing the RA Unit Enrollment Inquiry Form per UCR requirements
+2. We require at least 9 hours worked per week to enroll in units.
+   * 9 hours allows you to enroll in 1, 2, or 3 units. 
+   * 12 hours allows you to enroll in 4 units.
+3. RAs who are UCR students and are not on probation are eligible to obtain unit credit for their work at the lab. All new RAs at the lab all begin on a probationary quarter. There is a 1 unit max for new RAs on the probationary quarter. 
+
+## Enrolling Students 
+
+### RA Inquiry Form
+Aaron and whoever is designated to submit enrollment will receive an email from the RA enrollment manager each quarter with an enrollment form attachment. Read the requirements and adjust the RA Unit Enrollment Inquiry questions as necessary. The enrollment inquiry form gauges the amount of returning RAs, the amount of hours the RAs are interested in working, whether they’ll be receiving units, and if so, what grading option they’ll elect for the upcoming quarter. The form should be distributed during weeks **8-10 of each quarter**, as this is when their class enrollment period begins. This form should be made available to all supervisors who should, in turn, instruct their RAs to complete the form. Doing so will maintain consistency and avoid needless back-and-forth due to missing information.
+
+### Enrollment Form
+The [Enrollment Form](https://drive.google.com/open?id=1QrxjFB-HLdfBZANVmNIWougIbf3D2JqYTew83An30aU) is a spreadsheet version of the enrollment form given to you by the RA enrollment manager. The enrollment form sheet contains the relevant information obtained from the enrollment inquiry form. This includes the RA’s name, student ID, course enrollment (PSYC/CBNS), # of units, and grading basis. It contains two tabs to divide those who choose to enroll through PSYC vs those who choose CBNS. For each quarter, simply copy the spreadsheet and copy the format of the enrollment form from the email
+
+### Submitting Enrollment
+After entering all required information in the spreadsheet, download an excel file of the current enrollment form. It will need to be signed by Aaron before submitting to the respective enrollment managers. Send the sheet to Audrey and Aaron via slack or email to receive the signed copy of the form. 
+
+After the enrollment form has been signed by Aaron, contact the RA Enrollment Manager via email and attach the excel file. If submitting updated enrollment form(s), indicate what those changes are in the email. The manager will respond with information about whether enrollment was successful; notify your RAs of this outcome. If there are issues with enrollment, CC Aaron and Audrey in the same email thread once the issues are resolved.
+
+In the event that enrollment is unsuccessful, you should take action as soon as possible. Keep enrollment adjustment deadlines in mind and proceed to resolve the issue with the RA as soon as possible. The most common enrollment issue is that RAs exceed their allowed units of enrollment per quarter (exceeding 20). Most enrollment issues can be solved by having RAs adjust their requested units or drop some sort of coursework that is preventing them from enrolling. 
+
+Once the RA has confirmed the fix, resubmit the enrollment form with any necessary adjustments and notify the proper enrollment manager (PSYC/CBNS) that the RA is now ready to enroll in “x” amount of units. Confirm enrollment with the RA once you receive an update. 
+
+**RA Enrollment Manager Contact Information (as of Fall 2024)**
+Please ensure this is accurate for the quarter if you are submitting. You should double check this every quarter through the emails sent out to you (or the person submitting) and Aaron. 
+PSYC: submit to CHASS Student Affairs  ([chassem@ucr.edu](mailto:chassem@ucr.edu))
+CBNS: submit to Priscilla Ko-Woon Lee ([priscilla.lee@ucr.edu](mailto:priscilla.lee@ucr.edu))
+
+### Enrolling Non-Psychology Majors
+Non-Psychology majors may be enrolled in PSYC096 or PSYC197 with the approval of their academic advisors. This generally requires you to outline how their volunteer work will directly relate to their major and give your approval for the RA to enroll.
+
+### Late Submissions
+The last day to enroll in courses is Friday of the second week of the quarter. Submitting enrollment requests to the enrollment manager after the deadline will result in the need for the RA to file a petition to “Late Add” the lab for course credit. It is the RA’s responsibility to file the petition to their academic advisor and have the advisor contact you if your approval is needed.
+
+### Enrollment During Summer Quarter
+Contrary to Fall-Spring quarters where a staff member enrolls RAs via email, RAs enroll themselves for units leading up to the Summer quarter. This still requires some direction from staff. You’ll need to send RAs an email with the relevant links and information they’ll need to enroll. The templates will vary depending on whether they are a [returning RA](https://docs.google.com/document/d/1pKX3hvcRRM5E12ZJjKS0zEzne5bkx9bFEhORYFVDLyc/edit#bookmark=id.dr2eg77vtuq1) or whether they are a [new hire](https://docs.google.com/document/d/1pKX3hvcRRM5E12ZJjKS0zEzne5bkx9bFEhORYFVDLyc/edit#bookmark=id.x4p9m1z3bt7f). 
+
+Make sure you are sending the right link on the [summer enrollment website](https://summer.ucr.edu/enrollment) as it may be updated each new summer quarter. To find the link to the form, go to the enrollment website and look for the psychology department hyperlink under “Clear Prerequisites”
+
+From there, you should be able to access the form and send that link to the RAs. This link can be accessed by clicking on the blue box “submit enrollment request form”.
+
+Units and hours worked will also vary based on what session they are enrolling in. If an RA is enrolling in Session A (first 5 weeks of summer quarter), or Session B (last 5 weeks of the quarter), they will need to work double the amount of hours per unit. For example, if they are enrolling in 3 units, they will need to work 18 hours per week (9 x 2). If an RA enrolls in session F (full quarter), they do not need to work double the hours per unit. 
+
+Once an RA submits the enrollment request form, they will receive a confirmation email. Have them forward you this email as you will need to refer to it when submitting grades at the end of the quarter. Submitting grades works similarly to other quarters. Aaron may reach out to confirm enrollment of RAs who request. You can confirm with him by referring to these forwarded emails
+
+For a more detailed guide/video walkthrough, view Cindy’s enrollment walkthrough video [here](https://drive.google.com/file/d/1l9sJuxapU6QWBCGram65qxIg-WOjd3du/view?usp=drive_link).
+
+
 
 # RA Grades 
 
