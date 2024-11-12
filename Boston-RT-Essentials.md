@@ -1,9 +1,18 @@
+# Bullpen Access 
+
+The bullpen is located on the 6th floor of ISEC and can be accessed through ISEC660. Entry requires a key, which is your NU ID card. Paid staff members—such as ARCs, Co-ops, RTs, Programmers, and Post-Docs—as well as graduate students, can request bullpen access by reaching out to Vy, Jessica, or Audrey.
+
+Please note that undergraduate students (RAs) must always be supervised by a staff member and are not permitted access to the bullpen without supervision. However, RAs can utilize the hoteling desks available for their work. Hoteling desks have a pink number label on them.
+
+## Requesting Desks in the Bullpen
+
+Desks in the bullpen can be requested for paid staff and graduate students by emailing Virginia Davis with the individual's NU email and ID number. **This should only be requested by Audrey, Jessica, Vy, or the PIs.**
+
 # Events 
 
 * CAMD Co-Op Expo typically takes place early each semester. It is highly encouraged that our current co-op students attend, so attendees can hear directly from their peers.
 * [Showcase of Opportunities for Undergraduate Research and Creative Endeavor (Source)](http://undergraduate.northeastern.edu/research/news/source2024/) typically takes place early in the Fall semester. We submit applications for both the BGC and SMC events. RTs and programmers represent the BGC table, while grad students and post-docs manage the SMC table. Our applications from 2024 can be found [here](https://docs.google.com/document/d/1EZahzYyeZoTeNHsPJdFFzNXOFXGQqTxa93KMAcWdUAE/edit).  
  
-
 # Lab Space
 
 ## Hurtig
