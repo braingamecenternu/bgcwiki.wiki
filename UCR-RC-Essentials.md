@@ -155,6 +155,17 @@ Riverside, CA 92521
 
 All mail and packages addressed to Aaron or the Brain Game Center at UCR are initially sent to campus receiving and then delivered to the Psychology Office's mailroom. Once there, retrieve the items addressed to Aaron or the Brain Game Center, sign and date the pickup slip, and return it to the student worker mailbox.
 
+# Slack Workflows
+Slack workflows enable users to automate routine tasks within a Slack workspace, streamlining communication and productivity. With workflows, you can set up processes like sending reminders, adding new members to channels, or collecting information using forms, all without leaving Slack. These automations simplify everyday tasks, allowing teams to focus on more important work.
+## Accessing Workflows
+To access workflows you have created or been given access to, start by clicking your workspace’s title in the top left corner of your slack. From the dropdown menu, select “Tools & settings”, and then click “Workflow Builder”.
+<br> 
+<img width="300" alt="Screenshot 2024-09-06 at 10 38 35 AM" src="https://github.com/user-attachments/assets/b4e921c1-f5bd-4099-95d9-8c26fe747847">
+## Managing Workflow Permissions
+Users can be given viewing and managing permissions on Workflows you have created. To give permissions, click on a workflow and select “Edit”. In the pop-up window, select the 3 dots in the top right corner, and select “Settings”. From here, you can edit your workflow managers.
+## (Un)Publishing Workflows
+When a workflow is published it will perform its intended task whenever triggered. Some workflows don’t need to be run all the time, in which case you may need to re-publish them when needed. If you would like to use an inactive workflow, click on the workflow, select “Edit”, and click “Publish” on the top of the pop-up window. To unpublish a workflow, click the three dots on the pop-up window and select “Unpublish Workflow” from the dropdown.
+
 # SONA
 
 ## Requesting SONA Research Account 
@@ -334,17 +345,3 @@ At minimum, there should be two Wi-Fi Points in the Brain Game Center. The first
    * Reset the [Additional Wi-Fi Points](https://www.youtube.com/watch?v=_Xrkuk1-I7E).Unplug the wi-fi point and wait 15 seconds.Hold down the button located on the back of the Google Wi-Fi Device
 Plug in the Power Cord → continue to hold down the button until the device flashes blue.
 Wait 10 minutes for the device to reset. Follow the instructions for ‘Setting Up Additional Wi-Fi Points’
-
-# Slack Workflows
-Slack workflows enable users to automate routine tasks within a Slack workspace, streamlining communication and productivity. With workflows, you can set up processes like sending reminders, adding new members to channels, or collecting information using forms, all without leaving Slack. These automations simplify everyday tasks, allowing teams to focus on more important work.
-## Accessing Workflows
-To access workflows you have created or been given access to, start by clicking your workspace’s title in the top left corner of your slack. From the dropdown menu, select “Tools & settings”, and then click “Workflow Builder”.
-<br> 
-<img width="300" alt="Screenshot 2024-09-06 at 10 38 35 AM" src="https://github.com/user-attachments/assets/b4e921c1-f5bd-4099-95d9-8c26fe747847">
-## Managing Workflow Permissions
-Users can be given viewing and managing permissions on Workflows you have created. To give permissions, click on a workflow and select “Edit”. In the pop-up window, select the 3 dots in the top right corner, and select “Settings”. From here, you can edit your workflow managers.
-## (Un)Publishing Workflows
-When a workflow is published it will perform its intended task whenever triggered. Some workflows don’t need to be run all the time, in which case you may need to re-publish them when needed. If you would like to use an inactive workflow, click on the workflow, select “Edit”, and click “Publish” on the top of the pop-up window. To unpublish a workflow, click the three dots on the pop-up window and select “Unpublish Workflow” from the dropdown.
-
-
-
