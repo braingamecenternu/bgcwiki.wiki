@@ -11,6 +11,10 @@
 ### Requesting Keys
 
 Lab space keys can be requested by the Hurtig lab manager, Max Tang, by emailing [Andres Jorge Sanz Guillen](a.sanzguillen@northeastern.edu). Please provide Max with your NUID for the request. The keys can be picked up from Andres at Richards Hall 135A.
+
+### Hurtig Lab Wifi
+
+The Brain Game Center has a dedicated WiFi account accessible on Boston campuses. To connect, select the eduroam network and log in with the credentials stored under “Northeastern BGC WiFi” in NordPass. All lab devices should use this account for network access.
  
 # Purchasing
 
