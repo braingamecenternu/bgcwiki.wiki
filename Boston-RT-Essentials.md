@@ -15,11 +15,19 @@ Desks in the bullpen can be requested for paid staff and graduate students by em
  
 # Lab Space
 
+### Name Tags and Lab Coats
+
+It is important to wear your name tags lab coats because we house sensitive information, as well as expensive and delicate equipment in the various rooms that belong to the lab in Hurtig and ISEC. Wearing these will allow us to identify who belongs in the lab and who should not be allowed in. Here is our [Lab Coat/Name Tag Protocol](https://docs.google.com/document/d/1Y-w8R_38dcwTP5LAnbMdSS2MmSu_1pM49Jzpel1l9lc/edit?tab=t.0#heading=h.sgst11uz25xw) where more information about where to obtain these and other procedures are described. 
+
 ## Hurtig
 
 ### Requesting Keys
 
 Lab space keys can be requested by the Hurtig lab manager, Max Tang, by emailing [Andres Jorge Sanz Guillen](a.sanzguillen@northeastern.edu). Please provide Max with your NUID for the request. The keys can be picked up from Andres at Richards Hall 135A.
+
+### Name Tags and Lab Coats
+
+It is important to wear your name tags lab coats because we house sensitive information, as well as expensive and delicate equipment in the various rooms that belong to the lab in Hurtig and ISEC. Wearing these will allow us to identify who belongs in the lab and who should not be allowed in. Here is our [Lab Coat/Name Tag Protocol](https://docs.google.com/document/d/1Y-w8R_38dcwTP5LAnbMdSS2MmSu_1pM49Jzpel1l9lc/edit?tab=t.0#heading=h.sgst11uz25xw) where more information about where to obtain these and other procedures are described. 
 
 ### Hurtig Lab Wifi
 
