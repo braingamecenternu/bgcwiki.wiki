@@ -85,6 +85,10 @@ We have two [MNRead](https://mnread.umn.edu) licenses that can be used with an i
 
 Nordpass serves as our team's password manager in the lab. All research technicians and Audrey have access to it and can provide you with the necessary credentials to access any account. If you're creating a new account for the lab, please share the account details (such as email, username, password, and any other relevant information) with the research technicians so they can add them to Nordpass for future use. 
 
+# Open AI 
+
+We have a paid OpenAI team subscription that includes 8 seats, which can be shared upon request. Detailed information about the subscription and its features can be found [here](https://openai.com/chatgpt/pricing/). While seats are limited and typically reserved for programmers, exceptions may be made with PI approval. For access, please reach out to Vy or Audrey.
+
 # Psylink
 Psylink is a participant recruitment portal used by Northeastern students in Boston and Oakland. Many lower division courses require students to earn a certain amount of credits through Psylink studies, but studies with monetary compensation are also available. Psylink takes care of most aspects of the recruitment process, from finding participants to scheduling sessions and awarding compensation.
 ## Creating a Researcher Account
