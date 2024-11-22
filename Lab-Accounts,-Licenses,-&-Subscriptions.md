@@ -15,7 +15,7 @@ Michael Kennedy (michael.kennedy@ucr.edu) is the Admin Account Holder. He can as
 
 # Dropbox
 
-Our IRB applications for Northeastern are stored on Aaron's Dropbox account. Access is generally restricted to Research Technicians. New users can be added by either Audrey or Aaron.
+The lab has a shared Dropbox account that is used to store IRB documents including approved applications at Northeastern and reliances with collaborating institutions. Access is generally restricted to Research Technicians. New users can be added by either Audrey or Aaron.
 
 # Figma 
 
