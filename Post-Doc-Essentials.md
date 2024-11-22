@@ -11,4 +11,8 @@ Applicants must be Postdoctoral Researchers at Northeastern University and must 
 ### How to Apply
 A call for applications will be distributed via email, with full details on the submission process. The next application deadline is August 2024. Here is the application materials needed for the last call in 2024: [Dean's Postdoctoral Travel Awards-2024.pdf](https://github.com/user-attachments/files/17876305/Dean.s.Postdoctoral.Travel.Awards-2024.pdf)
 
+# University Resources 
+
+The University has compiled a listed of resources for post docs [here](https://northeastern.sharepoint.com/sites/COSIntranet/SitePages/Resources-for-Postdoctoral-Scientists.aspx) with funding opportunities, professional development, providing mentorship, and much more. 
+
  
