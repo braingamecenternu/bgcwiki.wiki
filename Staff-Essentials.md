@@ -70,4 +70,10 @@ _Northeastern University Payroll_
 <br>
 Once your letter has been received, payroll may reach out to you regarding more information. If your check is not itemized, be prepared to provide information breaking down the amount of travel compensation and juror compensation on your check. Once this has been completed, you will receive your compensation in your paycheck.
 
+# UCR Only 
+
+## Accessing UCPath as a Former Employee
+
+Instructions to access UCPath as a former employee can be found [here](https://ucpath.ucr.edu/former-employee-login#:~:text=FORMER%20EMPLOYEE%20PORTAL%20LOGIN&text=A%20current%20UCR%20employee%20accesses,%3A%2F%2Fucpath.universityofcalifornia.edu.)
+
 
