@@ -21,6 +21,13 @@ The lab has a shared Dropbox account that is used to store IRB documents includi
 
 We have a [professional plan ](https://www.figma.com/professional/) that is free through the educators discount. If you need access to the account credentials, please request from Audrey or the RTs. 
 
+## Adding a new user
+
+1. Log in here with the BGC credentials: https://www.figma.com/ 
+> Note: The account credentials are stored on NordPass. 
+2. Navigate to “Admin”
+3. Select "Invite User" to add new members.
+
 # Lab Emails
 Using an email with a @northeastern.edu domain is important as it ensures those you are reaching out to that you are affiliated with Northeastern University. Using a non-northeastern domain may result in your emails being marked as spam. 
 ## Creating a New Lab Email
