@@ -15,6 +15,9 @@ Michael Kennedy (michael.kennedy@ucr.edu) is the Admin Account Holder. He can as
 
 # BGC Study Portal
 
+The Brain Game Center (BGC) Study Portal is a robust study management platform designed to streamline and support research activities in our lab. It integrates seamlessly with our secure servers, where participant data is stored, enabling us to monitor daily progress throughout ongoing studies.
+
+To gain access to the BGC Study Portal, an account must first be created for you by a BGC staff member. Please provide your name and email address to the staff member you are working with, and they will activate your account. Once your account is set up, you will receive an email from AWS with instructions to set your password. After completing the setup, you can log in to the BGC Study Portal using your new credentials at: https://ucrbraingamecenter.org/.
 
 # Dropbox
 
