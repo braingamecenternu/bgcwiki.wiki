@@ -13,6 +13,10 @@ As of 8/26/24, we have an Apple Developer account hosted by UCR with the followi
 
 Michael Kennedy (michael.kennedy@ucr.edu) is the Admin Account Holder. He can assist with various requirements, such as accepting updated agreements mandated by Apple, providing the necessary iOS distribution certificates, and other admin related tasks.
 
+# BGC Insight
+
+BGC Insight is a secure software tool for accessing and managing study data within the Brain Game Center system. To begin, install BGC Insight on your computer using the instructions [here](https://drive.google.com/drive/folders/1SuvGbuSKdeCCyu0IwJVCDiRPND1ip0ig?usp=share_link). After installation and approval to access the Brain Game Center organization, you can request access to the folder containing your study data. Contact the lead research technician for folder details. Once approved, you'll be able to download your data at any time.
+
 # BGC Study Portal
 
 The Brain Game Center (BGC) Study Portal is a robust study management platform designed to streamline and support research activities in our lab. It integrates seamlessly with our secure servers, where participant data is stored, enabling us to monitor daily progress throughout ongoing studies.
