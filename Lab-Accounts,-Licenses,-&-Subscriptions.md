@@ -13,6 +13,9 @@ As of 8/26/24, we have an Apple Developer account hosted by UCR with the followi
 
 Michael Kennedy (michael.kennedy@ucr.edu) is the Admin Account Holder. He can assist with various requirements, such as accepting updated agreements mandated by Apple, providing the necessary iOS distribution certificates, and other admin related tasks.
 
+# BGC Study Portal
+
+
 # Dropbox
 
 The lab has a shared Dropbox account that is used to store IRB documents including approved applications at Northeastern and reliances with collaborating institutions. Access is generally restricted to Research Technicians. New users can be added by either Audrey or Aaron.
