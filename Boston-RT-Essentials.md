@@ -23,7 +23,7 @@ It is important to wear your name tags lab coats because we house sensitive info
 
 ### Requesting Keys
 
-Lab space keys can be requested by the Hurtig lab manager, Max Tang, by emailing [Andres Jorge Sanz Guillen](a.sanzguillen@northeastern.edu). Please provide Max with your NUID for the request. The keys can be picked up from Andres at Richards Hall 135A.
+Lab space keys can be requested by the Hurtig lab manager, Max Tang, by emailing [Andres Jorge Sanz Guillen](a.sanzguillen@northeastern.edu). Please provide Max with your NUID for the request. The keys can be picked up from Andres at Richards Hall 135A.  Please note that undergraduate students including staff members such as co-ops and ARCs are not permitted to have keys to the lab. Additionally, lockboxes are not allowed.
 
 ### Hurtig Lab Wifi
 
