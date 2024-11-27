@@ -16,7 +16,7 @@ Thank you once again for your participation.
 
 > Approved by Aaron on 7/24/24. 
 
-# Recruitment Databases
+# Recruitment Databases & Efforts
 Really important info about different recruitment databases we have used now and in the past. 
 
 # Working with challenging participants 
