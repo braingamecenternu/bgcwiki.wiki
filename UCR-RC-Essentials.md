@@ -28,6 +28,27 @@ Participants who require a parking permit are allowed to park in the “Psycholo
 ## Requesting Another Participant Parking Permit
 The BGC currently has one permit in Olmsted and one in the Psychology lab. If more permits are needed, they can be requested at the Psychology office. Inform whoever is at the front desk that you are a staff member at the Brain Game Center (Seitz Lab) in Olmsted and the lab needs another Psychology Client parking for our participants. They will take note of your name and hand you a laminated parking permit.
 
+# Printing in Lab 
+
+## Printing on Your Personal Device
+
+To print from your personal device, you’ll first need to install the HP driver. Start by clicking on the provided [link](https://support.hp.com/us-en/drivers/hp-color-laserjet-enterprise-m553-series/7087331), then select the “Driver” dropdown menu and download “HP Easy Start.” After downloading, open the package and follow the on-screen instructions to complete the installation. Once the driver is installed, make sure your laptop is connected to the BGC Staff Wi-Fi, as this connection is required for printing to the lab printer. When you’re ready to print, simply use your usual print command (e.g., Command/Ctrl + P) and select the HP Color LaserJet M553.
+
+> Note: Access to this should not be given to RAs.
+
+## How to Print on Lab Computer
+
+The desktop computer located in Room 130 has already been connected to the primer. If it is not, refer to the ‘Drive Installation’ instructions. To print on the desktop computer: 
+1. Log into the desktop using the password. 
+2. Scroll the mouse to the menu at the bottom right hand corner of the screen and make sure desktop is connected to printer labeled, “HP Color LaserJet M553”. 
+3. Select the source from which you wish to print the file from. 
+4. Press and hold Ctrl-P in order to print or select the print icon in the top right hand corner of the screen in order to initiate the printing sequence.
+5. Select the amount of copies desired and press the print button.
+
+## Troubleshooting Tips 
+
+The printer is used daily and may occasionally experience issues that prevent it from functioning correctly. Common problems include low ink levels, paper jams in one of the many trays. This [document](https://docs.google.com/document/d/1N5AAof-xXwsYVAQLL3tQOJRYvK1Uif-WfYBFoKSSuZI/edit?tab=t.0) contains some troubleshooting tips to help you resolve these issues. If you find any new issues that are not documented, please add it to the document.
+
 # Purchasing Lab Items
 Office supplies are used daily and require regular restocking. Additionally, if equipment has been damaged, it may be necessary to order new items. Follow the steps below to request items that are running low or new items that are needed in the lab: 
 
