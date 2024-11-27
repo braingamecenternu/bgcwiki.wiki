@@ -70,6 +70,24 @@ _Northeastern University Payroll_
 <br>
 Once your letter has been received, payroll may reach out to you regarding more information. If your check is not itemized, be prepared to provide information breaking down the amount of travel compensation and juror compensation on your check. Once this has been completed, you will receive your compensation in your paycheck.
 
+# Reimbursment Without NU Card
+Many types of expenses can be reimbursed by Northeastern. Refer to [Northeastern’s Human Resource Knowledge Base](https://service.northeastern.edu/hr?id=kb_article&sys_id=55462db2973f8ed007f136f6f053af26&table=kb_knowledge) and [Policy on Travel & Expense Reimbursement](https://policies.northeastern.edu/policy306/) for up-to-date information.
+<br> `Disclaimer: Any information provided below may not be accurate and up-to-date. Please confirm with HR for the most current policies.`
+
+## Full-Time Benefit Eligible Staff
+Full-Time Benefit Eligible Staff and Faculty are required to submit reimbursement through [Concur](https://us2.concursolutions.com/home). If you have never used Concur, you are required to complete a [Concur Training](https://northeastern.instructure.com/courses/554) video before use.
+
+### Concur for Mileage Reimbursement
+To submit a Mileage Reimbursement for using a personal vehicle, begin by clicking on the “Home” dropdown on Concur and selecting “Expenses”. Select “Create a New Report” and enter all relevant information. Once complete, click “Create Report”.
+<br> `Note: Check with your Supervisor to confirm which Banner Index you should select.`
+<br>
+<br>
+Now, select “Add Expense”. For travel using your personal vehicle, select “Travel-Auto Mileage” as your expense type. In the map that appears on your screen, use the Address field to plot your trip. Then click “Add Mileage to Expense”. Fill in all fields with relevant information and select “Show Receipt” in the top-right corner of the screen and drag your receipt into the given field. Select “Save Expense” once complete. Repeat these steps for each expense and once completed select “Submit Report”.
+<br> `Note: Receipts are not required for expenses below $75, however, it is good practice to upload receipts whenever possible.`
+
+## Part-Time Employees and Students
+For Part-Time Employees or Students, all expenses must be tracked and reimbursed using the [Expense Voucher Reimbursement Form](https://github.com/user-attachments/files/17939573/ExpenseVoucher_01012024.xls). Any employees or students who have not been paid through Northeastern before must complete a W9 form along with their first reimbursement request. Itemized receipts are recommended for all purchases below $75, and are required for purchases of $75+. Once completed, your form should be sent to Audrey Carrillo ([audrey.carrillo@northeastern.edu](mailto:audrey.carrillo@northeastern.edu)) via email.
+
 # UCR Only 
 
 ## Accessing UCPath as a Former Employee
