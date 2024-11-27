@@ -49,6 +49,14 @@ The desktop computer located in Room 130 has already been connected to the prime
 
 The printer is used daily and may occasionally experience issues that prevent it from functioning correctly. Common problems include low ink levels, paper jams in one of the many trays. This [document](https://docs.google.com/document/d/1N5AAof-xXwsYVAQLL3tQOJRYvK1Uif-WfYBFoKSSuZI/edit?tab=t.0) contains some troubleshooting tips to help you resolve these issues. If you find any new issues that are not documented, please add it to the document.
 
+## Printer & Toner Info
+
+Our printer is a HP Color LaserJet M553 and uses the following toner cartridges:  
+* Magenta: https://www.amazon.com/HP-CF363X-Original-Laserjet-Cartridge/dp/B00UBMONP0/ref=pd_bxgy_229_img_3/145-9080972-9906162?_encoding=UTF8&pd_rd_i=B00UBMONP0&pd_rd_r=4cb91abe-4ddd-4409-a1bc-bdf61388ef35&pd_rd_w=KTrL4&pd_rd_wg=mf2bq&pf_rd_p=a2006322-0bc0-4db9-a08e-d168c18ce6f0&pf_rd_r=0702MVC2BG88Y3ATJCYX&psc=1&refRID=0702MVC2BG88Y3ATJCYX
+* Cyan: https://www.amazon.com/HP-CF361X-Original-Laserjet-Cartridge/dp/B00UBMOKJE/ref=sr_1_1?ie=UTF8&qid=1539979722&sr=8-1&keywords=508x+cyan&dpID=41%252Beq6u0L2L&preST=_SX300_QL70_&dpSrc=srch 
+* Yellow: https://www.amazon.com/HP-CF362X-Original-Laserjet-Cartridge/dp/B00UBMOLXO/ref=sr_1_1?ie=UTF8&qid=1539979694&sr=8-1&keywords=508x+yellow&dpID=41pbx6LHn7L&preST=_SX300_QL70_&dpSrc=srch 
+* Black Ink: https://www.amazon.com/HP-CF360X-Black-Original-Cartridge/dp/B00UBMOIOQ/ref=sr_1_1?ie=UTF8&qid=1522959716&sr=8-1&keywords=508x%2Bblack&th=1  
+
 # Purchasing Lab Items
 Office supplies are used daily and require regular restocking. Additionally, if equipment has been damaged, it may be necessary to order new items. Follow the steps below to request items that are running low or new items that are needed in the lab: 
 
