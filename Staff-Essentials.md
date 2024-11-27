@@ -72,6 +72,7 @@ Once your letter has been received, payroll may reach out to you regarding more 
 
 # Reimbursment Without NU Card
 Many types of expenses can be reimbursed by Northeastern. Refer to [Northeastern’s Human Resource Knowledge Base](https://service.northeastern.edu/hr?id=kb_article&sys_id=55462db2973f8ed007f136f6f053af26&table=kb_knowledge) and [Policy on Travel & Expense Reimbursement](https://policies.northeastern.edu/policy306/) for up-to-date information.
+<br>
 <br> `Disclaimer: Any information provided below may not be accurate and up-to-date. Please confirm with HR for the most current policies.`
 
 ## Full-Time Benefit Eligible Staff
