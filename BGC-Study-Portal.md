@@ -22,3 +22,13 @@ As of July 26, 2024, we have introduced a feature that allows you to duplicate a
 6. Give the new study a new upload directory
 7. Select "Submit"
 8. Confirm that you see the study you created under active studies 
+
+Audrey or a programmer will need to follow these steps:
+
+1. Log in to AWS and navigate to bgcgamfiles → PART/ → Studies/. Create a new folder using the acronym for your new study.
+2. Go to the study you duplicated, and download all the batteries, conditions, and protocols from each corresponding folder. You will need to download each file individually.
+3. Organize the downloaded files into separate folders, ensuring the folders are named exactly as follows (without slashes):
+   * Battery
+   * Conditions
+   * Protocols
+4. Once the folders are ready, upload them to the new folder you created in step 1.
