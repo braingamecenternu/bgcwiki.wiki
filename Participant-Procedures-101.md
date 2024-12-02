@@ -17,7 +17,79 @@ Thank you once again for your participation.
 > Approved by Aaron on 7/24/24. 
 
 # Recruitment Databases & Efforts
-Really important info about different recruitment databases we have used now and in the past. 
+
+## StudyKIK
+
+### What is StudyKIK?
+StudyKIK is a recruitment platform that connects participants and researchers. For more information, check out https://studykik.com/about. 
+
+### How to enroll a study with StudyKIK
+Navigate to: https://studykik.com/sites/recruitment and submit your email address to get in contact with a StudyKIK representative. Someone from StudyKIK will email you soon after to schedule a brief call to go through the study details and StudyKIK’s recruitment process. Have the following information ready before the call: 
+<br>
+* Recruitment goal (n) 
+* Population (age range, any exclusion criteria, any required criteria) 
+* Study info (brief description of what the participants will be doing, time commitment, number of sessions, study location) 
+* Compensation 
+<br>
+After the call, StudyKIK will send an email with a proposal including various plans to choose from. The plan that you choose should be based off of the original recruitment budget, however this will ultimately be decided by the PIs. Once you have chosen a plan, contact the StudyKIK representative to let them know what you decided on. They will most likely ask to speak on the phone quickly to confirm details and to get credit card information. 
+
+### Confirmation
+Once everything has been confirmed and credit card information has been given, you will receive an email with the subject line “Order Confirmation for your __ Study” from StudyKIK. This email will include the invoice/receipt. 
+<br>
+<br>
+You will also receive an email with the subject line “Welcome to StudyKIK”. This will include a link to set up your StudyKIK password so you can view and manage your study. See the next section for how to navigate this platform. 
+
+### Navigating StudyKIK Researcher Platform
+#### Home
+The home tab shows you a list of all your active studies. You can search for a specific study using the search bar at the top. Click on the study you wish to view to navigate to the study page.
+<br>
+<br>
+<img width="800" alt="StudyKIK_Home" src="https://github.com/user-attachments/assets/98f9df32-7775-4439-9073-3c87decaf156">
+#### List Study
+#### Your Studies
+You can also view study pages using this tab. You can choose which study to view by using the drop-down menu at the top left corner. 
+<br>
+<br>
+<img width="460" alt="StudyKIK_YourStudies" src="https://github.com/user-attachments/assets/cda27e9e-e04e-48d9-b582-8d618895212c">
+<br>
+<br>
+This tab will show you all potential participants who have expressed interest in your study. When a new participant signs up, they will show up under “Potential Participant”. You can click on them to view their contact and demographic information. You can either message them through the StudyKIK portal or you can email or call them using their contact information provided. 
+<br>
+<br>
+You can also move participants to other stages in the portal (Screening, Pending Consent, Screen Failed, Randomized, and Ineligible). 
+#### Messages
+Here, you can message participants directly from the StudyKIK portal. You can search for a specific participant using the search bar in the top left corner. When you click on a participant, you will see all messages sent and received from them and also the participant information on the right-hand side. 
+#### Patient Database
+This tab allows for more advanced search features for finding specific participants. You can filter by sex, age range, status, and/or BMI. You can also use this to gather specific participants to bulk message.  
+
+## CHADD
+
+### What is CHADD?
+CHADD, or Children and Adults with Attention-Deficit/Hyperactivity Disorder, is a support platform for people with ADHD that connects adults and children with ADHD to educators, researchers, and other support organizations. You can post an ADHD relevant research study on their online community boards for **free**! For more information, check out https://chadd.org/about/. 
+
+### How to post a study on CHADD
+To post a study on CHADD, send an email to Rachel James at [post_a_study@chadd.org](mailto:post_a_study@chadd.org) with the following information:
+<br>
+<br>
+1. 1-Page overview which includes the following
+    * Purpose of the study
+    * Methodology
+    * Funding type (government, non-profit, for-profit) and source
+    * Date after which new study participants will no longer be accepted
+    * Contact name
+    * Contact's email and/or phone number
+2. Letter of approval from Institutional Review Board (IRB) for the Protection of Human Subjects
+3. Curriculum Vitae of investigator(s)
+<br>
+For more details on posting studies, go to https://chadd.org/research/.
+
+### Once your study has been approved
+You will receive an email reply saying that your study has been approved. The email will include a link to create a HeatlhUnlocked username so that you can promote and manage the study on CHADD’s online community boards. Create your username and share it with Jami Demuth ([Jami_demuth@chadd.org](mailto:Jami_demuth@chadd.org)) so that she can identify you as a researcher. You will be able to see and manage the study after doing this!
+
+## Recruitment Resources
+
+### Recruitment with the HIV+ Population
+To recruit participants for R21 HIV study (grad student: Morgan, study lead: Vy), we have compiled a list of recruitment locations that work with HIV+ population (e.g., research centers, LGBTQ+ centers, elder adult support groups, etc.). Refer to the [HIV Recruitment Spreadsheet](https://docs.google.com/spreadsheets/d/1tCASaoWn5epz6aF6lxmHu5qIJlhr8zkqMvKHf4tsQK0/edit?usp=sharing).
 
 # Working with challenging participants 
 coming soon from vy :) 
