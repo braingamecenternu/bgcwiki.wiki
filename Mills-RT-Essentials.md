@@ -157,3 +157,58 @@ Coming soon :)
 
 # RA Recruitment
 Research assistants are primarily recruited on the Mills campus through flyers. Recruitment should start at the beginning of the quarter so that there is ample time to interview and train RAs. Flyers can be found on the Mills Google Drive, and should be put up once a month when the previous flyers expire. Flyers must be printed in advance and stamped at Cowell building before posting. Refer to the [flyering protocol](https://docs.google.com/document/d/1v3t4V3QDuC5t2bTL6gHKAIs3cQjkq1BMeC6Yaw_C5yw/edit?usp=sharing) for more information on stamping and posting locations.
+
+# First Month as an ARC/Co-op
+This guide will walk you through the essential tasks for your first day as an ARC/Co-op, which focuses on familiarizing yourself with the lab setup and understanding the logistical details.
+## First Day
+Below is a checklist of important tasks ARCS/Co-ops should complete by the end of their first day.
+1. Arrive on campus and locate the lab.
+      * Drive to campus and find the [parking lot](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#lab-directions) near the Natural Sciences building.
+      * Once parked, head to the Natural Sciences Building (NSB) and find the lab.
+2. Connect to [Lab Wifi](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#wifi-account)
+3. Completing required trainings.
+      * By the end of your first day, make sure you have completed your CITI and GCP training. Once completed send a PDF of your certification to your supervising Research Technician (RT).
+      * Begin your TMoCA training and aim to finish this by the end of the week.
+<br> `Note: Ideally, CITI and GCP trainings should be completed PRIOR to your first day, because you cannot work at the lab till these are completed.`
+4. Parking permit
+      * Order a [parking permit](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#staff-parking).
+<br> `Note: Co-op students are unable to receive a Staff Parking pass, but you can reserve a Commuter Student parking pass if you are living off-campus or a Resident Student parking pass if you are living on campus. 
+`
+5. Receive your keys
+      * Your supervisor will request a set of keys for you. Once you have been notified that they are ready for pick-up, head to [CPM113](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#campus-map) to pick them up.
+<br> `Note: ARCs/Co-ops having their own key is essential for accessing the lab. There are some days where only the ARC/Co-op and RAs will be present in the lab, thus the ARC/Co-op has to be able to unlock all of the doors`
+5. Take a tour of the [lab space](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#lab-space).
+      * ARCs/Co-ops should familiarize themselves with the lab and locations of important materials such as iPads, styluses, batteries, puck light remotes, headphones, cables, cleaning supplies, document locations, etc.
+6. Create an [NU Lab Macbook profile](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#creating-an-nu-lab-macbook-profile).
+7. Using your personal computer, log into the [three lab accounts](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#changing-your-workday-location).
+      * Your supervising RT will need to give you access to the lab's NU Outlook.
+8. Access protocols using the Mills Brain Game Center GMail
+      * In Google Drive, select My Drive. Open the folder of any active studies, and within the Materials Folder find and read through the protocols.
+9. Find important spreadsheets and documents
+      * Locate the training schedule, logsheets, and participant info sheet
+10. Create a Google Voice Phone Number
+      * Lab members use Google Voice to call participants. When off-shift, your Google Voice voicemail should lead participants to lab's phone number. 
+      * Instructions can be found on the Mills Drive under "Protocols and Helpful Materials for ARCs & RAs".
+
+## First Week
+Throughout the first week, new ARCS/Co-ops will spend most of their time reading through study protocols and practicing. It is important to act as a participant to see how the session is run. After seeing an example of how the sessions are run, new ARCs/Co-ops can practice leading a session. It is essential to make these practice sessions feel as realistic as possible; therefore, the ARCs/Co-ops must practice filling out the log sheets, marking participants as present, and completing all of the necessary paperwork during a session. ARCs/Co-ops should practice all of the different scenarios in case the session does not go to plan to ensure they know what to do if these occur during a real session.
+1. Protocol review and study training
+      * Read through all protocols to gain a better understanding of study administration. Afterwards, complete the relevant study's protocol quiz.
+      * After reviewing the quiz, walk through the protocol with your peers and supervisor. Act as a participant for different sessions.
+      * Run mock-sessions with a lab member as your participant.
+      * Shadow sessions
+2. Continue and complete your TMoCA training.
+3. Accustom yourself with campus and learn all flyering locations.
+      * A flyering protocol w/ locations can be found on the Mills Drive under "Protocols and Helpful Materials for ARCs & RAs
+
+## By the End of the First Month
+ARCs/Co-ops should be able to run sessions, fill out the necessary paperwork for each session, and navigate the lab materials independently. They should have a strong understanding of protocols for active studies and should be able to train RAs to lead sessions on their own. ARCs/Co-ops will also help with scheduling and contacting participants via phone and email. It is also important to complete data verification daily and to properly scan study documents in a timely fashion. All documents should be reviewed to check if they are filled out correctly to ensure that data is being collected and organized by lab standards. Overall, ARCs/Co-ops should be able to do all of the following independently:
+1. Flyer across campus.
+2. Lead sessions.
+<br> `Note: Regardless of proficiency, ALWAYS use protocols during study administration`
+3. Verify data.
+4. Create participant profiles on BGC Apps.
+5. Train and lead RAs.
+6. Confidently schedule sessions for active studies.
+
+
