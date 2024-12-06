@@ -42,3 +42,15 @@ This page is dedicated to the Brain Game Center’s current Art and Logos. All f
 # Lab Art
 ## Recollect Posters
 
+<img width="700" alt="BGC Maribor Logo_Vertical" src="https://github.com/user-attachments/assets/0b6a87cc-b387-4d91-b558-31c3759d40e3">
+
+[Recollect1_Yvette Chen.pdf](https://github.com/user-attachments/files/18042302/Recollect1_Yvette.Chen.pdf)
+
+<img width="700" alt="BGC Maribor Logo_Vertical" src="https://github.com/user-attachments/assets/7830d03e-6188-4850-8f5c-6296fddcc39c">
+
+[Recollect2_Yvette Chen.pdf](https://github.com/user-attachments/files/18042359/Recollect2_Yvette.Chen.pdf)
+
+<img width="700" alt="BGC Maribor Logo_Vertical" src="https://github.com/user-attachments/assets/38e6dda2-3a47-4f06-a80c-190f3484f8d2">
+
+[Recollect3_Yvette Chen.pdf](https://github.com/user-attachments/files/18042366/Recollect3_Yvette.Chen.pdf)
+
