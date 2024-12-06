@@ -22,6 +22,8 @@ Swipe down twice from the top of the screen to show Quick Settings. Tap the Sett
 
 Please bring all electronics to the Psychology Building, specifically to the Business Office in PSYC 1111. Let the staff know that these items need to be disposed of, and they will guide you to the appropriate drop-off location.
 
+# Lab Phone Number 
+The lab phone number for UCR is (951) 827-2054 and is provided by the university. 
 
 # Participant Parking Permits
 Participants who require a parking permit are allowed to park in the “Psychology Client” parking spots at the front of Lot 6. Parking permits are given to participants when they enter the lab, and should be returned to their appropriate location once their session is done for the day. Participant parking permits are limited, and should not be offered to participants unless they have no other mode of transportation.
