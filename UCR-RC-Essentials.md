@@ -22,6 +22,10 @@ Swipe down twice from the top of the screen to show Quick Settings. Tap the Sett
 
 Please bring all electronics to the Psychology Building, specifically to the Business Office in PSYC 1111. Let the staff know that these items need to be disposed of, and they will guide you to the appropriate drop-off location.
 
+# Lab Keys
+
+Keys for rooms managed by the Psychology Department are distributed through the Psychology Office. To request a key for a lab, Audrey will email Jay and cc the Psychology Office with the key number. Once the key is ready, the individual will need to visit the Psychology Office to sign a form and collect their key(s). In general, keys are issued primarily to senior personnel.
+
 # Lab Phone Number 
 The lab phone number for UCR is (951) 827-2054 and is provided by the university. 
 
