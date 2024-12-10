@@ -64,3 +64,37 @@ To add an article, first select “Posts” from the left column of your [dashbo
 ## Removing Articles
 Articles may need to be removed if they are dated or to preserve formatting (the total number of articles should always be a multiple of 3). To remove an article, first select “Posts” from the left column of your [dashboard](https://bgc.provost.northeastern.edu/wp-admin/). From the posts listed, hover over the article you are trying to delete and press “Trash”.
 <br>[![Tutorial](https://github.com/user-attachments/assets/f5bfb582-22fb-436a-8484-1665158e8b89)](https://www.youtube.com/watch?v=2nEM0dRNidc)
+
+# Advanced Website Edits
+Once you have mastered the basics, you can learn more about advanced website elements that help you edit things like design, navigation, and other operational components. Many of the advanced features discussed below will require you to possess higher permissions on WordPress. To check if you have the highest level of permissions, open your WordPress Dashboard. If the column on the left does NOT include the “Appearance” tab, you will need to request additional permissions from Audrey.
+
+## Menus
+Menus allow website visitors to navigate to different pages and even specific modules within a page. To edit or create menus, hover over “Appearances” found in the left column of your dashboard. Then, select “Menus”. Once on the Menus page, use the dropdown to select which Menu you would like to edit or select “Create a new menu” to make a new one. To add a menu to a page, create a Menu module.
+### Adding a Menu Item: Page
+To add a new selection to your menu that directs users to a different page of the website, click the “Pages” dropdown on the left. Then, check the box for any pages you want to add. Once selected, click “Add to Menu”.
+
+<img width="226" alt="Screenshot 2024-12-10 at 1 53 34 PM" src="https://github.com/user-attachments/assets/8bc97b6d-53c8-4a47-bb40-5147d6b7df32">
+
+Once added to the Menu, you can click the drop-down arrow to edit each item’s navigation label. The navigation label is the text website viewers will see for a specific item on your menu. Click save once you are done.
+
+<img width="479" alt="Screenshot 2024-12-10 at 1 54 04 PM" src="https://github.com/user-attachments/assets/a52160bf-e4f2-48a1-8593-e7acf2306a5f">
+<img width="478" alt="Screenshot 2024-12-10 at 1 54 28 PM" src="https://github.com/user-attachments/assets/c45250c4-19ac-4a46-96ee-774146a1c4c0">
+
+
+### Adding a Menu Item: Module
+Menus can also be used to navigate to different parts of a page. To create a module item, select the “Custom Links” dropdown on the left. Then, in the URL box, type in a # and the module’s [anchor link](https://docs.google.com/document/d/1HnpNMJThDRqgg9pL0c6l3RK7tdRj-iaSe69ZhDrYwKQ/edit?tab=t.0#bookmark=id.pe613hulr0kn) (e.g. #anchorlink). In the link text box, enter the title you would like to be seen on the menu. Once entered, click “Add to Menu”. Click save once you are done.
+
+<img width="302" alt="Screenshot 2024-12-10 at 1 52 11 PM" src="https://github.com/user-attachments/assets/4079ce94-d699-4ca0-a753-7db2ffef9aa8">
+
+### Structuring Menus
+The order of items on the edit screen is the order in which the items will appear on the menu. To adjust the order, hover over an item and drag it to the desired location.
+
+Menus can also have sub-items. To make an item a sub-item, drag it under the item you want it to be under. Then, drag the item slightly to the right, and it will become a sub-item. Click save once you are done. In the example below, Career’s sub–item is Research, which has a sub-item of both Graduate and Undergraduate students.
+
+<img width="496" alt="Screenshot 2024-12-10 at 1 51 29 PM" src="https://github.com/user-attachments/assets/620be325-f43f-4280-a399-0031014dbbd1">
+
+## Anchor Links
+Anchor Links
+Anchor links function similarly to URLs, and allow for hyperlinking to navigate within pages to specific modules. To create an anchor link for a module (allowing it to be hyperlinked to), open the module’s settings. Then, click on “Advanced” and select the “CSS ID & Classes” dropdown. In the CSS ID area, type in a brief and relevant tag to be the module’s hyperlink.
+
+<img width="557" alt="Screenshot 2024-12-10 at 1 51 09 PM" src="https://github.com/user-attachments/assets/30e15007-7a18-4739-9bc9-82a5fd939689">
