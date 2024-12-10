@@ -82,7 +82,7 @@ Once added to the Menu, you can click the drop-down arrow to edit each item’s 
 
 
 ### Adding a Menu Item: Module
-Menus can also be used to navigate to different parts of a page. To create a module item, select the “Custom Links” dropdown on the left. Then, in the URL box, type in a # and the module’s [anchor link](https://docs.google.com/document/d/1HnpNMJThDRqgg9pL0c6l3RK7tdRj-iaSe69ZhDrYwKQ/edit?tab=t.0#bookmark=id.pe613hulr0kn) (e.g. #anchorlink). In the link text box, enter the title you would like to be seen on the menu. Once entered, click “Add to Menu”. Click save once you are done.
+Menus can also be used to navigate to different parts of a page. To create a module item, select the “Custom Links” dropdown on the left. Then, in the URL box, type in a # and the module’s [anchor link](https://github.com/braingamecenternu/bgcwiki/wiki/Editing-the-BGC-Website#anchor-links) (e.g. #anchorlink). In the link text box, enter the title you would like to be seen on the menu. Once entered, click “Add to Menu”. Click save once you are done.
 
 <img width="302" alt="Screenshot 2024-12-10 at 1 52 11 PM" src="https://github.com/user-attachments/assets/4079ce94-d699-4ca0-a753-7db2ffef9aa8">
 
