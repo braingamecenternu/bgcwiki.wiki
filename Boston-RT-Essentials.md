@@ -67,9 +67,56 @@ We can ship packages through the mailroom in the Renaissance Park Building using
 
 ## Creating Return Labels
 Coming soon! 
- 
 
-## ISEC
+## ISEC Mail/Package Receiving Protocol
+The purpose of this protocol is to streamline the handling and delivery of mail and packages to ensure timely distribution and reduce the burden on staff, particularly in ISEC. Staff should be mindful of the burden we place on ISEC and report any issues promptly to their supervisors. If concerns arise regarding the protocol at any time, please let your supervisors (i.e, PIs + Audrey) know immediately. 
+### Procedures
+**1. Initial Receipt of Mails/Packages**
+   * ALL incoming mail and packages will be delivered to the bullpen area where RTs (i.e., Giancarlo, Jessica, and Vy) are stationed.
+* An RT on shift in the bullpen must sign for all incoming packages to acknowledge receipt. You will need your NU ID to sign for packages.
+* If a delivery attempt is unsuccessful (i.e., RT is not there to sign), then mail staff will try again the next day.  
+    * Oftentimes, Joe will send out an email to all PIs and RTs informing that we have a package, and ask for a time when an RT is in the bullpen to make a delivery. When Joe sends out the email, an RT should reply to him with a time frame when they will be available to receive the package at the bullpen.
+
+**2. If unable to deliver package(s) after two attempts to the Bullpen:**
+* The package(s) will be held in the mailroom located in 129 ISEC and Aaron and / or Susanne will receive a photograph of the package(s) via email.
+* Aaron and / or Susanne will notify RTs of package(s) in the mail room.
+* Packages should be collected from the room by the next day.
+
+**3. Accessing Packages in the Mailroom (129 ISEC)**
+* During Working Hours (9AM - 5PM)
+    * An RT should find Joe to open the mailroom door
+* After Hours
+    * Susanne and Aaron are the only ones authorized to have keys and must not hand them to others.
+    * They can grab the packages if needed urgently.
+
+**4. Package Distribution**
+* Once a package is received, RTs will determine the final destination of the packages:
+    * Hurtig
+    * To a staff member that ordered the item 
+    * Expensive / High-priority items that do not have a planned location, can be placed in Aaron’s office until it is known where they will be stored.
+* Packages should be distributed to their intended locations within **one working day**.
+    * If one working day is not feasible (e.g., the package arrives at 4:30pm and you end your day at 5pm), they can be stored in Aaron’s office for an extra day if needed. 
+
+**5. Responsibilities**
+* Bullpen Staff (Jessica, Giancarlo, Vy):
+    * Sign for incoming packages in the bullpen
+    * Grab packages from mailroom as needed
+    * Distribute packages 
+    * Take photos of package contents and send them to RT Slack channel for inventorization
+* Aaron and Susanne:
+    * Notify RTs of packages in mailroom
+    * Collect packages from the mailroom during non-working hours if needed.
+* Joe
+    * Provide access to the mailroom during working hours.
+
+**Key Points**
+* Timely and efficient distribution of packages is crucial.
+* The bullpen acts as the central point for initial package handling.
+* Aaron’s office is used as a staging ground when necessary.
+* Security and access to mailroom keys must be strictly controlled.
+* The protocol aims to reduce staff burden and address high burnout rates in ISEC.
+
+
 ## Hurtig 
 Generally, we do not ship directly to Hurtig. However, there are some exceptions such as delivery of oversized items.
 ### Receiving oversized items
