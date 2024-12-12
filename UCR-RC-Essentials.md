@@ -1,3 +1,22 @@
+# Directions to the UCR Brain Game Center 
+One often overlooked aspect of directing staff and participants to the lab is providing clear guidance on how to get there and where to park. This is especially important given that the lab's on-campus location can be confusing for visiting participants, new staff members, and undergraduate students. Additionally, the lab's previous location at University Village may still lead to confusion among returning visitors accustomed to the former parking and access arrangements. You’ll most likely encounter some questions regarding these matters throughout your time at the center. Use the guide below to help address these concerns.
+
+## Parking at UCR
+
+### Participants
+Although many of our participants are undergraduate students who already have parking permits or are familiar with the campus, some participants may still require a parking permit and directions to the lab. This is especially common for older adults and other community members who may be unfamiliar with the UCR campus. If a participant is in need of direction, advise them using the steps below
+
+Direct the participant to Lot 6, located next to the Psychology Building at UCR by sending these instructions. We have temporary parking passes available at the lab that participants can use while they visit. These passes are located in the coordinator room in Room 127. It is best to confirm whether a participant will require a pass in advance that way a research assistant or other staff member can meet them at Lot 6. This allows a more seamless experience for the participant and ensures that they won’t get a ticket on the way back to their car from the lab. Do not forget to retrieve the parking pass from the participant after the end of their session!
+
+### Lab Members
+Similar to student participants, undergraduate research assistants are likely to already have parking permits or established arrangements for commuting to and from campus. However, some research assistants or staff members who are not students may still require a parking permit to work in the lab. While UCR does not provide parking permits for lab staff, there are alternative options available for them to consider. 
+
+Consider the list of different parking permit options available for faculty/staff. As of the Fall 2024 quarter, the necessary/recommended pass required to park in Lot 6 is the Blue pass since the lot is in a “blue parking pass zone”. Alternatively, you can purchase the Gold pass if it better suits your overall needs which lets you park in Lot 30 across from Lot 6. These passes can be purchased for different rates in different quantities (7-day, quarterly, 10-pack, etc.). Refer to the [rates](https://transportation.ucr.edu/faculty-staff-permit-rates) and [parking maps](https://transportation.ucr.edu/maps) links to see what option may be best for you.
+
+## Getting to the Lab from Lot 6
+For Participants and Staff: Send the following instructions to participants or staff members (save as pdf) to assist them with finding the lab: https://docs.google.com/document/d/1AvygQIClRmT72esicBEmXbeLUEcQvozvTsRm2WPgltQ/edit?tab=t.0 
+
+
 # Disposing Electronics 
 
 The psychology department can assist us in responsibly disposing of electronic devices. Any devices that can no longer run our apps, are damaged, or are no longer useful in the lab must be thoroughly wiped of all data prior to disposal. Follow the instructions below to prepare devices for disposal. 
