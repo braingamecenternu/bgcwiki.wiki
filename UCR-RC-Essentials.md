@@ -49,6 +49,54 @@ Keys for rooms managed by the Psychology Department are distributed through the 
 # Lab Phone Number 
 The lab phone number for UCR is (951) 827-2054 and is provided by the university. 
 
+# Letter of Recommendation Process
+Letters of Recommendations (LORs) are requested throughout the quarter by research assistants who are presently working for us or have worked for us in the past. Staff members and student ARCs may also request letters of recommendations however these are less frequent and may be dealt with in a different manner depending on who their supervisor is and who they worked most closely with. If someone submits a LOR request or is asking for one, follow the steps below to guide yourselves through the process.
+
+## LOR Request
+For research assistants, the process begins with them requesting their letter of recommendation. Instructions for this can be found on the last page of the syllabus. If they are a previous RA from the lab, send them the last page from the current quarter syllabus as this will always contain the most recent, updated contacts. This syllabus page gives detailed instructions of what information the RA should include such as program information, submission deadlines, how far in advance they should request, who they should make the request to, the email template for them to use when requesting, etc. 
+
+On occasion, an RA may use an older version of the syllabus and cc staff/personnel who are no longer involved in the lab. If you are included in an email chain where this occurs, please forward the email to anyone who may need to be cc’d. You can confirm this by comparing email contacts on the current quarter syllabus page. As of writing this guide, the current email contacts RAs should submit their request to is Aaron (a.seitz@northeastern.edu) with Audrey (a.carrillo@northeastern.edu) and Diego (djacu001@ucr.edu) cc’d.
+
+## Sending the LOR Request Form  
+Once the RA requests a LOR through email, Aaron will reply to the RA confirming whether we’ll submit their letter request, whether we need additional information, or if there’s any other conflicts that would prevent us from doing so. On occasion, Audrey may also respond in the event that Aaron does not. At this point, it would also be good to start adding information into the [LOR Tracker](https://docs.google.com/spreadsheets/d/1ytYk5_UrmXk6B7FNz69stB74aySK_Dy912PllCZf3Qs/edit?gid=0#gid=0) (programs, deadlines, etc.)
+
+If the request is approved, the RA will receive an email from Aaron/Audrey with the following content - notably, requesting them to submit the [Letter of Recommendation Request Form](https://forms.gle/NNvNEC6M3Gyf523F7).
+* Hi [insert RA Name],
+* Thank you for reaching out regarding a letter of recommendation and congratulations on making it to this step in your applications. Please fill out the Letter of Recommendation Request Form to advance in this process and advise when the form has been submitted.: https://forms.gle/NNvNEC6M3Gyf523F7. 
+* Please provide detailed and thoughtful responses, as this information will help us craft a strong and personalized recommendation for you. Kindly note that we require [X] weeks to prepare the letter, so please ensure the form is submitted by [Insert date deadline]
+* If you have any questions or need assistance, please let us know.
+* Best,
+* [Insert Email Signature]
+
+Note, that we require at least 2 weeks to turnaround their LOR so the deadline given for them to submit this form should reflect this. Adjust the deadline as needed.
+
+Once the RA advises that they have completed the LOR Request Form, Audrey will reach out to the research coordinator(s) to begin writing the Letter of Recommendation. 
+
+## Writing the LOR
+To start, you’ll want to make use of the provided templates within the “LOR To-Do” folder. The templates you’ll want to look for are the ones beginning with “LOR_template_v3.0_”. There are 3 versions based on the research assistant’s pronouns which can be found in the “L column” of the [LOR Request Form (Responses)](https://docs.google.com/spreadsheets/d/1ITwl3ldc1wYAQyhEwgQ32ywT8zZQ7XKB_Zf9Ee1lObA/edit?gid=1957714142#gid=1957714142) sheet. You should always double check this as names/gender should not be left to assumption. Make a copy of the correct template and rename it based off the following format: “LOR_RA First and Last Name”
+
+### LOR Guidelines
+Writing Guidelines
+* Make edits as suggestions when editing the form. Audrey will review after you are finished and accept suggestions/provide comments for revisions from there. 
+* Use “find and replace” to make mass edits. For example, it is incredibly helpful to find and replace “[Name]” with the RAs first name to make the edit in one streamlined action.
+* Identify the purpose and audience for the LOR. A letter written for example, to a highly-competitive medical residency program will necessarily look much different from a letter written to a graduate program or an internship.
+* Utilize the [LOR Request Form (Responses)](https://docs.google.com/spreadsheets/d/1ITwl3ldc1wYAQyhEwgQ32ywT8zZQ7XKB_Zf9Ee1lObA/edit?gid=1957714142#gid=1957714142) sheet to assist in the letter’s content. It is worth double checking the accuracy of the responses where warranted (project involvements, poster presentations, RA attendance from previous quarters, etc).
+* Do not refer to studies in our lab with our nicknames for them (i.e., PLFest, R21). Instead, refer to them by the studies research focus/intention (i.e., vision training study, older adult working memory training study).
+* Make adaptations to the LOR template as needed. For example, maybe the RA’s performance in the lab does not warrant an “outperformed the rest in efficiency and quality of work” as described in the template. Make an adjustment in language to be more reflective of their performance or scrap the statement all together. 
+* While we don’t want to inflate the RAs performance in the lab, we don’t want to “punch down” at them either.  The letter should be a fair assessment of the RAs performance. 
+
+General Guidelines
+* Involve assistant research coordinators (ARCs) and other relevant staff members who may be able to weigh in or assist with writing the LOR where applicable. Typically this will be lab staff who have worked closely with the research assistant in a supervising role. Do NOT request input from the research assistant’s peers.
+
+Once you have completed any requested revisions, submit to Audrey for final review. Once approved, we can advance to the next step. 
+
+## Send LOR to Aaron for Submission. 
+Once the LOR is complete, Audrey will send Aaron a link to the LOR document for final submission in a separate email. The RA should NOT be sent the letter of recommendation directly. Instead, update the RA of their LOR status using the following email template: 
+* Hello [Insert RA Name],
+* Your letter of recommendation is ready for submission. Please make sure the submission links are sent to Aaron ([a.seitz@northeastern.edu](mailto:a.seitz@northeastern.edu)) 1-2 weeks before they are due. If you notice that your letter has not been submitted as the deadline is approaching, please send him an additional reminder to submit. Let me know if you have any further questions or concerns.
+* Best,
+* [Insert Email Signature]
+
 # Participant Parking Permits
 Participants who require a parking permit are allowed to park in the “Psychology Client” parking spots at the front of Lot 6. Parking permits are given to participants when they enter the lab, and should be returned to their appropriate location once their session is done for the day. Participant parking permits are limited, and should not be offered to participants unless they have no other mode of transportation.
 ## Requesting Another Participant Parking Permit
