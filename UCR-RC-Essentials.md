@@ -413,3 +413,51 @@ MRI Safety training is required to ensure that all personnel are knowledgeable a
 4. Calendar Access
    * While you are in the process of shadowing sessions, you will coordinate with the MRI technologist to grant you access to the UCR CAN calendar. It will be visible on your personal email’s Google Calendar.
    * This is a shared google calendar with other labs at UCR so we should not be moving any other lab’s scheduled blocks. 
+
+# Shredding Confidential Documents 
+Proper document disposal is essential for maintaining confidentiality and compliance with privacy regulations at UCR. Shredding sensitive documents helps protect personal information and ensures that university records are handled securely. Follow these steps to ensure that your documents are shredded correctly.
+
+1. All documents designated for shredding will be stored in Olmsted 130, in the cabinet closest to the printer. The box containing the documents can be found in the first pull-out drawer.
+2. Please verify that all documents in the box have been uploaded to the correct location in the BGC Drive. Once confirmed, seal the box.
+3. Before transporting the box, please place a new one inside the drawer. This will be used for RA’s to store documents that are ready for shredding.
+4. Take the box to the Psychology Office. Note, that if it's too heavy to carry, you can go there first to request a cart.
+5. Inform the front desk staff that you are there to drop off documents for shredding. They will direct you to the appropriate room to unload. After unloading the box, please return the cart if one was used.
+
+# Lab Space: Olmsted 127
+The UCR Brain Game Center comprises two rooms: Olmsted 127 and 130. In Room 127, there is a shared common area and four distinct rooms. The majority of the space is allocated as dedicated work areas for research assistants and staff, with two rooms specifically designated for a PLFest station and a storage area.
+
+## 127: Common Area
+The common area serves as a shared space where staff and research assistants can take breaks or enjoy their lunch. Lab materials, including cleaning and office supplies, are stored in the cubby located to the left.
+
+## 127A: RA Office
+This office is a dedicated workspace for our research assistants to review materials before assisting participants or to complete their testing assignments. This room can be turned into a training room in the future if studies demand it. 
+
+## 127B: Staff Office
+This office space is reserved for our staff.
+
+## 127C: Storage Room
+Room 127C serves primarily as a storage area for electronic devices, including iPads and Amazon tablets. Additionally, it houses shipping materials for online studies and the "build machine," a tool utilized by our programming team.
+
+## 127D: PLFest Station #10-12
+Room 127D is designated for our fourth PLFest station. This station is equipped with puck lights on the door and on the wall to the right of the door. The remaining three stations are located in Room 130.
+
+# Lab Space: Olmsted 130
+Olmsted 130 is UCR’s second lab space, dedicated solely to running research participants. The lab includes a central common area and five adjoining rooms. Participant check-ins and check-outs are conducted in the common area, while the adjoining rooms host the PLFest, MNRead, and BGC Science stations.
+
+## 130: Check-In Station
+The main area in Room 130 serves as the designated location for participant check-ins and check-outs. Research Assistants are responsible for preparing study materials at the start of the day and storing them in the cabinet closest to the telephone. Study-related paperwork, such as consent forms, MNRead charts, and eye charts, is stored in the cabinet to the left, next to the printer. This cabinet also contains the designated box for documents requiring shredding. For additional details, please refer to the guidelines in Shredding Confidential Documents.
+
+## 130A: Training Room
+Room 130A is currently designated for administering the PLFest assessment and BGC Science activities. It will also serve as a training room for future studies, such as WIRCS and any studies that require little to no interaction with RAs. Study materials for these activities are stored in the file cabinet located nearest to the telephone in the main area of Room 130.
+
+## 130B: PLFest Stations #4-6
+Room 130B houses our second PLFest station. It has a total of three stations, with puck lights installed on the wall to the right of the door.
+
+## 130C: PLFest Stations #7-9
+Room 130C is home to our third PLFest station. It has a total of three stations, with puck lights installed on the wall to the right of the door.
+
+## 130D: MNRead Room
+Room 130D is designated for administering the PLFest assessments MNRead and the Eye Chart test. The room contains a cabinet used for storing office and cleaning supplies, such as paper, disinfecting sprays, pens, sticky notes, and other related materials.
+
+## 130E: PLFest Stations #1-3
+130E is our first PLFest station. It has a total of three stations, with puck lights installed on the wall to the right of the door.
