@@ -399,3 +399,17 @@ At minimum, there should be two Wi-Fi Points in the Brain Game Center. The first
    * Reset the [Additional Wi-Fi Points](https://www.youtube.com/watch?v=_Xrkuk1-I7E).Unplug the wi-fi point and wait 15 seconds.Hold down the button located on the back of the Google Wi-Fi Device
 Plug in the Power Cord → continue to hold down the button until the device flashes blue.
 Wait 10 minutes for the device to reset. Follow the instructions for ‘Setting Up Additional Wi-Fi Points’
+
+# MRI Training Protocol
+MRI Safety training is required to ensure that all personnel are knowledgeable about the unique risks associated with running an MRI session and are equipped to maintain a safe environment for participants and staff. The training will emphasize the importance of following established safety protocols, understanding equipment operation, and recognizing potential hazards within the MRI suite. By completing this training, you will be prepared to conduct MRI sessions safely and effectively. 
+
+1. Schedule the Safety Training Session
+   * An ARC/RC will help you coordinate with the MRI technologist to schedule a dedicated safety training session on the UCR CAN.
+2. Training and Assessment
+   * The MRI technologist will show you a training video and a presentation on the safety protocols they have in the Neuroimaging center. 
+   * You will then take a quiz and when you pass, you will now be eligible to run MRI sessions.
+3. Shadowing
+   * An ARC/RC will have you shadow at least 3 MRI sessions. Be sure to ask questions and follow the current protocols closely to understand how to safely administer the scripts and turn on/off equipment. 
+4. Calendar Access
+   * While you are in the process of shadowing sessions, you will coordinate with the MRI technologist to grant you access to the UCR CAN calendar. It will be visible on your personal email’s Google Calendar.
+   * This is a shared google calendar with other labs at UCR so we should not be moving any other lab’s scheduled blocks. 
