@@ -427,39 +427,52 @@ Proper document disposal is essential for maintaining confidentiality and compli
 
 # Lab Space: Olmsted 127
 The UCR Brain Game Center comprises two rooms: Olmsted 127 and 130. In Room 127, there is a shared common area and four distinct rooms. The majority of the space is allocated as dedicated work areas for research assistants and staff, with two rooms specifically designated for a PLFest station and a storage area.
+<br>   <img width="519" alt="Screenshot 2024-12-13 at 12 02 59 AM" src="https://github.com/user-attachments/assets/848ef696-93d5-4a5f-ad7b-3e21c510adb5" />
 
 ## 127: Common Area
 The common area serves as a shared space where staff and research assistants can take breaks or enjoy their lunch. Lab materials, including cleaning and office supplies, are stored in the cubby located to the left.
+<br>   <img width="518" alt="Screenshot 2024-12-13 at 12 03 42 AM" src="https://github.com/user-attachments/assets/006b87ef-ada2-4f48-ba6b-e6e2235aa01d" />
 
 ## 127A: RA Office
 This office is a dedicated workspace for our research assistants to review materials before assisting participants or to complete their testing assignments. This room can be turned into a training room in the future if studies demand it. 
+<br>   <img width="517" alt="Screenshot 2024-12-13 at 12 04 10 AM" src="https://github.com/user-attachments/assets/6b61f2f1-69ac-4277-8484-8a784236b5cc" />
+
 
 ## 127B: Staff Office
 This office space is reserved for our staff.
+<br>   <img width="517" alt="Screenshot 2024-12-13 at 12 04 32 AM" src="https://github.com/user-attachments/assets/4f831115-1625-4091-ae54-411901afe677" />
 
 ## 127C: Storage Room
 Room 127C serves primarily as a storage area for electronic devices, including iPads and Amazon tablets. Additionally, it houses shipping materials for online studies and the "build machine," a tool utilized by our programming team.
+<br>   <img width="518" alt="Screenshot 2024-12-13 at 12 04 54 AM" src="https://github.com/user-attachments/assets/750d4675-8aab-4602-84df-bf968876ec89" />
 
 ## 127D: PLFest Station #10-12
 Room 127D is designated for our fourth PLFest station. This station is equipped with puck lights on the door and on the wall to the right of the door. The remaining three stations are located in Room 130.
+<br>   <img width="517" alt="Screenshot 2024-12-13 at 12 05 15 AM" src="https://github.com/user-attachments/assets/a0a8fee7-1d9b-4d7d-bc65-d80f083915c6" />
 
 # Lab Space: Olmsted 130
 Olmsted 130 is UCR’s second lab space, dedicated solely to running research participants. The lab includes a central common area and five adjoining rooms. Participant check-ins and check-outs are conducted in the common area, while the adjoining rooms host the PLFest, MNRead, and BGC Science stations.
 
 ## 130: Check-In Station
 The main area in Room 130 serves as the designated location for participant check-ins and check-outs. Research Assistants are responsible for preparing study materials at the start of the day and storing them in the cabinet closest to the telephone. Study-related paperwork, such as consent forms, MNRead charts, and eye charts, is stored in the cabinet to the left, next to the printer. This cabinet also contains the designated box for documents requiring shredding. For additional details, please refer to the guidelines in Shredding Confidential Documents.
+<br>   <img width="507" alt="Screenshot 2024-12-13 at 12 05 37 AM" src="https://github.com/user-attachments/assets/c03f9a45-4470-4e2c-a2d3-f94e1bb847c2" />
 
 ## 130A: Training Room
 Room 130A is currently designated for administering the PLFest assessment and BGC Science activities. It will also serve as a training room for future studies, such as WIRCS and any studies that require little to no interaction with RAs. Study materials for these activities are stored in the file cabinet located nearest to the telephone in the main area of Room 130.
+<br>   <img width="511" alt="Screenshot 2024-12-13 at 12 06 16 AM" src="https://github.com/user-attachments/assets/f0fbbeef-1345-4d35-a7ae-a59c94cc94ed" />
 
 ## 130B: PLFest Stations #4-6
 Room 130B houses our second PLFest station. It has a total of three stations, with puck lights installed on the wall to the right of the door.
+<br>   <img width="512" alt="Screenshot 2024-12-13 at 12 06 43 AM" src="https://github.com/user-attachments/assets/203372cf-eba4-43c7-8387-6c86bce15cd3" />
 
 ## 130C: PLFest Stations #7-9
 Room 130C is home to our third PLFest station. It has a total of three stations, with puck lights installed on the wall to the right of the door.
+<br>   <img width="512" alt="Screenshot 2024-12-13 at 12 07 06 AM" src="https://github.com/user-attachments/assets/6a255970-99f0-4822-b1b2-dc5752e09bd3" />
 
 ## 130D: MNRead Room
 Room 130D is designated for administering the PLFest assessments MNRead and the Eye Chart test. The room contains a cabinet used for storing office and cleaning supplies, such as paper, disinfecting sprays, pens, sticky notes, and other related materials.
+<br>   <img width="510" alt="Screenshot 2024-12-13 at 12 07 24 AM" src="https://github.com/user-attachments/assets/d841580a-5ab2-40a2-9bce-ae3af38d7d5d" />
 
 ## 130E: PLFest Stations #1-3
 130E is our first PLFest station. It has a total of three stations, with puck lights installed on the wall to the right of the door.
+<br>   <img width="509" alt="Screenshot 2024-12-13 at 12 07 43 AM" src="https://github.com/user-attachments/assets/f4107ce6-2383-433a-b698-947dab7487ce" />
