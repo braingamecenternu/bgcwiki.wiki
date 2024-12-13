@@ -418,6 +418,8 @@ MRI Safety training is required to ensure that all personnel are knowledgeable a
 Proper document disposal is essential for maintaining confidentiality and compliance with privacy regulations at UCR. Shredding sensitive documents helps protect personal information and ensures that university records are handled securely. Follow these steps to ensure that your documents are shredded correctly.
 
 1. All documents designated for shredding will be stored in Olmsted 130, in the cabinet closest to the printer. The box containing the documents can be found in the first pull-out drawer.
+<br>   <img width="490" alt="Screenshot 2024-12-12 at 11 59 18 PM" src="https://github.com/user-attachments/assets/f72a833b-6db2-49b0-843f-09a3b01e91c6" />
+
 2. Please verify that all documents in the box have been uploaded to the correct location in the BGC Drive. Once confirmed, seal the box.
 3. Before transporting the box, please place a new one inside the drawer. This will be used for RA’s to store documents that are ready for shredding.
 4. Take the box to the Psychology Office. Note, that if it's too heavy to carry, you can go there first to request a cart.
