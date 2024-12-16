@@ -15,9 +15,29 @@ Desks in the bullpen can be requested for paid staff and graduate students by em
  
 # Lab Space
 
-### Name Tags and Lab Coats
+## Name Tags
 
-It is important to wear your name tags lab coats because we house sensitive information, as well as expensive and delicate equipment in the various rooms that belong to the lab in Hurtig and ISEC. Wearing these will allow us to identify who belongs in the lab and who should not be allowed in. Here is our [Lab Coat/Name Tag Protocol](https://docs.google.com/document/d/1Y-w8R_38dcwTP5LAnbMdSS2MmSu_1pM49Jzpel1l9lc/edit?tab=t.0#heading=h.sgst11uz25xw) where more information about where to obtain these and other procedures are described. 
+Everyone in the lab must wear a name tag at all times. This includes Research Technicians, graduate students, undergraduate research assistants, post-docs, visitors, and participants. Wearing a name tag will help you be identified as belonging to the lab. It is important to wear your name tags because we house sensitive information, as well as expensive and delicate equipment in the various rooms that belong to the lab in Hurtig. Wearing your name tags will allow us to identify who belongs in the lab and who should not be allowed in. Name tags can be found in the check-in room (Hurtig 125 on hooks as shown). New name tags can be printed in the Google Slides file titled Name Tags. BGC/SMC Members should have their names printed on, but participants can just be labeled as such. 
+<br>   <img width="300" alt="Screenshot 2024-12-16 at 10 17 21 AM" src="https://github.com/user-attachments/assets/cc924a93-e693-4135-ae7b-28bec2b0b93a" />
+
+## Lab Coats
+
+Staff members running in-person studies or interacting with participants must wear lab coats. Lab coats provided by the lab can be found in black cubicles as depicted and should be returned there by the end of your shift. If the lab coat should be washed, please inform an RT and place it in the same cubicles on the bottom row. You are also welcome to purchase your own lab coat if you do not wish to share, but you must bring it to and from your shift.  
+<br>   <img width="350" alt="Screenshot 2024-12-16 at 10 18 00 AM" src="https://github.com/user-attachments/assets/b228c01f-9116-44df-a860-7ca3396854b3" />
+
+### Cleaning Procedures 
+
+RTs and ARCs are responsible for cleaning the lab coats on a bi-weekly basis. Any Lab coats that need to be washed should be done so at 12:40 PM every Thursday. RTs at SMC meetings can help set laundry to dry after 1:00 PM. Washer and dryer facilities are available for us to use in ISEC 6th floor in the bullpen, room 660C. You must have card access to enter the bullpen. If you do not have card access but have been assigned to help with laundry, please slack any RT.
+<br>   <img width="350" alt="Screenshot 2024-12-16 at 10 19 10 AM" src="https://github.com/user-attachments/assets/5c81c8a1-0c1d-4c6c-8de6-fcf37f580878" />
+<img width="350" alt="Screenshot 2024-12-16 at 10 19 25 AM" src="https://github.com/user-attachments/assets/923fec91-f388-40dc-add1-6c2e5dd1d01b" />
+
+Detergent is at Giancarlo’s desk in the bottom cabinet - Desk #71
+<br>   <img width="300" alt="Screenshot 2024-12-16 at 10 20 11 AM" src="https://github.com/user-attachments/assets/d79f26c2-a648-4fa5-b02b-55250a826b06" />
+
+### Washer and Dryer Cycles 
+For Washing: Press Power, then select → Delicates → 2nd Lowest Temp → 2nd Lowest Spin → 2nd Lowest Soil → Start  
+For Drying: Press Power, then select → Delicates → 2nd Lowest Temp → 3rd Lowest Dry Level → 2nd Lowest Time Dry → Start
+<br>   <img width="400" alt="Screenshot 2024-12-16 at 10 25 42 AM" src="https://github.com/user-attachments/assets/66084570-3fb5-4118-800f-a9f2af03a94c" />
 
 ## Hurtig
 
