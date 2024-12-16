@@ -35,8 +35,8 @@ Detergent is at Giancarlo’s desk in the bottom cabinet - Desk #71
 <br>   <img width="300" alt="Screenshot 2024-12-16 at 10 20 11 AM" src="https://github.com/user-attachments/assets/d79f26c2-a648-4fa5-b02b-55250a826b06" />
 
 ### Washer and Dryer Cycles 
-For Washing: Press Power, then select → Delicates → 2nd Lowest Temp → 2nd Lowest Spin → 2nd Lowest Soil → Start  
-For Drying: Press Power, then select → Delicates → 2nd Lowest Temp → 3rd Lowest Dry Level → 2nd Lowest Time Dry → Start
+**For Washing:** Press Power, then select → Delicates → 2nd Lowest Temp → 2nd Lowest Spin → 2nd Lowest Soil → Start  
+**For Drying:** Press Power, then select → Delicates → 2nd Lowest Temp → 3rd Lowest Dry Level → 2nd Lowest Time Dry → Start
 <br>   <img width="400" alt="Screenshot 2024-12-16 at 10 25 42 AM" src="https://github.com/user-attachments/assets/66084570-3fb5-4118-800f-a9f2af03a94c" />
 
 ## Hurtig
