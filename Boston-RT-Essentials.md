@@ -75,6 +75,11 @@ exempt for certain other states. If the state is not listed on the below linked 
 
 To receive tax exempt status, vendors typically require, the [Northeastern Tax Exempt Determination Letters](https://finance.northeastern.edu/wp-content/uploads/Northeastern-Tax-Exempt-Determination-Letters.pdf) and the status specific forms. For example, Massachusetts requires: [ST-2 Form (Massachusetts)](https://finance.northeastern.edu/wp-content/uploads/ST-2-Form.jpg) and [ST-5 Form (Massachusetts)](https://finance.northeastern.edu/wp-content/uploads/st5_signed_040821.pdf).
  
+## Subject Payment Manual
+This manual provides instructions for managing subject payments using Amazon.com e-gift cards. It outlines the necessary steps to request, order, and document gift card payments for participants, ensuring all financial processes are properly recorded and compliant. Use this [guide](https://docs.google.com/document/d/1wGahKYZ4tZ25kv-S-RqUfj7fbJGiqlNsG0UY7ykpImI/edit) to learn how to handle subject payments efficiently, from initiating requests to finalizing receipts and payment agreements. 
+
+## Purchasing Manual
+This manual provides detailed instructions for Northeastern University faculty and staff on how to navigate purchasing processes, including the use of myMarketplace, P-Card transactions, and submitting purchase orders. You can read it [here](https://docs.google.com/document/d/1uxZLG8tg1swl1ko20nAGXzXmcTlffsBkw0fw46DHPZQ/edit#heading=h.1dd8rir9dyae) to learn how to make purchases efficiently and ensure compliance with university policies.
 
 # Shipping & Receiving 
 ## Shipping Packages out of NU
