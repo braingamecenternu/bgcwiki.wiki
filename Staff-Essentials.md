@@ -1,3 +1,6 @@
+# Printing @ NU Boston
+These are the instructions that staff can use to set up and manage printing services. For detailed steps and additional support, please refer to the official Northeastern College of Engineering's printing resources page: <br>https://coe.northeastern.edu/computer/general-resources/printing/
+
 # Early Holiday Release 
 
 Northeastern University generally announces early dismissal for staff on the day before a holiday, contingent upon supervisor approval.Our policy is that staff can be released if there is no participants, urgent tasks, or important meetings. Participants should not be re-scheduled in order to leave early. 
