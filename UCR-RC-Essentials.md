@@ -113,12 +113,17 @@ On occasion, an RA may use an older version of the syllabus and cc staff/personn
 Once the RA requests a LOR through email, Aaron will reply to the RA confirming whether we’ll submit their letter request, whether we need additional information, or if there’s any other conflicts that would prevent us from doing so. On occasion, Audrey may also respond in the event that Aaron does not. At this point, it would also be good to start adding information into the [LOR Tracker](https://docs.google.com/spreadsheets/d/1ytYk5_UrmXk6B7FNz69stB74aySK_Dy912PllCZf3Qs/edit?gid=0#gid=0) (programs, deadlines, etc.)
 
 If the request is approved, the RA will receive an email from Aaron/Audrey with the following content - notably, requesting them to submit the [Letter of Recommendation Request Form](https://forms.gle/NNvNEC6M3Gyf523F7).
-* Hi [insert RA Name],
-* Thank you for reaching out regarding a letter of recommendation and congratulations on making it to this step in your applications. Please fill out the Letter of Recommendation Request Form to advance in this process and advise when the form has been submitted.: https://forms.gle/NNvNEC6M3Gyf523F7. 
-* Please provide detailed and thoughtful responses, as this information will help us craft a strong and personalized recommendation for you. Kindly note that we require [X] weeks to prepare the letter, so please ensure the form is submitted by [Insert date deadline]
-* If you have any questions or need assistance, please let us know.
-* Best,
-* [Insert Email Signature]
+
+```
+Hi [insert RA Name],
+
+Thank you for reaching out regarding a letter of recommendation and congratulations on making it to this step in your applications. Please fill out the Letter of Recommendation Request Form to advance in this process and advise when the form has been submitted.: https://forms.gle/NNvNEC6M3Gyf523F7. 
+
+Please provide detailed and thoughtful responses, as this information will help us craft a strong and personalized recommendation for you. Kindly note that we require [X] weeks to prepare the letter, so please ensure the form is submitted by [Insert date deadline]. If you have any questions or need assistance, please let us know.
+
+Best,
+[Insert Email Signature]
+```
 
 Note, that we require at least 2 weeks to turnaround their LOR so the deadline given for them to submit this form should reflect this. Adjust the deadline as needed.
 
