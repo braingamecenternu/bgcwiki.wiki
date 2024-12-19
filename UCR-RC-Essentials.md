@@ -89,6 +89,33 @@ Staff and RAs are required to coordinate with an authorized individual to comple
 ## bgcsupport@ucr.edu
 This account was used for a study called ORT but because ORT is no longer a study we are actively monitoring, we do not utilize this account as often. As the account name suggests, it was used to address participant inquiries who were struggling with ORT - either the tasks or any problems they encountered trying to set up the study. ORT is entirely online with a majority of the setup falling on the participant granted the BGC provides emails that contain protocols that participants should follow during the setup process.
 
+# Lab Phone 
+The in-lab phone should be used exclusively for lab-related calls. When answering or making a phone call, you represent the Brain Game Center. Please ensure your communication reflects our values and professionalism. 
+
+## When receiving a call:
+To answer, pick up the phone from the cradle to take the call. Always start with a professional greeting. Remain patient and courteous with all callers, regardless of their tone or behavior - a majority of the calls we receive are participants from our older adult study so it is important that we emphasize great customer service when taking these calls. 
+
+> “Hi, thank you for calling the Brain Game Center. This is (your name). How can I help you today?” 
+
+If you are unable to resolve their inquiry based on the information they provide, ask for their name, associated study, phone number, and email address. Additionally, note the topic of the conversation.
+	
+> Inform the caller: "Please hold for a moment while I connect you with someone who can assist you further."
+
+Place the caller on hold and reach out to an ARC currently in the lab for support. If no one is available to assist, inform the caller that someone will return their call to provide further help. Then, post the information collected in the #voicemail channel for a staff member to troubleshoot.
+
+To end the call, return the phone to the cradle.
+
+## When making a call:
+Ensure the telephone is picked up before dialing the number. Always start with a professional greeting. Remain patient and courteous with all callers, regardless of their tone or behavior - a majority of the calls we receive are participants from our older adult study so it is important that we emphasize great customer service when taking these calls. 
+
+> “Hi, this is (your name) calling from the Brain Game Center. Is this (their name)? I’m calling today because…” 
+
+If they do not answer, use the same greeting to leave a voicemail.
+
+When calling a participant, the call is typically related to their study sessions. If you are unsure how to handle any requests (e.g., rescheduling their session for later in the day), reach out to an ARC who is in the lab for support.
+
+To end the call, return the phone to the cradle.
+
 # Disposing Electronics 
 
 The psychology department can assist us in responsibly disposing of electronic devices. Any devices that can no longer run our apps, are damaged, or are no longer useful in the lab must be thoroughly wiped of all data prior to disposal. Follow the instructions below to prepare devices for disposal. 
