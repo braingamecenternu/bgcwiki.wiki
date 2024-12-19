@@ -69,6 +69,25 @@ Consider the list of different parking permit options available for faculty/staf
 ## Getting to the Lab from Lot 6
 For Participants and Staff: Send the following instructions to participants or staff members (save as pdf) to assist them with finding the lab: https://docs.google.com/document/d/1AvygQIClRmT72esicBEmXbeLUEcQvozvTsRm2WPgltQ/edit?tab=t.0 
 
+# Lab Accounts
+## braingamecenter@ucr.edu
+This is the primary lab account designated for in-lab research assistants (RAs). It serves as a central repository for materials essential to their roles, including study protocols, worksheets, and access to the lab's Gmail account, where participant inquiries are received.  
+
+In-lab RAs are responsible for helping in responding to participant emails promptly and seeking assistance from staff when they are unable to address specific inquiries. Additionally, RAs are expected to familiarize themselves with navigating the lab’s Google Drive. Each study folder contains all necessary materials for conducting sessions, such as log sheets, participant information sheets, and protocols. This ensures that RAs can efficiently access and utilize the resources needed to perform their duties effectively.
+
+To enhance cybersecurity measures, UCR has implemented a new policy mandating the use of Duo Mobile's two-step authentication for the BGC account. Under this policy, staff and RAs must coordinate with an authorized individual to either approve their authentication request via a "push" notification or provide the necessary code for authentication. As of December 2024, the verified individuals include Audrey, Sarah, Diya, and Max.
+
+> Note: Remote RAs will not have access to the BGC account but will be provided with all relevant materials necessary to complete their assigned tasks during their shifts.
+
+## research.ucrbraingamecenter@gmail.com
+This account is exclusively used by the lab staff for administrative purposes. It plays a central role in hiring and onboarding new research assistants (RAs) and managing communications, such as sending welcome-back emails. The account is also utilized for planning future studies and housing staff-led projects.  
+
+Additionally, this account stores protocols and materials relevant to staff meetings and serves as the primary location for all administrative resources not directly tied to specific studies. It provides a platform for staff to collaborate on lab operations and long-term planning, ensuring efficient and organized management of non-study-related tasks.
+
+Staff and RAs are required to coordinate with an authorized individual to complete the two-step authentication process for the Research account. The authorized individual will provide the authentication code sent to them to the person attempting to log in. As of December 2024, Audrey is the only verified individual authorized for this process.
+
+## bgcsupport@ucr.edu
+This account was used for a study called ORT but because ORT is no longer a study we are actively monitoring, we do not utilize this account as often. As the account name suggests, it was used to address participant inquiries who were struggling with ORT - either the tasks or any problems they encountered trying to set up the study. ORT is entirely online with a majority of the setup falling on the participant granted the BGC provides emails that contain protocols that participants should follow during the setup process.
 
 # Disposing Electronics 
 
@@ -530,3 +549,15 @@ Proper document disposal is essential for maintaining confidentiality and compli
 3. Before transporting the box, please place a new one inside the drawer. This will be used for RA’s to store documents that are ready for shredding.
 4. Take the box to the Psychology Office. Note, that if it's too heavy to carry, you can go there first to request a cart.
 5. Inform the front desk staff that you are there to drop off documents for shredding. They will direct you to the appropriate room to unload. After unloading the box, please return the cart if one was used.
+
+# Changing the LockBox Code
+Changing the lockbox code should be done at the end of finals week. Along with changing the lockbox code, all RAs should be removed from the #openers-closers channel. Only returning ARCs and RCs should be left in the channel. Remove the pinned message of the previous code from the channel and replace it with the new one. 
+
+The lockbox can be found next to the entrance of Olmsted 130. You can find the current lockbox code in the #openers-closers channel on the BGC slack.
+To begin changing the lock box code, input the current code by pressing the black knobs located on the front of the box, hold down the lever after entering the combination, and pull out the face of the lockbox
+<br>   <img width="550" alt="Screenshot 2024-12-19 at 1 45 19 PM" src="https://github.com/user-attachments/assets/53911fa3-e49c-42c1-864e-7d65e3044711" />
+
+Check the back of the lockbox and remove the laminated piece of paper that functions as a flat screwdriver. Use this tool to reset the current code and set the new one. The numbers currently in use for the code will have arrows facing down, while unused numbers will have arrows facing up. To reset the code, turn all arrows so they are facing up. Select your five-digit code by pressing down on the desired numbers and turning them until the arrow is pointing down. The code can be any five-digit combination, but keep in mind that smaller numbers should come first followed by larger numbers, except for 0 (e.g., 12458, 56789, 12670).
+<br>   <img width="400" alt="Screenshot 2024-12-19 at 1 45 56 PM" src="https://github.com/user-attachments/assets/b1d7eb1a-0998-4562-8fee-e76e2974094f" />
+
+Return the screwdriver piece to the back of the lockbox. Enter in your new combination, unlock the lockbox, and place the lockbox back. 
