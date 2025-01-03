@@ -48,6 +48,28 @@ Lab space keys can be requested by the Hurtig lab manager, Max Tang, by emailing
 ### Hurtig Lab Wifi
 
 The Brain Game Center has a dedicated WiFi account accessible on Boston campuses. To connect, select the eduroam network and log in with the credentials stored under “Northeastern BGC WiFi” in NordPass. All lab devices should use this account for network access.
+
+## Work Orders Protocol for Hurtig 
+### Non-Emergency Work Orders
+Occasionally, issues arise in the lab that require repair through the appropriate university channels. To address these, we can submit a work order for the necessary repairs. Please note that work orders should only be submitted by the Hurtig Manager (currently Max). To help Max submit the order efficiently, gather as much detailed information about the issue as possible.
+
+You will need:
+> Name submitted by and request for
+> <br>Contact Number
+> <br>Problem Type
+> <br>Campus
+> <br>Building Name
+> <br>Floor
+> <br>Room Number (further details on where the problem exists)
+> <br>Description of issue or request
+> <br>Attach any relevant documents (pictures of the relevant item/room are often helpful) 
+
+To submit a work order, select the appropriate submission ticket from [this link](https://pref.northeastern.edu/customer-service/) and update the Work Order Tracker on Google Drive ensuring all sections are properly completed. If you haven't received a response within one week, please follow up for an update. Additionally, ensure the Work Order Tracker is kept up to date with any new developments or changes.
+
+### Emergency Work Orders
+If this is an emergency work order request (e.g., elevator entrapments, smell of gas, flooding, lockouts, power outages), dial 617-373-2754. 
+For more information about work orders, visit https://housing.northeastern.edu/work-requests/
+
  
 # Purchasing
 
