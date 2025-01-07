@@ -89,6 +89,58 @@ Staff and RAs are required to coordinate with an authorized individual to comple
 ## bgcsupport@ucr.edu
 This account was used for a study called ORT but because ORT is no longer a study we are actively monitoring, we do not utilize this account as often. As the account name suggests, it was used to address participant inquiries who were struggling with ORT - either the tasks or any problems they encountered trying to set up the study. ORT is entirely online with a majority of the setup falling on the participant granted the BGC provides emails that contain protocols that participants should follow during the setup process.
 
+# Remote Lab 
+The Remote Lab is a central platform that is hosted on Zoom, where all online sessions for various studies are conducted and managed. It ensures coordination among RAs and participants, supporting the lab’s diverse and distributed team. Breakout rooms are created to facilitate one-on-one interactions between RAs and participants. Zoom hosting follows a structured protocol to ensure smooth operations. A detailed procedure on how to start up the zoom along with how to manage it is available below..
+
+## Opening The Remote Lab 
+While designated staff members typically host the Remote Lab, other coordinators may occasionally need to step in to open and host the Zoom room if a coordinator is unable to log on. Although this is rare, it’s essential for all coordinators to be familiar with the process to ensure smooth operations in the event of unforeseen circumstances, such as technical issues or connectivity problems.
+
+Go to [zoom.us](https://zoom.us/) and sign in with the Brain Game Center’s email and password. Note that UCR has implemented a new policy mandating the use of Duo Mobile's two-step authentication for the BGC account. Under this policy, all lab personnel must coordinate with an authorized individual to approve their authentication request via a "push" notification or provide the necessary code for authentication. As of December 2024, the verified individuals include Audrey, Sarah, Diya, and Max.
+
+Join the BGC Zoom Meeting link: https://ucr.zoom.us/j/6491125489 
+
+Click Breakout rooms on the bottom right of the screen and create at least 20 breakout rooms. Select assign participants manually.
+<br>   <img width="368" alt="Screenshot 2025-01-07 at 9 37 20 AM" src="https://github.com/user-attachments/assets/4e2069a3-8016-48c9-9566-69b4eda2298a" />
+
+Click ‘Open All Rooms’. Note that no further rooms can be edited once the rooms are opened so make sure to create at least 20. 
+<br>   <img width="358" alt="Screenshot 2025-01-07 at 9 37 50 AM" src="https://github.com/user-attachments/assets/db008747-6fd2-4c56-bc57-e82ad7231f41" />
+
+## Training Schedule
+The training schedule is an essential tool utilized by all BGC sites to coordinate participant sessions across multiple locations and time zones. Operating in PST for consistency, it tracks all scheduled and rescheduled sessions throughout the day, ensuring seamless planning and communication. Staff and RAs use the schedule to assign and confirm session coverage, reducing confusion and preventing understaffing. By organizing sessions and assignments in advance, the training schedule plays a critical role in maintaining smooth operations and ensuring that every participant is supported during their session. This document can be found in the BGC Drive.
+
+## Assigning Participants and RAs
+As the host, your primary responsibility is to accept participants from the waiting room into the main zoom room as well as assign participants to breakout rooms with an RA who will facilitate their session. When someone joins the meeting, a Zoom notification will appear on your screen with options to admit or view them. The person will be placed into a waiting room until they have been admitted. This allows you to manage the meeting efficiently and ensure participants are directed to the appropriate breakout room.
+<br>   <img width="417" alt="Screenshot 2025-01-07 at 9 38 33 AM" src="https://github.com/user-attachments/assets/5af25577-29ad-4601-87b3-57187174f844" />
+
+If the person joining is an RA, ARC, or another expected BGC-affiliated individual, admit them immediately. For participants, first confirm that an RA is available to run their session before admitting them to the meeting. Since participants may sign in using either their name or subject ID, it’s essential to review the training schedule in advance to know who to expect and streamline the process. If a participant enters the room and the name displayed on their Zoom account does not match the name on the training schedule, kindly ask the participant to confirm their name. If the name they provide differs from their Zoom display name but matches the name on the training schedule, update their Zoom display name manually to their subject ID. 
+
+Mark the participant as green on the training schedule. If no RA has been assigned to run the participant, announce: “We have a (study) participant, their subject ID is (subject ID). Who can run them?”
+<br>   <img width="552" alt="Screenshot 2025-01-07 at 9 39 03 AM" src="https://github.com/user-attachments/assets/e0131438-544b-435c-986d-36dee3a08e5f" />
+
+If no one volunteers, reach out to specific RAs on shift to see if they are available to run the participant. If no one is available or declines, notify an ARC. Participants take priority over testing, and testing can be paused at any time, so testing is not a valid excuse for not running a participant.
+
+Once an RA volunteers or the assigned RA is already in the Zoom meeting, hover over their name in the Breakout Room Menu. The “Assign to” option will appear to the right of their name.
+
+Click “Assign to” and select the appropriate breakout room to add them.
+<br>   <img width="424" alt="Screenshot 2025-01-07 at 9 39 32 AM" src="https://github.com/user-attachments/assets/72038e91-7136-4fc3-8e0f-4d3631b092a2" />
+
+Admit the participant into the meeting and assign them to the same breakout room as the RA. If they don’t join immediately, greet them with: “Hello. You should receive an invitation to join a breakout room. Please click ‘Join Breakout Room’ to meet with your RA.”
+
+## Rescheduling Participants
+If a participant joins the meeting and says they cannot attend at their scheduled time, ask them what time or day they preferred to be rescheduled. Look at the training schedule to see if there are available RAs in that preferred time slot. Copy the cell that the participant’s name is correctly in and paste it into the preferred day and time. Leave a note in the previous cell with your initials.
+<br>   <img width="331" alt="Screenshot 2025-01-07 at 9 40 05 AM" src="https://github.com/user-attachments/assets/4a600357-853a-4f7e-8fa1-576ba9e50e64" />
+
+## Calling Participants
+Call participants 15 minutes before their scheduled session start time and again 15 minutes after if they have not joined the Zoom meeting. Leave a note of how the call went - whether they picked up or not (e.g., did not answer, left voicemail - [your initials])
+
+## Passing Host / Giving Co-Host permissions
+To assign another person as host, click the “Participants” button to view the full list of participants in the main room. Hover over the name of the person you would like to pass host to. Click “More” and a dropdown menu with several options should appear. Click “Assign Host” to pass them the host and the Breakout room menu should disappear and the red ‘end’ button should now say ‘leave’.
+
+To assign another person as co-host, click the “Participants” button to view the full list of participants in the main room. Hover over the name of the person you would like to pass host to. Click “More” and a dropdown menu with several options should appear. Click “Assign Co-Host” to pass them the co-host permissions. This will give the person selected the same permissions as the host, except if they leave the meeting, the session will not close. Co-host permissions should only be given to coordinators and other BGC-affiliated staff. 
+
+## Logging off
+Before you log off, ensure that the host role has been passed to another coordinator. If you do not give someone else host status, zoom will auto-assign the next person in alphabetical order as host before you leave. 
+
 # Lab Phone 
 The in-lab phone should be used exclusively for lab-related calls. When answering or making a phone call, you represent the Brain Game Center. Please ensure your communication reflects our values and professionalism. 
 
