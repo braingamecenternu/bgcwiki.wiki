@@ -126,12 +126,12 @@ Click “Assign to” and select the appropriate breakout room to add them.
 
 Admit the participant into the meeting and assign them to the same breakout room as the RA. If they don’t join immediately, greet them with: “Hello. You should receive an invitation to join a breakout room. Please click ‘Join Breakout Room’ to meet with your RA.”
 
+## Calling Participants
+Call participants 15 minutes before their scheduled session start time and again 15 minutes after if they have not joined the Zoom meeting. Leave a note of how the call went - whether they picked up or not (e.g., did not answer, left voicemail - [your initials]).
+
 ## Rescheduling Participants
 If a participant joins the meeting and says they cannot attend at their scheduled time, ask them what time or day they preferred to be rescheduled. Look at the training schedule to see if there are available RAs in that preferred time slot. Copy the cell that the participant’s name is correctly in and paste it into the preferred day and time. Leave a note in the previous cell with your initials.
 <br>   <img width="331" alt="Screenshot 2025-01-07 at 9 40 05 AM" src="https://github.com/user-attachments/assets/4a600357-853a-4f7e-8fa1-576ba9e50e64" />
-
-## Calling Participants
-Call participants 15 minutes before their scheduled session start time and again 15 minutes after if they have not joined the Zoom meeting. Leave a note of how the call went - whether they picked up or not (e.g., did not answer, left voicemail - [your initials])
 
 ## Passing Host / Giving Co-Host permissions
 To assign another person as host, click the “Participants” button to view the full list of participants in the main room. Hover over the name of the person you would like to pass host to. Click “More” and a dropdown menu with several options should appear. Click “Assign Host” to pass them the host and the Breakout room menu should disappear and the red ‘end’ button should now say ‘leave’.
