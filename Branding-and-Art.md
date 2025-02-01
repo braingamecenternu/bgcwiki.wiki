@@ -4,6 +4,9 @@ This page is dedicated to the Brain Game Center’s current Art and Logos. All f
 ## SoundMind Collaboratory
 [SMC Logo.pdf](https://github.com/user-attachments/files/18030689/SMC.Logo.pdf)
 
+[SMC Logo.png](https://github.com/user-attachments/assets/f2801660-37b6-425d-917e-6cd50428ae4f)
+
+
 ## BGC @ Northeastern
 [BGC NU Logo_Horizontal.pdf](https://github.com/user-attachments/files/18030787/BGC.NU.Logo_Horizontal.pdf)
 
