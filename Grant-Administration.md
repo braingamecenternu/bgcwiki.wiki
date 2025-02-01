@@ -25,7 +25,7 @@ We have a number of clinical registrations that are currently in data collection
 * [Effectiveness of Cognitive Training in Older and Younger Adults (WIRCS)](https://clinicaltrials.gov/study/NCT06375681?spons=University%20of%20Wisconsin,%20Madison&locStr=Wisconsin&country=United%20States&state=Wisconsin&limit=100&page=1&rank=98)
 * [Understanding Individual Differences in Working Memory Training and Transfer in Older Adults (R21)](https://clinicaltrials.gov/study/NCT05396586)
 * Understanding Mediating and Moderating Factors that Determine Transfer of Working Memory Training (ADHD): [Coming soon](https://docs.google.com/document/d/1WD5oEPcK5ljVG8GYl9p0SvtB0iSV_N7kaKtltvrIi8A/edit)!
-* Working Memory Training for People Aging with HIV
+* [Working Memory Training for People Aging with HIV (HIV R21)](https://clinicaltrials.gov/study/NCT06699927)
 
 
 ### Vision Training  
