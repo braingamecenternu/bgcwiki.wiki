@@ -17,7 +17,7 @@ We have a number of clinical registrations that are currently in data collection
 ### Auditory Training 
  
 * Following the Sound of Music: Comparing the Effects of Music vs. Non-Music Based Interventions on Auditory and Cognitive Processing in Older Adults (SOM): [Coming soon](https://docs.google.com/document/d/1q-a7SDDCva5mhGebON4aoI0kTxWxqOwAkCzQY42xja4/edit?usp=sharing)!
-* Mediators and Moderators of Auditory Training (MAMAT): [Coming soon](https://docs.google.com/document/d/1cCg1kQuLXD8qsJif0hzI_lahbHu74D49/edit?usp=sharing&ouid=108549729234009872918&rtpof=true&sd=true)!  
+* [Mediators and Moderators of Auditory Training (MAMAT)](https://clinicaltrials.gov/study/NCT06812273)
 
 ### Executive Functioning Training
 
