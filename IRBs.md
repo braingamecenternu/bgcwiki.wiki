@@ -4,7 +4,9 @@ The lab has multiple IRB protocols covering a range of procedures, which are out
 
 ## Applications 
 
-### EB
+### HS-20-177: Assessment and Training of Cognitive Function
+
+Approved on 02/02/2021 and valid until 02/01/2026, this application covers minimal-risk procedures, with risks no greater than those associated with standard computer use. It encompasses the majority of our research involving tablet- and computer-based assessments and interventions. Under this approval, we are authorized to work with participants across the lifespan, from children to older adults, including vulnerable populations.
 
 ### IAR
 
