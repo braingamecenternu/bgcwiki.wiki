@@ -8,7 +8,9 @@ The lab has multiple IRB protocols covering a range of procedures, which are out
 
 Approved on 02/02/2021 and valid until 02/01/2026, this application covers minimal-risk procedures, with risks no greater than those associated with standard computer use. It encompasses the majority of our research involving tablet- and computer-based assessments and interventions. Under this approval, we are authorized to work with participants across the lifespan, from children to older adults, including vulnerable populations.
 
-### IAR
+### Assessment and Training of Cognitive Function (IAR)
+
+Approved on 07/20/2021 and valid until 07/19/2026, this application covers minimal-risk procedures, including neuroscience measures such as EEG, fMRI, and tES, as well as tablet- and computer-based assessments and interventions. This approval authorizes us to work with adults aged 18 and older, including vulnerable populations.
 
 ### Mediators and Moderators of Auditory Training 
 
