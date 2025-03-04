@@ -11,7 +11,7 @@ Northeastern University has implemented a comprehensive performance and developm
 ## Goal Setting at the BGC
 The performance review cycle begins each summer. For specific dates pertaining to your year, please refer to this [link](https://northeastern.service-now.com/sfs?id=csm_nu_kb_article&sys_id=7f68f1ab8747c6907eb5311e0ebb35a6). During the goal-setting phase, you’ll be asked to identify three to four goals that are relevant to your role within the center for the upcoming year. Ideally, these should include three project-specific goals and one goal focused on your career development, each with clear deadlines. Goals are then to be submitted to Audrey for collaborative review and feedback with Aaron and Susanne. 
 
-Once your goals are approved, you will submit your goals and expected within your Workday account. Your goals will then be further discussed at a scheduled meeting which will include you, Audrey, Aaron, and Susanne 
+Once your goals are approved, you will submit your goals and deadlines expected within your Workday account. Your goals will then be further discussed at a scheduled meeting which will include you, Audrey, Aaron, and Susanne 
 
 ### Writing Goals
 Goals will vary based on your role within the center, but they should adhere to the following guidelines (SMART goals): 
@@ -33,7 +33,14 @@ Here are some examples of how goals should be written:
 The meeting will last approximately 30 minutes and will focus on refining and strategizing your approaches to achieving your goals for the upcoming year. To make the most out of the meeting, have a good understanding of the goals you chose and be prepared to elaborate on your goals for the year. Reflect on your aspirations in your current position and how they relate to your goals; this will help your supervisors tailor opportunities that align with your development at the center.
 
 ## Mid-Cycle Check in
-- coming soon :) 
+The mid cycle evaluation will come around about 4-5 months after initially setting your goals. The process is intended to provide employees the opportunity to modify their goals if needed, discuss their current progress on goals set, update the status of their goals (complete, in-progress, etc.), and integrate supervisor feedback as they move forward in the cycle.
+
+### Goal Modification and Submission via Workday 
+After the employee is notified of their mid cycle evaluation, they will have the opportunity to modify or change their goal (with supervisor approval) prior to advancing in the evaluation process. Your goals will be accessible for review on the Workday home page under “Awaiting Your Action”. You should also be able to access through your notifications. If you do not wish to modify your goal, you can simply review and submit to advance in the process
+
+### Meet With Your Supervisors
+After submitting your goals, your supervisor(s) will reach out to coordinate a time to review and discuss your goals’ current progress.  The meeting will last approximately 30 minutes and will focus on discussing the progress you’ve made on your goals/ We recommend coming prepared with updates and the current status of your goals, questions you may have for your supervisor(s), and be ready to take notes on any feedback given by your supervisors to optimize time spent in the meeting.
+
 ## Performance Evaluation 
 - coming soon :) 
 
