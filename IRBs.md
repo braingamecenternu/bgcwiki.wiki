@@ -1,3 +1,6 @@
+# Northeastern University 
+The lab has multiple IRB protocols covering a range of procedures, which are outlined below. The NU IRB does not currently have an online platform to manage IRB application. All IRBs are completed on word documents and submitted via email. NU IRB protocols are primarily overseen by Audrey Carrillo and the RTs. Additional resources on NU’s IRB processes can be found [here](https://dhr.research.northeastern.edu).
+
 # UC Riverside IRBs
 
 The lab has multiple IRB protocols covering a range of procedures, which are outlined below. The UCR IRB system is managed on [Kuali](https://ucr.kuali.co/cor/main/#/apps/), an online platform dedicated to maintaining quality and compliance. Any changes to IRB protocols must be submitted through this system. UCR IRB protocols are primarily overseen by Audrey Carrillo. Additional resources on UCR’s IRB processes can be found [here](https://research.ucr.edu/orc/irb). Below, you’ll find descriptions of each IRB application and the procedures they cover.
