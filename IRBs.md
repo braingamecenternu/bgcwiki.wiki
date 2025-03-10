@@ -3,7 +3,9 @@ The lab has multiple IRB protocols covering a range of procedures, which are out
 
 ## Applications 
 
-### ADHD R01 (23-05-12)
+### 23-05-12: Cognitive Training for those with and without ADHD
+Initially approved on 6/22/23 and subject to annual renewal, this application covers our research related to to the ADHD R01 clinical trial. 
+
 ### 24-03-06: Brain Mechanisms related to Assessment and Training of Cognitive Function
 Initially approved on 12/20/24 and subject to annual renewal, this application covers minimal-risk procedures, including neuroscience measures such as EEG, fMRI, and tES, along with tablet- and computer-based assessments and interventions. This approval permits us to conduct research with adults aged 18 and older.
 
