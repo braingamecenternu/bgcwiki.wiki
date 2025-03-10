@@ -4,7 +4,9 @@ The lab has multiple IRB protocols covering a range of procedures, which are out
 ## Applications 
 
 ### ADHD R01 (23-05-12)
-### Adults + Neuroscience (24-03-06)
+### 24-03-06: Brain Mechanisms related to Assessment and Training of Cognitive Function
+Initially approved on 12/20/24 and subject to annual renewal, this application covers minimal-risk procedures, including neuroscience measures such as EEG, fMRI, and tES, along with tablet- and computer-based assessments and interventions. This approval permits us to conduct research with adults aged 18 and older.
+
 ### Adults_General (23-07-12)
 ### DOD
 ### Fluency+ (24-05-35)
