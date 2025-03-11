@@ -27,7 +27,7 @@ To gain access to the BGC Study Portal, an account must first be created for you
 
 The lab has a shared Dropbox account that is used to store IRB documents including approved applications at Northeastern and reliances with collaborating institutions. Access is generally restricted to Research Technicians. New users can be added by either Audrey or Aaron.
 
-# eraCommons Account
+# eRA Commons Account
 
 Personnel who are being paid through an NIH grant for at least one month must have an NIH eRA Commons account. To request an account, please follow the steps below:
 
@@ -35,6 +35,13 @@ Personnel who are being paid through an NIH grant for at least one month must ha
 2. Submit the completed form to Audrey. 
 3. Audrey will submit to [nu-reshc@northeastern.edu](mailto:nu-reshc@northeastern.edu).
 4. Once your account is created, sign in and provide the required information.
+
+If you already have an account, but need to update your role on your account, follow the steps below: 
+1. Complete this [form](https://docs.google.com/document/d/1alyZrBsk_1UQPc1eDl63n1W6w2I8di5n/edit?usp=share_link&ouid=117426374589274713264&rtpof=true&sd=true ) and select your desired role. 
+2. Submit the completed form to Audrey. 
+3. Audrey will submit to [nu-reshc@northeastern.edu](mailto:nu-reshc@northeastern.edu).
+
+NU Res generally completes the request in 24-48 hours. 
 
 # Figma 
 
