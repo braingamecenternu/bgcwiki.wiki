@@ -211,4 +211,4 @@ ARCs/Co-ops should be able to run sessions, fill out the necessary paperwork for
 5. Train and lead RAs.
 6. Confidently schedule sessions for active studies.
 
-
+# Time Sheet
