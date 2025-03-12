@@ -212,3 +212,78 @@ ARCs/Co-ops should be able to run sessions, fill out the necessary paperwork for
 6. Confidently schedule sessions for active studies.
 
 # Time Sheet
+All California hourly employees are required to check-in and out of their shifts on their Workday account either through a computer web browser or the mobile app. You must check-in at the start of your shift and check-out at the end. If you work 5 or more hours in a shift, you are also required to check-out and back in for a 30-minute meal break within the first 5 hours of your shift. 
+<br> 
+<br> Pay is calculated by the minute, so it is important to check-in and out on time. Keep in mind that overtime is not allowed unless approved by your supervisor, and working over 8 hours in a day will result in your timesheet adding overtime pay. 
+<br> 
+> Note: For the most up to date information on new time sheet policies, please refer to the Northeastern [resource page.](https://northeastern.sharepoint.com/sites/workdaynortheastern/SitePages/Training-Center(1).aspx)
+
+## Time Sheet on Web Browser
+1. Log in to your Northeastern Workday account.
+2. Go to the Menu on the top left corner and click on Time which is under the Personal section.
+ <br> <img width="150" alt="Screen Shot 2025-03-12 at 9 59 29 AM" src="https://github.com/user-attachments/assets/b72bf52e-253f-4ce3-8da8-e2cf1ae0c2ff" />
+3. To clock-in the start of your shift, click Check In and a pop-up screen will appear to confirm the Time Type (should be set to Regular) and click OK.
+ <br> <img width="300" alt="Screen Shot 2025-03-12 at 10 01 49 AM" src="https://github.com/user-attachments/assets/8c580591-b865-4ed8-9e4c-669dfedeec39" />
+4. If you are working more than 5 hours in your shift, refer to the Meal Break section below on how to clock-out/clock-in for your break. 
+5. To clock-out for the end of your shift, follow steps 1 and 2 to navigate back to the Time tab. Then, click Check Out and a pop-up screen will appear. Click the Out option under the Reason section and click OK. 
+ <br> <img width="300" alt="Screen Shot 2025-03-12 at 10 04 08 AM" src="https://github.com/user-attachments/assets/4a8b01f3-8c44-4fac-b441-543d546c50bb" />
+
+## Time Sheet on Mobile App
+1. Log in to the Workday App on your phone. On the home screen, select Check In. 
+ <br> <img width="200" alt="Screen Shot 2025-03-12 at 10 05 24 AM" src="https://github.com/user-attachments/assets/1b3e3a5a-2a46-4a5e-aaca-8e48b41a5400" />
+2. Confirm the Time Type (should be set to Regular) and your position are correct. Then, click OK.
+ <br> <img width="200" alt="Screen Shot 2025-03-12 at 10 07 12 AM" src="https://github.com/user-attachments/assets/34e413a8-a420-459d-a058-ccec6814ed47" />
+3. A summary screen will appear and you can set a reminder to check out. 
+ <br> <img width="200" alt="Screen Shot 2025-03-12 at 10 09 03 AM" src="https://github.com/user-attachments/assets/6d690973-1b3b-4f15-a36b-d87f4817ee24" />
+4. If you are working more than 5 hours in your shift, you are eligible to take a meal break. When it is time for your meal break, log back into the app and click Meal to check out. (Please refer to the Meal Break section below for more details)
+ <br> <img width="200" alt="Screen Shot 2025-03-12 at 10 10 49 AM" src="https://github.com/user-attachments/assets/57d4886e-c8cc-47dc-b509-30db7a54a203" />
+5. When you return to work from your Meal Break, click on Check Back In and click OK.
+ <br> <img width="200" alt="Screen Shot 2025-03-12 at 10 13 03 AM" src="https://github.com/user-attachments/assets/f440f337-7297-4855-8bd3-354f5b422767" />
+6. At the end of your scheduled shift, log back into the app and click on Check Out on the home screen. 
+
+## Meal Break
+You are eligible for an unpaid meal break if your shift is 5 hours or longer. Make sure to begin your meal break **before** 5 hours into your shift. For example, if you started your shift at 8:00 a.m., you should begin your meal break before 1:00 p.m.
+<br> 
+1. Log in to your Northeastern Workday account on your web browser.
+2. Go to the Menu on the top left corner and click on Time which is under the Personal section.
+3. To clock-out for your Meal Break, click Check Out.
+4. Next, click the Meal button seen under the Reason section. Then, click OK.
+<br> <img width="300" alt="Screen Shot 2025-03-12 at 10 21 42 AM" src="https://github.com/user-attachments/assets/51ec8a65-b3ba-4ded-acff-94226b0011f9" />
+ > Note: Your meal break must be a **minimum of 30 minutes**. If you check-in before a completed 30-minute meal break, you are required to provide a reason.
+5. To clock back in from your Meal Break, click Check In. A pop-up screen will appear to confirm the Time Type (should be set to Regular) and click OK.
+
+## Submitting Your Time Sheet
+At the end of each week (usually on Friday), you need to review your hours on Workday and submit them to your supervisor for approval. You can either do this through your computer web browser or the Workday mobile app.  If you notice any issues or discrepancies in your timesheet, refer to the Request for Time Sheet Change Section below.
+
+## Request for Time Sheet Change
+If you forget to check in or check out for a meal break, incorrectly check in/check out, or make any other mistake on your timesheet, email your supervisor as soon as possible using the email template below. 
+
+### Template
+<br> **Subject:** Request for Timesheet Adjustment (**[Your Name]**)
+<br> **Body:**
+<br> 
+<br> Dear **[Supervisor's Name]**,
+<br> 
+<br> I hope you're doing well. I am writing to request a change to my timesheet for the period of **[insert date range]**. After reviewing my hours, I noticed the following discrepancy that I would like to correct:
+<br> 
+* Date(s) in question: **[Insert specific date(s)]**
+* Incorrect hours: **[Insert incorrect hours worked]**
+* Correct hours: **[Insert corrected hours]**
+* Reason for change: **[Briefly explain the reason for the change, e.g., missed punch, overtime, error in recording, etc.]**
+
+<br> Could you please review and approve the adjustment? If any further information or clarification is needed, feel free to reach out to me.
+<br> 
+<br> Thank you for your attention to this matter. I appreciate your help in ensuring my timesheet is accurate.
+<br> 
+<br> Best regards,
+<br> 
+<br> **[Your Full Name]**
+<br> **[Your Position]**
+<br> **[Your Contact Information]**
+
+
+
+
+
+
+
