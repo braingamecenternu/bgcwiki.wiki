@@ -45,7 +45,7 @@ Room 151 has no windows or external light, and as such it is currently used as a
 # On-Campus Services
 
 ## Key Requests
-Obtaining a key is necessary to access the lab space at Mills. Requesting a key is done by emailing [oaklandkeyrequest@northeastern.edu](mailto:oaklandkeyrequest@northeastern.edu) and your Department Head as well as CCing [a.carrillo@northeastern.edu](mailto:a.carrillo@northeastern.edu) , [a.seitz@northeastern.edu](mailto:a.seitz@northeastern.edu), and [s.jaeggi@northeastern.edu](mailto:s.jaeggi@northeastern.edu) .Your department head will most likely be Peter Bex ([p.bex@northeastern.edu](mailto:p.bex@northeastern.edu)), but double check by opening “View Profile” on Workday, selecting “Team” and finding the Staff Member above your PI on the hierarchical chart.  A request should be sent at least a week prior to when they are needed so that there is ample time for your key packet to be created. Follow the email template below to request keys. You will receive an email once your keys are ready to be picked up from [Key Services](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-&-Coordinator-Essentials#campus-map). Keys can be picked up at the CPM build in Room: CPM113 You will need to bring your Husky Card with you.
+Obtaining a key is necessary to access the lab space at Mills. Requesting a key is done by emailing [oaklandkeyrequest@northeastern.edu](mailto:oaklandkeyrequest@northeastern.edu) and your Department Head as well as CCing [a.carrillo@northeastern.edu](mailto:a.carrillo@northeastern.edu) , [a.seitz@northeastern.edu](mailto:a.seitz@northeastern.edu), and [s.jaeggi@northeastern.edu](mailto:s.jaeggi@northeastern.edu) .Your department head will most likely be Peter Bex ([p.bex@northeastern.edu](mailto:p.bex@northeastern.edu)), but double check by opening “View Profile” on Workday, selecting “Team” and finding the Staff Member above your PI on the hierarchical chart.  A request should be sent at least a week prior to when they are needed so that there is ample time for your key packet to be created. Follow the email template below to request keys. You will receive an email once your keys are ready to be picked up from [Key Services](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#campus-map). Keys can be picked up at the CPM build in Room: CPM113 You will need to bring your Husky Card with you.
 <br> 
 > Note: NSB keys are universal and open to all labs in the building so only staff members (full-time, part-time, and co-ops) are allowed to possess keys. Unpaid lab-members such as RA’s are not allowed to be in the possession of keys at any point.
 
@@ -75,6 +75,8 @@ Obtaining a key is necessary to access the lab space at Mills. Requesting a key 
 <br>_**[Title]**_
 <br>_Brain Game Center & SoundMind Collaboratory_
 
+### Key Returns
+Keys should be returned before your final day of work at Oakland. To do so, drop off your keys at the [Key Request Office](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#cpm) during their office hours. Office hours are **8:30am to 4:30 Mondays through Thursdays** and **7:00am to 2:00pm on Fridays**. The office is **closed from 12:00pm to 1:00pm** for lunch Mondays to Thursdays. They will provide you with a new receipt with the return date.
 
 ## Parking Services
 ### Staff Parking
