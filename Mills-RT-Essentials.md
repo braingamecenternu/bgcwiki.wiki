@@ -124,7 +124,7 @@ Use the template below as your mailing address. Sometimes you may also be asked 
 ## Husky Card Services
 An NU ID, also known as a Husky Card, is required for accesing most on-campus services including printing, package pick-up, and entering certain buildings after they have been locked for the day. Given its importance, obtaining your Husky Card should be one of your top priorities as a member of the NU Mills team. 
 ### How to Get Your Husky Card
-To obtain your Husky Card, visit Husky Card Services in [Sage Hall](https://docs.google.com/document/d/1lIjdy27vqLsfTXugFhvFnQnvDeH9C48EgWNtmO6xuUo/edit?usp=sharing). You will need your Employee ID, which can be found in your profile on Workday profile under “Employee ID”. Be prepared to have your picture taken, as you ID will be printed on the spot within a few minutes.
+To obtain your Husky Card, visit Husky Card Services in [Sage Hall](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#campus-map). You will need your Employee ID, which can be found in your profile on Workday profile under “Employee ID”. Be prepared to have your picture taken, as you ID will be printed on the spot within a few minutes.
 
 ## Waste Disposal
 Depending on the type of trash you are disposing of, there are different locations on campus where they must be taken.
