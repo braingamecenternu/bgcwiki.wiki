@@ -76,11 +76,11 @@ Obtaining a key is necessary to access the lab space at Mills. Requesting a key 
 <br>_Brain Game Center & SoundMind Collaboratory_
 
 ### Key Returns
-Keys should be returned before your final day of work at Oakland. To do so, drop off your keys at the [Key Request Office](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#cpm) during their office hours. Office hours are **8:30am to 4:30 Mondays through Thursdays** and **7:00am to 2:00pm on Fridays**. The office is **closed from 12:00pm to 1:00pm** for lunch Mondays to Thursdays. They will provide you with a new receipt with the return date.
+Keys should be returned before your final day of work at Oakland. To do so, drop off your keys at the [Key Request Office](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#campus-map) during their office hours. Office hours are **8:30am to 4:30 Mondays through Thursdays** and **7:00am to 2:00pm on Fridays**. The office is **closed from 12:00pm to 1:00pm** for lunch Mondays to Thursdays. They will provide you with a new receipt with the return date.
 
 ## Parking Services
 ### Staff Parking
-Mills at Northeastern is a closed campus, requiring all vehicles to display a valid parking permit. To obtain a permit, use the [LAZ Parking portal](https://grs-reservationserviceesb.lazparking.com/checkout/?l=155882&wk=26ae6aca40714c278c51bda93e0f6a09) to submit your request. Once your request is processed, your permit will be ready at the [Parking Office](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials#campus-map) within approximately an hour.
+Mills at Northeastern is a closed campus, requiring all vehicles to display a valid parking permit. To obtain a permit, use the [LAZ Parking portal](https://grs-reservationserviceesb.lazparking.com/checkout/?l=155882&wk=26ae6aca40714c278c51bda93e0f6a09) to submit your request. Once your request is processed, your permit will be ready at the [Parking Office](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#campus-map) within approximately an hour.
 > Note: The Parking Office is only open M-W from 8am-5pm. Only paid staff members are able to obtain a parking permit. 
 
 ### Participant/Visitor Parking
@@ -100,7 +100,7 @@ If your Workday location is not currently set to Oakland, you will need to submi
 > <br>Nature of Data Inquiry - 
 > <br>I am writing to request a change in my job location from Boston to Oakland on Workday. Although my current Workday location is set to Boston, I work at a research lab in Oakland at Mills College. This discrepancy prevents me from utilizing the campus facilities properly, specifically the printer.
 ### Creating an NU Lab Macbook Profile
-The Lab Macbook is a Northeastern University secured laptop, which is only accessible through a NU account. Its main use is to access other NU Secure services, such as secure printing. Prior to printing, you will first need help creating a profile on the Macbook. Take the Lab Macbook (located in the lab's office) to the [Prieto Tech Bar](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials#campus-map), open from 8am-6pm daily, to request help creating a User Profile on the Mac.
+The Lab Macbook is a Northeastern University secured laptop, which is only accessible through a NU account. Its main use is to access other NU Secure services, such as secure printing. Prior to printing, you will first need help creating a profile on the Macbook. Take the Lab Macbook (located in the lab's office) to the [Prieto Tech Bar](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#campus-map), open from 8am-6pm daily, to request help creating a User Profile on the Mac.
 ### How to Print
 Once you meet all the requirements, you can finally print! Follow the steps below to print: 
 Log into your Lab Macbook account and save any files you want printed as PDFs. 
@@ -111,7 +111,7 @@ On the printer’s screen, select “Print All Secure Jobs”.
 
 ## Mail and Packages
 ### Picking Up Mail
-All mail and packages sent to Mills at Northeastern are sent to the [Mail and Copy Center](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-Research-Technician-%26-Coordinator-Essentials#campus-map). As an RT, any mail/packages sent to the lab will be sent under your name. When a package has arrived and been processed, you will receive an email from [oaklandcampusmail@northeastern.edu](mailto:oaklandcampusmail@northeastern.edu). Head to the Mail and Copy Center with your Husky Card to retrieve your mail.
+All mail and packages sent to Mills at Northeastern are sent to the [Mail and Copy Center](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#campus-map). As an RT, any mail/packages sent to the lab will be sent under your name. When a package has arrived and been processed, you will receive an email from [oaklandcampusmail@northeastern.edu](mailto:oaklandcampusmail@northeastern.edu). Head to the Mail and Copy Center with your Husky Card to retrieve your mail.
 > Note: You are only allowed to pick-up packages that have been addressed to you. You are unable to pick-up packages for others and other RA’s or staff members will be unable to pick-up packages for you.
 ### Mailing Address
 Use the template below as your mailing address. Sometimes you may also be asked to input your email and phone number. Use your personal cell and your NU email address.
