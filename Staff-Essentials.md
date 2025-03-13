@@ -1,5 +1,6 @@
-# Printing @ NU Boston
-These are the instructions that staff can use to set up and manage printing services. For detailed steps and additional support, please refer to the official Northeastern College of Engineering's printing resources page: <br>https://coe.northeastern.edu/computer/general-resources/printing/
+# Accessing Software at Northeastern
+As a Northeastern employee, you have free access to a variety of software. Follow the instructions below to obtain the software you need:
+* [SPSS](https://service.northeastern.edu/tech?id=kb_article_view&sysparm_article=KB0012594&sys_kb_id=c69cd524478c6a9074aeed52736d43ed&spa=1)
 
 # Early Holiday Release 
 
@@ -43,6 +44,9 @@ After submitting your goals, your supervisor(s) will reach out to coordinate a t
 
 ## Performance Evaluation 
 - coming soon :) 
+
+# Printing @ NU Boston
+These are the instructions that staff can use to set up and manage printing services. For detailed steps and additional support, please refer to the official Northeastern College of Engineering's printing resources page: <br>https://coe.northeastern.edu/computer/general-resources/printing/
 
 # Professional Development 
 We are committed to supporting the continuous growth and development of our staff. Whether you are looking to attend conferences, enroll in courses, pursue certifications, or engage in other professional development opportunities, we encourage you to take advantage of these resources. We believe that ongoing learning not only enhances your skills and knowledge but also contributes to the overall success of our team. Please feel free to explore available opportunities and reach out for support in making the most of your professional development journey.
