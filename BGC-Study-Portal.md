@@ -33,3 +33,6 @@ Audrey or a programmer will need to follow these steps:
    * Conditions
    * Protocols
 5. Once the folders are ready, upload them to the new folder you created in step 1.
+
+## Resetting Profiles 
+Details instructions regarding how to reset user profiles can be found [here](https://docs.google.com/document/d/1IP43qO19qn3hqHD9GTtt6jl3N5hWqxLJAtmiHPFuH_g/edit?usp=share_link)
