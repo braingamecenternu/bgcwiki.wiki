@@ -10,11 +10,11 @@ Initially approved on 6/22/23 and subject to annual renewal, this application co
 Initially approved on 12/20/24 and subject to annual renewal, this application covers minimal-risk procedures, including neuroscience measures such as EEG, fMRI, and tES, along with tablet- and computer-based assessments and interventions. This approval permits us to conduct research with adults aged 18 and older.
 
 ### 23-07-12: Advancing Assessment and Training Tools for Cognitive Function (Adults -  Behavioral)
-Initially approved on 9/07/23 and subject to annual renewal, this application covers minimal-risk procedures, with risks no greater than those associated with standard computer use. It encompasses the majority of our research involving tablet- and computer-based assessments and interventions. This approval permits us to conduct research with adults aged 18 and older.
+Initially approved on 9/07/23 and subject to annual renewal, this application covers minimal-risk procedures, with risks no greater than those associated with standard computer use. It encompasses the majority of our research involving tablet- and computer-based assessments and interventions. This approval permits us to conduct research with adults aged 18 and older. 
 
-### DOD
 ### Fluency+ (24-05-35)
 ### Kaiser (23-05-23)
+
 ### 23-05-11: Assessment and Training of Cognitive Function (DOD) 
 Initially approved on 6/22/23 and subject to annual renewal, this application covers our research related to MURI project. This approval authorizes us to work with adults aged 18 and older.
 
