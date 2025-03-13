@@ -122,9 +122,9 @@ Use the template below as your mailing address. Sometimes you may also be asked 
 
 
 ## Husky Card Services
-An NU ID, also known as a Husky Card, is required for accesing most on-campus services including printing, package pick-up, and entering certain buildings after they have been locked for the day. Given its importance, obtaining your Husky Card should be one of your top priorities as a member of the NU Mills team. 
+An NU ID, also known as a Husky Card, is required for accessing most on-campus services including printing, package pick-up, and entering certain buildings after they have been locked for the day. Given its importance, obtaining your Husky Card should be one of your top priorities as a member of the NU Mills team. 
 ### How to Get Your Husky Card
-To obtain your Husky Card, visit Husky Card Services in [Sage Hall](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#campus-map). You will need your Employee ID, which can be found in your profile on Workday profile under “Employee ID”. Be prepared to have your picture taken, as you ID will be printed on the spot within a few minutes.
+To obtain your Husky Card, visit Husky Card Services in [Sage Hall](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#campus-map). You will need your Employee ID, which can be found in your profile on Workday profile under “Employee ID”. Be prepared to have your picture taken, as your ID will be printed on the spot within a few minutes.
 
 ## Waste Disposal
 Depending on the type of trash you are disposing of, there are different locations on campus where they must be taken.
@@ -149,16 +149,16 @@ This email is the primary email for contacting participants, sending out profess
 ## braingamecenter.nu@gmail.com
 The BGC NU drive is where we keep any information RA’s shouldn’t have access to. This includes RA interview notes, RA interest forms, attendance, etc. 
 ## WiFi Account
-The Brain Game Center has a dedicated WiFi account accessible on Oakland campus. To connect, select the eduroam network and log in with the credentials stored under “Northeastern BGC WiFi” in NordPass. All lab devices should use this account for network access.
+The Brain Game Center has a dedicated WiFi account accessible on the Oakland campus. To connect, select the eduroam network and log in with the credentials stored under “Northeastern BGC WiFi” in NordPass. All lab devices should use this account for network access.
 
 # Participant Recruitment
 ## Younger Adult Recruitment
-Young adult participants are primarily recruited on the Mills campus through flyers. Study flyers can be found on the Mills Google Drive, and should be put up once a month when the previous flyers expire. Flyers must be printed in advance and stamped at Cowell building before posting. Refer to the [flyering protocol](https://docs.google.com/document/d/1v3t4V3QDuC5t2bTL6gHKAIs3cQjkq1BMeC6Yaw_C5yw/edit?usp=sharing) for more information on stamping and posting locations.
+Young adult participants are primarily recruited on the Mills campus through flyers. Study flyers can be found on the Mills Google Drive, and should be put up once a month when the previous flyers expire. Flyers must be printed in advance and stamped at Cowell building before posting. Refer to the [flyering protocol](https://docs.google.com/document/d/17_cFXjOPt11LemwmdOmw3Njnc3mG5RT8Y5gASuG42C4/edit?usp=sharing) for more information on stamping and posting locations.
 ## Older Adult Recruitment
 Coming soon :)
 
 # RA Recruitment
-Research assistants are primarily recruited on the Mills campus through flyers. Recruitment should start at the beginning of the quarter so that there is ample time to interview and train RAs. Flyers can be found on the Mills Google Drive, and should be put up once a month when the previous flyers expire. Flyers must be printed in advance and stamped at Cowell building before posting. Refer to the [flyering protocol](https://docs.google.com/document/d/1v3t4V3QDuC5t2bTL6gHKAIs3cQjkq1BMeC6Yaw_C5yw/edit?usp=sharing) for more information on stamping and posting locations.
+Research assistants are primarily recruited on the Mills campus through flyers. Recruitment should start at the beginning of the quarter so that there is ample time to interview and train RAs. Flyers can be found on the Mills Google Drive, and should be put up once a month when the previous flyers expire. Flyers must be printed in advance and stamped at Cowell building before posting. Refer to the [flyering protocol](https://docs.google.com/document/d/17_cFXjOPt11LemwmdOmw3Njnc3mG5RT8Y5gASuG42C4/edit?usp=sharing) for more information on stamping and posting locations.
 
 # First Month as an ARC/Co-op
 This guide will walk you through the essential tasks for your first day as an ARC/Co-op, which focuses on familiarizing yourself with the lab setup and understanding the logistical details.
@@ -223,24 +223,23 @@ All California hourly employees are required to check-in and out of their shifts
 ## Time Sheet on Web Browser
 1. Log in to your Northeastern Workday account.
 2. Go to the Menu on the top left corner and click on Time which is under the Personal section.
- <br> <img width="150" alt="Screen Shot 2025-03-12 at 9 59 29 AM" src="https://github.com/user-attachments/assets/b72bf52e-253f-4ce3-8da8-e2cf1ae0c2ff" />
+ <br> <img width="250" alt="menu" src="https://github.com/user-attachments/assets/06f749e4-90f9-443d-a5ce-94579fefd138" />
 3. To clock-in the start of your shift, click Check In and a pop-up screen will appear to confirm the Time Type (should be set to Regular) and click OK.
- <br> <img width="300" alt="Screen Shot 2025-03-12 at 10 01 49 AM" src="https://github.com/user-attachments/assets/8c580591-b865-4ed8-9e4c-669dfedeec39" />
+ <br> <img width="300" alt="CheckIn Web" src="https://github.com/user-attachments/assets/1f3e32d0-00b7-4bd8-8a57-d439565b1f3c" />
 4. If you are working more than 5 hours in your shift, refer to the Meal Break section below on how to clock-out/clock-in for your break. 
 5. To clock-out for the end of your shift, follow steps 1 and 2 to navigate back to the Time tab. Then, click Check Out and a pop-up screen will appear. Click the Out option under the Reason section and click OK. 
- <br> <img width="300" alt="Screen Shot 2025-03-12 at 10 04 08 AM" src="https://github.com/user-attachments/assets/4a8b01f3-8c44-4fac-b441-543d546c50bb" />
+ <br> <img width="300" alt="CheckOut Web" src="https://github.com/user-attachments/assets/7fcb5b05-230c-474c-a111-7eb77b76ed9e" />
 
 ## Time Sheet on Mobile App
 1. Log in to the Workday App on your phone. On the home screen, select Check In. 
- <br> <img width="200" alt="Screen Shot 2025-03-12 at 10 05 24 AM" src="https://github.com/user-attachments/assets/1b3e3a5a-2a46-4a5e-aaca-8e48b41a5400" />
-2. Confirm the Time Type (should be set to Regular) and your position are correct. Then, click OK.
- <br> <img width="200" alt="Screen Shot 2025-03-12 at 10 07 12 AM" src="https://github.com/user-attachments/assets/34e413a8-a420-459d-a058-ccec6814ed47" />
+ <br> <img width="200" alt="Screen Shot 2025-03-13 at 9 20 10 AM" src="https://github.com/user-attachments/assets/918ffe82-0496-4f3b-a229-e0f437d02ccc" />
+2. Confirm the Time Type (should be set to Regular). Then, click OK.
+ <br> <img width="200" alt="Screen Shot 2025-03-13 at 9 21 31 AM" src="https://github.com/user-attachments/assets/e1658d1e-0740-41e6-8d90-9546f8bbadd3" />
 3. A summary screen will appear and you can set a reminder to check out. 
- <br> <img width="200" alt="Screen Shot 2025-03-12 at 10 09 03 AM" src="https://github.com/user-attachments/assets/6d690973-1b3b-4f15-a36b-d87f4817ee24" />
+ <br> <img width="200" alt="Screen Shot 2025-03-13 at 9 22 36 AM" src="https://github.com/user-attachments/assets/53be12c1-2a4e-4a63-b9b6-2ad96d0550fa" />
 4. If you are working more than 5 hours in your shift, you are eligible to take a meal break. When it is time for your meal break, log back into the app and click Meal to check out. (Please refer to the Meal Break section below for more details)
- <br> <img width="200" alt="Screen Shot 2025-03-12 at 10 10 49 AM" src="https://github.com/user-attachments/assets/57d4886e-c8cc-47dc-b509-30db7a54a203" />
+ <br> <img width="200" alt="Screen Shot 2025-03-13 at 9 23 23 AM" src="https://github.com/user-attachments/assets/36e429bb-4602-4861-89ac-2874c65495f3" />
 5. When you return to work from your Meal Break, click on Check Back In and click OK.
- <br> <img width="200" alt="Screen Shot 2025-03-12 at 10 13 03 AM" src="https://github.com/user-attachments/assets/f440f337-7297-4855-8bd3-354f5b422767" />
 6. At the end of your scheduled shift, log back into the app and click on Check Out on the home screen. 
 
 ## Meal Break
@@ -250,7 +249,7 @@ You are eligible for an unpaid meal break if your shift is 5 hours or longer. Ma
 2. Go to the Menu on the top left corner and click on Time which is under the Personal section.
 3. To clock-out for your Meal Break, click Check Out.
 4. Next, click the Meal button seen under the Reason section. Then, click OK.
-<br> <img width="300" alt="Screen Shot 2025-03-12 at 10 21 42 AM" src="https://github.com/user-attachments/assets/51ec8a65-b3ba-4ded-acff-94226b0011f9" />
+<br> <img width="300" alt="Meal break" src="https://github.com/user-attachments/assets/e38c3c2a-0e3d-475b-a470-387829aba4b3" />
  > Note: Your meal break must be a **minimum of 30 minutes**. If you check-in before a completed 30-minute meal break, you are required to provide a reason.
 5. To clock back in from your Meal Break, click Check In. A pop-up screen will appear to confirm the Time Type (should be set to Regular) and click OK.
 
