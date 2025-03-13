@@ -1,5 +1,6 @@
 # Accessing Software at Northeastern
 As a Northeastern employee, you have free access to a variety of software. Follow the instructions below to obtain the software you need:
+* [Adobe](https://adobe.northeastern.edu)
 * [SPSS](https://service.northeastern.edu/tech?id=kb_article_view&sysparm_article=KB0012594&sys_kb_id=c69cd524478c6a9074aeed52736d43ed&spa=1)
 
 # Early Holiday Release 
