@@ -19,6 +19,9 @@ Initially approved on 8/14/24 and is not subject to annual continuing review. Th
 ### 23-05-11: Assessment and Training of Cognitive Function (DOD) 
 Initially approved on 6/22/23 and subject to annual renewal, this application covers our research related to MURI project. This approval authorizes us to work with adults aged 18 and older.
 
+### 25-03-13: Participant Pool for Cognitive and Brain Health Research
+Initially approved on 8/14/24 and is not subject to annual continuing review. This application established a shared subject pool of adults interested in participating in research studies conducted by the Brain Game Center for Mental Fitness and Well-Being and Center for Cognitive and Brain Health at Northeastern University. 
+
 ## Reliances
 
 # UC Riverside IRBs
