@@ -23,6 +23,8 @@ Initially approved on 6/22/23 and subject to annual renewal, this application co
 Initially approved on 8/14/24 and is not subject to annual continuing review. This application established a shared subject pool of adults interested in participating in research studies conducted by the Brain Game Center for Mental Fitness and Well-Being and Center for Cognitive and Brain Health at Northeastern University. 
 
 ## Reliances
+### REL24-01-03: Evaluating environmental control (AVOID) and inhibitory control (RESIST) strategies to improve weight management outcomes
+The reliance agreement for the AVOID RESIST project between Cedars-Sinai and NU was approved on January 24, 2025, with Cedars-Sinai serving as the reviewing IRB and NU as the relying IRB.
 
 # UC Riverside IRBs
 
