@@ -24,7 +24,12 @@ Initially approved on 8/14/24 and is not subject to annual continuing review. Th
 
 ## Reliances
 ### REL24-01-03: Evaluating environmental control (AVOID) and inhibitory control (RESIST) strategies to improve weight management outcomes
-The reliance agreement for the AVOID RESIST project between Cedars-Sinai and NU was approved on January 24, 2025, with Cedars-Sinai serving as the reviewing IRB and NU as the relying IRB.
+The reliance agreement for the AVOID RESIST project between Cedars-Sinai and NU was approved on January 24, 2024, with Cedars-Sinai serving as the reviewing IRB and NU as the relying IRB.
+
+### REL #: 24-09-03: CHOICE to AVOID or RESIST: Evaluating: participants'
+choice of self-regulatory strategy on weight
+management outcomes: A Pilot Study
+The reliance agreement for the CHOICE pilot project between Cedars-Sinai and NU was approved on October 22, 2024, with Cedars-Sinai serving as the reviewing IRB and NU as the relying IRB.
 
 # UC Riverside IRBs
 
