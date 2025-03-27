@@ -31,6 +31,10 @@ choice of self-regulatory strategy on weight
 management outcomes: A Pilot Study
 The reliance agreement for the CHOICE pilot project between Cedars-Sinai and NU was approved on October 22, 2024, with Cedars-Sinai serving as the reviewing IRB and NU as the relying IRB.
 
+### REL #: REL23-09-08: Adult Changes in Thought (ACT)
+The reliance agreement for the ACT project between Kaiser and NU was approved on March 7, 2024, with Kaiser serving as the reviewing IRB and NU as the relying IRB. The role of the Northeastern team is to train Kaiser personnel on administering the app and processing
+de-identified data.
+
 # UC Riverside IRBs
 
 The lab has multiple IRB protocols covering a range of procedures, which are outlined below. The UCR IRB system is managed on [Kuali](https://ucr.kuali.co/cor/main/#/apps/), an online platform dedicated to maintaining quality and compliance. Any changes to IRB protocols must be submitted through this system. UCR IRB protocols are primarily overseen by Audrey Carrillo. Additional resources on UCR’s IRB processes can be found [here](https://research.ucr.edu/orc/irb). Below, you’ll find descriptions of each IRB application and the procedures they cover.
