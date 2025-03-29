@@ -19,7 +19,7 @@ Initially approved on 8/14/24 and is not subject to annual continuing review. Th
 Initially approved on 6/22/23 and subject to annual renewal, this application covers our research related to MURI project. This approval authorizes us to work with adults aged 18 and older.
 
 ### 25-03-13: Participant Pool for Cognitive and Brain Health Research
-Initially approved on 8/14/24 and is not subject to annual continuing review. This application established a shared subject pool of adults interested in participating in research studies conducted by the Brain Game Center for Mental Fitness and Well-Being and Center for Cognitive and Brain Health at Northeastern University. 
+Initially approved on 3/19/25 and is not subject to annual continuing review. This application established a shared subject pool of adults interested in participating in research studies conducted by the Brain Game Center for Mental Fitness and Well-Being and Center for Cognitive and Brain Health at Northeastern University. 
 
 ## Reliances
 ### REL24-01-03: Evaluating environmental control (AVOID) and inhibitory control (RESIST) strategies to improve weight management outcomes
