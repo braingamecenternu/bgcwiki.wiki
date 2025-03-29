@@ -43,6 +43,10 @@ Training
 
 The reliance agreement for the WIRCS project between University of Wisconsin-Madison and NU was approved on October 2, 2023, with UW serving as the reviewing IRB and NU as the relying IRB.
 
+### REL #: REL23-07-01: Examining the Effectiveness of Vision Training (PL Fest)
+
+The reliance agreement for the PL Fest project between University of Wisconsin-Madison and NU was approved on July 12, 2023, with UW serving as the reviewing IRB and NU as the relying IRB.
+
 # UC Riverside IRBs
 
 The lab has multiple IRB protocols covering a range of procedures, which are outlined below. The UCR IRB system is managed on [Kuali](https://ucr.kuali.co/cor/main/#/apps/), an online platform dedicated to maintaining quality and compliance. Any changes to IRB protocols must be submitted through this system. UCR IRB protocols are primarily overseen by Audrey Carrillo. Additional resources on UCR’s IRB processes can be found [here](https://research.ucr.edu/orc/irb). Below, you’ll find descriptions of each IRB application and the procedures they cover.
