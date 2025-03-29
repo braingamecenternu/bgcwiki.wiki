@@ -15,7 +15,6 @@ Initially approved on 9/07/23 and subject to annual renewal, this application co
 ### Fluency+ (24-05-35)
 Initially approved on 8/14/24 and is not subject to annual continuing review. This application covers our research the fluency+ study with 4th and 5th graders from domestic schools in the United States. 
 
-
 ### 23-05-11: Assessment and Training of Cognitive Function (DOD) 
 Initially approved on 6/22/23 and subject to annual renewal, this application covers our research related to MURI project. This approval authorizes us to work with adults aged 18 and older.
 
@@ -34,6 +33,10 @@ The reliance agreement for the CHOICE pilot project between Cedars-Sinai and NU 
 ### REL #: REL23-09-08: Adult Changes in Thought (ACT)
 The reliance agreement for the ACT project between Kaiser and NU was approved on March 7, 2024, with Kaiser serving as the reviewing IRB and NU as the relying IRB. The role of the Northeastern team is to train Kaiser personnel on administering the app and processing
 de-identified data.
+
+### REL #: REL24-03-02: Characterization of Multiple Factors in Training and Plasticity in Central Vision Loss (FLAP) 
+
+The reliance agreement for the FLAP project between University of Alabama, Birmingham (UAB) and NU was approved on April 17, 2024, with UAB serving as the reviewing IRB and NU as the relying IRB.
 
 # UC Riverside IRBs
 
