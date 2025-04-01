@@ -2,6 +2,10 @@
 As a Northeastern employee, you have free access to a variety of software. Follow the instructions below to obtain the software you need:
 * [Adobe](https://adobe.northeastern.edu)
 * [SPSS](https://service.northeastern.edu/tech?id=kb_article_view&sysparm_article=KB0012594&sys_kb_id=c69cd524478c6a9074aeed52736d43ed&spa=1)
+* [Canvas](https://canvas.northeastern.edu/)
+* [MATLAB](https://service.northeastern.edu/tech?id=kb_article_view&sysparm_article=KB0014060&sys_kb_id=f23236fc87811a903b170e96cebb35ef&spa=1)
+* [RStudio](https://rc-docs.northeastern.edu/en/latest/software/systemwide/r.html)
+> Note: Additional software tools are available through Northeastern [here](https://service.northeastern.edu/tech?id=kb_article&sysparm_article=KB0012533&sys_kb_id=656c646433079e10069dd1355d5c7b1a&spa=1)!
 
 # Early Holiday Release 
 
