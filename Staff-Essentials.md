@@ -5,7 +5,11 @@ As a Northeastern employee, you have free access to a variety of software. Follo
 * [Canvas](https://canvas.northeastern.edu/)
 * [MATLAB](https://service.northeastern.edu/tech?id=kb_article_view&sysparm_article=KB0014060&sys_kb_id=f23236fc87811a903b170e96cebb35ef&spa=1)
 * [RStudio](https://rc-docs.northeastern.edu/en/latest/software/systemwide/r.html)
-> Note: Additional software tools are available through Northeastern [here](https://service.northeastern.edu/tech?id=kb_article&sysparm_article=KB0012533&sys_kb_id=656c646433079e10069dd1355d5c7b1a&spa=1)!
+* [Claude](https://claude.northeastern.edu/)
+(Note: Please ensure you refer to [Northeastern University’s AI policy](https://nu-res.compliance.northeastern.edu/standards-for-the-use-of-artificial-intelligence-in-research-at-northeastern/) and adhere to its guidelines when using AI tools in research.)
+<br>
+
+> Note: Additional software tools are available through Northeastern [here](https://service.northeastern.edu/tech?id=kb_article&sysparm_article=KB0012533&sys_kb_id=656c646433079e10069dd1355d5c7b1a&spa=1) !
 
 # Early Holiday Release 
 
