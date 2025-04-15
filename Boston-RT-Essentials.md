@@ -171,3 +171,34 @@ Generally, we do not ship directly to Hurtig. However, there are some exceptions
 The shipping address should be entered as: **1 Marbury Terrace Jamaica Plain, MA 02130**. By using this address, the oversized item will be delivered to the [Northeastern University Warehouse](https://pref.northeastern.edu/transportation/). Once the item arrives, coordinate with the Transportation team regarding the delivery location within Hurtig Hall. To arrange this, you can contact Work Control at (617) 373-2754 or submit a [work request](https://pref.northeastern.edu/transportation/) in advance of your delivery. 
 
 > Note: This information was provided by Joseph Roffi (jo.roffi@northeastern.edu) on 7/22/24
+
+
+# Subject Payment Requests
+## Relevant Links
+Refer to the "Files" section of the BGC Microsoft Teams to find the **Subject Payment Requests** folder, where all requests are located, and within that folder the **Request_Template**, which can be duplicated to create a new request sheet.
+
+## Lead Payment Coordinator Responsibilities
+### Monthly
+* Create a new request folder every month within the Subject Payment Requests Folder.
+* Create copies of the Request Template for each week of the month.
+
+### Weekly
+1. Verify requests at the end of each week (preferably Thursdays to give Audrey time to verify as well). Verifying requests include: 
+   * Checking the relevant participant information forms to confirm each requested participant actually participated and that the payment 
+     request has been logged on the Participant Info Sheet. 
+   * Checking the Payment Agreement Forms to make sure each participant that is receiving payment has signed and they agree to the terms. 
+       * If a participant checks “I do not agree”, reach out to the project lead that requested the gift card and ask them to contact the 
+         participant to ask if they will agree to the terms. 
+       * **NOTE:** We have not yet run into a situation where a participant has refused to agree to the terms. If this happens, coordinate 
+         with Audrey for a solution.
+   * Follow up with relevant Project Lead if anything is missing or inconsistent. 
+<br> <br>
+2. Submit a request on Concur and order the gift cards on Amazon. Refer to the Subject Payments Manual for step-by-step instructions on how to do this. 
+
+## Project Lead Responsibilities
+* Add requests to the relevant sheet in the Subject Payment Requests Folder as they come in.
+   * Make sure to add before Thursday if you want your participants to be paid the same week. Otherwise, their payment will be sent out the following week.
+* Confirm signed consent and participant information forms and add to the relevant column in the Payment Request Form.
+   * **NOTE:** Only relevant for NU IRBs. Can put N/A if IRB is through a different institution.
+* Add Payment Agreement Form responses for all participants you are requesting payment for. 
+* Add confirmation that payment has been requested in the participant information sheet.
