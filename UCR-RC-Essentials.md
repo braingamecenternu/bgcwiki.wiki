@@ -510,13 +510,15 @@ The [Enrollment Form](https://drive.google.com/open?id=1QrxjFB-HLdfBZANVmNIWougI
 ### Submitting Enrollment
 After entering all required information in the spreadsheet, download an excel file of the current enrollment form. It will need to be signed by Aaron before submitting to the respective enrollment managers. Send the sheet to Audrey and Aaron via slack or email to receive the signed copy of the form. 
 
+As of Spring 2025, the deadline to submit the Enrollment Forms is Wednesday of Week 1; however, you’ll want to submit them latest by Monday of Week 1 in case there is a need for revisions on your end or on behalf of an RA. Ideally, aim to submit by Wednesday of Week 0 so there is ample time for revisions
+
 After the enrollment form has been signed by Aaron, contact the RA Enrollment Manager via email and attach the excel file. If submitting updated enrollment form(s), indicate what those changes are in the email. The manager will respond with information about whether enrollment was successful; notify your RAs of this outcome. If there are issues with enrollment, CC Aaron and Audrey in the same email thread once the issues are resolved.
 
 In the event that enrollment is unsuccessful, you should take action as soon as possible. Keep enrollment adjustment deadlines in mind and proceed to resolve the issue with the RA as soon as possible. The most common enrollment issue is that RAs exceed their allowed units of enrollment per quarter (exceeding 20). Most enrollment issues can be solved by having RAs adjust their requested units or drop some sort of coursework that is preventing them from enrolling. 
 
 Once the RA has confirmed the fix, resubmit the enrollment form with any necessary adjustments and notify the proper enrollment manager (PSYC/CBNS) that the RA is now ready to enroll in “x” amount of units. Confirm enrollment with the RA once you receive an update. 
 
-**RA Enrollment Manager Contact Information (as of Fall 2024)**
+**RA Enrollment Manager Contact Information (as of Spring 2025)**
 Please ensure this is accurate for the quarter if you are submitting. You should double check this every quarter through the emails sent out to you (or the person submitting) and Aaron. 
 PSYC: submit to CHASS Student Affairs  ([chassem@ucr.edu](mailto:chassem@ucr.edu))
 CBNS: submit to Priscilla Ko-Woon Lee ([priscilla.lee@ucr.edu](mailto:priscilla.lee@ucr.edu))
