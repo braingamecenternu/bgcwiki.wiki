@@ -5,7 +5,7 @@ Retake links in Qualtrics allow a submitted survey response to be reopened and e
 Navigate to the Workflows tab of your survey. Create a new workflow and select ‘Started when an event is received’.
 Select the ‘Survey Response’ event.
 
-> Choose the types of responses that will trigger the workflow. See types of survey response events for more information about these options. Most of the time, you’ll choose Newly created responses.
+Choose the types of responses that will trigger the workflow. See types of survey response events for more information about these options. Most of the time, you’ll choose Newly created responses.
 
 Click finish and then click the plus sign (+) and select ‘Add a condition’.
 
@@ -15,10 +15,13 @@ Create a condition for ‘Embedded Data Q_URL doesn’t contain Q_R’.
 Navigate to the Distributions tab of your survey. Select Anonymous Link and click Copy survey link to copy the anonymous link for your survey. Return to the Workflows tab and select the workflow you created earlier.
 
 In the workflow, click the plus sign (+) and select ‘Add a task’.
+
 Choose the email task.
+
 Paste the anonymous link into the body of the email. Be careful that you don’t paste in a hyperlink here! This can prevent you from properly editing your link. If your anonymous link is blue and clickable, then highlight the text and click the break hyperlink icon.
+
 Append ‘?Q_R=’ to the end of the URL.
-Example: If the URL was brandid.qualtrics.com/jfe/form/SV_1234567890, then the link is now brandid.qualtrics.com/jfe/form/SV_1234567890?Q_R=
+> Example: If the URL was brandid.qualtrics.com/jfe/form/SV_1234567890, then the link is now brandid.qualtrics.com/jfe/form/SV_1234567890?Q_R=
 
 Place your cursor after the equal sign in your URL and click the piped text icon {a}. Hover over Response and select ‘Response ID’.
 > Example: After selecting Response ID, your link should look like this: brandid.qualtrics.com/jfe/form/SV_1234567890?Q_R=${e://Field/ResponseID}
