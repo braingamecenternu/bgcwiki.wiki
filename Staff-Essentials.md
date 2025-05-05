@@ -121,9 +121,9 @@ Instructions to access UCPath as a former employee can be found [here](https://u
 # Resignation Process
 We understand that career paths can lead in new directions, and we're excited to see what the future holds for you. If you’re planning to resign, we kindly ask for at least two weeks' notice, though more time is always appreciated. This allows us to plan ahead and ensure a smooth transition for both you and the lab as we coordinate filling your position if necessary. Thank you for being part of our journey, and we wish you all the best in yours. To submit your resignation, follow the instructions below: 
 
-1. Once you have finalized your last working day, email Audrey (CC Aaron and Susanne) your resignation notice using the provided [template.](https://github.com/braingamecenternu/bgcwiki/wiki/Staff-Essentials/_edit#email-template).
+1. Once you have finalized your last working day, email Audrey (CC Aaron and Susanne) your resignation notice using the template below. The text need to be put on an actual word document. 
 
-## Email Template
+## Letter Template
 
 **Subject:** Resignation Notice 
 
