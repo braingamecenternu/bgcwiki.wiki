@@ -1,5 +1,6 @@
 # How to add a Second Signature via Retake Link
 Retake links in Qualtrics allow a submitted survey response to be reopened and edited. This feature is particularly useful for our lab procedures, which require a second signature from the experimenter after the participant has completed their portion. This guide outlines how to generate and use a retake link, how to automate email notifications to the BGC email account, and how to ensure the experimenter's section is hidden from the participant.
+For more information, visit: https://www.qualtrics.com/support/survey-platform/data-and-analysis-module/retake-survey-link/#IssuingLinks
 
 ## Setting up a Retake Link
 Navigate to the Workflows tab of your survey. Create a new workflow and select ‘Started when an event is received’.
