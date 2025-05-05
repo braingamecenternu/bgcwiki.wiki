@@ -136,3 +136,4 @@ Please accept this email as a formal notice of my resignation from my position a
 Best Regards, 
 
 **[Your Name]**
+
