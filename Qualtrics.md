@@ -73,7 +73,7 @@ This protocol walks through how to set up your Participant Info Sheet and config
 Make sure that the Participant Info sheet has its heads on the first row. If the top two rows are merged, qualtrics will not be able to identify the subject IDs and mark off the ones that have been used.
 <br> <img width="500" alt="Screenshot 2025-05-05 at 3 44 41 PM" src="https://github.com/user-attachments/assets/06889b60-73d5-4f8b-946c-08fa574aa4d8" />
 
-Navigate to ‘Extensions’ and ‘Apps Script’. Remove the existing text and add in this block of code from Automating ID Assignment_Scripts.txt and paste it in. Select ‘Save project to drive’ and then ‘Deploy’ and ‘New Deployment’. Select the Gear icon and select ‘Web-App’. Make sure ‘Anyone’ has access. Click ‘Deploy’
+Navigate to ‘Extensions’ and ‘Apps Script’. Remove the existing text and add in this block of code from [Automating ID assignment_scripts](https://docs.google.com/document/d/1pyKv1pmG8Sw6tdjoc6pbqdqYSpbyuMZzWpeOjdWHRKQ/edit?usp=sharing) and paste it in. Select ‘Save project to drive’ and then ‘Deploy’ and ‘New Deployment’. Select the Gear icon and select ‘Web-App’. Make sure ‘Anyone’ has access. Click ‘Deploy’
 <br> <img width="500" alt="Screenshot 2025-05-05 at 3 44 52 PM" src="https://github.com/user-attachments/assets/30b0933b-4049-45f1-99a3-e7432a6eedc4" />
 
 Copy the Web app URL and save it  — we will need it later. Close out of Apps Script and keep the participant sheet open.
@@ -103,7 +103,7 @@ Select ‘Apply’ in the bottom right corner. Go back to the survey builder and
 Navigate to the SubjectID block in the consent form and select the question block. Navigate to ‘Question Behavior’ and select ‘JavaScript’. 
 <br> <img width="500" alt="Screenshot 2025-05-05 at 3 48 10 PM" src="https://github.com/user-attachments/assets/edd4f2e6-558b-4480-a11a-ed589e6f81ac" />
 
-Open AutoEnd_QualtricsJS.txt and paste the code into the JS window that appears. Click ‘Save’.
+Open [AutoEnd_QualtricsJS](https://docs.google.com/document/d/15qauk2DGyPmv91sflo40oqDUxnSN8e_CAGSsrlTq9xI/edit?usp=sharing) and paste the code into the JS window that appears. Click ‘Save’.
 <br> <img width="500" alt="Screenshot 2025-05-05 at 3 48 24 PM" src="https://github.com/user-attachments/assets/f9133525-ee91-47b9-afe0-66c13fadb985" />
 
 Your survey is now ready to go! To test it, open an incognito window and use the anonymous link to fill out the form. It will be successful if: the next Subject ID available is displayed, the subject ID screen pushes you to the end of the survey after 5 seconds, and the SubjectID used is marked with a ‘Y’ in the participant info sheet. 
