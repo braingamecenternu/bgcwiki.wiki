@@ -73,6 +73,8 @@ This protocol walks through how to set up your Participant Info Sheet and config
 Make sure that the Participant Info sheet has its header ONLY on the first row. If the top two rows are merged, qualtrics will not be able to identify the subject IDs and mark off the ones that have been used.
 <br> <img width="500" alt="Screenshot 2025-05-05 at 3 44 41 PM" src="https://github.com/user-attachments/assets/06889b60-73d5-4f8b-946c-08fa574aa4d8" />
 
+Make sure there is a column designated for if the participant ID has been assigned. The code will need to make note of the subejct IDs that have been used in order to assign the next one. In the Assigned column, put 'N' next to every Subject ID. Once it is assigned, it will be marked with a 'Y'.
+
 On your participant info sheet, Navigate to ‘Extensions’ and ‘Apps Script’. Remove the existing text and add in this block of code from [Automating ID assignment_scripts](https://docs.google.com/document/d/1pyKv1pmG8Sw6tdjoc6pbqdqYSpbyuMZzWpeOjdWHRKQ/edit?usp=sharing) and paste it in. Select ‘Save project to drive’ and then ‘Deploy’ and ‘New Deployment’. Select the Gear icon and select ‘Web-App’. Make sure ‘Anyone’ has access. Click ‘Deploy’
 <br> <img width="500" alt="Screenshot 2025-05-05 at 3 44 52 PM" src="https://github.com/user-attachments/assets/30b0933b-4049-45f1-99a3-e7432a6eedc4" />
 
