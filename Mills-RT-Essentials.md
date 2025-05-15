@@ -213,6 +213,62 @@ ARCs/Co-ops should be able to run sessions, fill out the necessary paperwork for
 5. Train and lead RAs.
 6. Confidently schedule sessions for active studies.
 
+# First Month as a Research Technician
+This guide will walk you through your first month as a Research Technician at Mills, focusing on familiarizing yourself with the Brain Game Center, the campus, and our current studies.
+
+## First Week
+Your first week on the job will consist of introductory meetings, getting familiar with the lab, and obtaining any necessary credentials. The checklist below is a general guide of what you will be expected to accomplish:
+
+1. Orientation/Introductory Meetings
+      *  Undergo the lab’s orientation to familiarize yourself with the expectations accompanied by your role as a research technician.
+      *  Introduce yourself to lab members you will be working closely with.
+2. Receive Your Keys
+      * [Request](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#key-requests) and receive a key to our lab space
+3. Receive an ID Card
+      * Visit campus to receive your [Husky Card](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#how-to-get-your-husky-card)
+4. Receive your parking permit (if applicable)
+      * If you are driving to campus, [request a parking permit](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#parking-services) as soon as possible
+5. Visit the lab and tour the campus
+      * Once you have keys, take some time to find the lab and familiarize yourself with [where things are located](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#lab-space).
+      * Tour the campus and stop by spots that you will be frequenting, like the Mail center, the Prieto Tech Bar, and the Rothwell Center
+6. Familiarize yourself with [our apps and tasks](https://sites.google.com/ucr.edu/bgc-task-overview/home?authuser=0)
+      * Download the following apps from the App Store and test the server codes to get a feel of how our apps function and how our studies are administered.
+           1. App: Recollect
+               * Register and enter the server code rec1. Play one session.
+           2. App: BGC Science
+               * Register and enter the server code oacb2. Play one session.
+           3. App: PLFest
+               * Register and enter the server code c1c2. Play three sessions.
+7. Access the lab’s accounts
+      * Log into the [lab’s accounts](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#lab-accounts) and learn how things are organized/where important information is located
+
+## Second Week
+From the second week onwards, you’ll be spending more time learning about what your role in the lab will be. By the end of the second week you should have done the following:
+
+1. Learned about assigned studies
+      * Learn about the details of the study(s) you will be helping coordinate
+      * Find and learn how to use important sheets like Participant Info Sheets, Logsheets, and the Training schedule
+2. Practice running participants
+      * Before you begin coordinating any studies, you first need to have a good grasp of how they are administered. Practice going through protocols till you are confident in your ability to administer it
+3. Learned Study Coordination Basics
+      * Introduce yourself to different parts of running your study, like [recruitment](https://github.com/braingamecenternu/bgcwiki/wiki/Mills-RT-Essentials#participant-recruitment), scheduling, data collection/verification, and more
+4. Learned[ RA Recruitment ](https://docs.google.com/document/d/1eLVqht7qm6KmzvEmEQUxeAv0q21ZEs8OP-MuLWJjBg0/edit?usp=sharing)and Management Basics 
+      * Learned the RA recruitment process, including recruitment timelines, flyering, vetting, and interviewing 
+      * Learned more about managing RAs, including finding RA documentation on the BGC NU drive, creating shift schedules, and assigning participants
+
+## End of the Month
+By the end of your first month, you should know to run a study (with the support of others). You should also be familiar with the lab space and the Mill’s campus. Some examples of what you should be able to do by the end of your first month are:
+
+1. [Flyering on campus](https://docs.google.com/document/d/1eLVqht7qm6KmzvEmEQUxeAv0q21ZEs8OP-MuLWJjBg0/edit?usp=sharing)
+      * You should be able to find relevant flyers, print them, and post them on campus using the protocols in the Mills Drive
+2. [Recruit and vet participants](https://docs.google.com/document/d/1eLVqht7qm6KmzvEmEQUxeAv0q21ZEs8OP-MuLWJjBg0/edit?usp=sharing)
+      * You should be able to distinguish eligible participants with enough availability and take them through the registration process
+3. Schedule and run participants
+      * You should be able to independently schedule participants and run them through their sessions
+4. Manage RAs
+      * You should be able to identify when to begin RA recruitment, interview and onboard RAs, train, and manage them
+
+
 # Time Sheet
 All California hourly employees are required to check-in and out of their shifts on their Workday account either through a computer web browser or the mobile app. You must check-in at the start of your shift and check-out at the end. If you work 5 or more hours in a shift, you are also required to check-out and back in for a 30-minute meal break within the first 5 hours of your shift. 
 <br> 
