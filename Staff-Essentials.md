@@ -54,6 +54,17 @@ After submitting your goals, your supervisor(s) will reach out to coordinate a t
 ## Performance Evaluation 
 - coming soon :) 
 
+## Staff Merit Increases
+
+Merit increases are intended to reward past performance while keeping pay levels competitive with market practices. ​Eligible part-time and full-time Faculty and Staff hired before April 1 are included in the annual review.
+
+Merit increase amounts are based on several factors, including your performance and where your base salary falls in the salary range as well as the University's merit increase pool; erit increases typically fall within a salary 2-5% increase range.
+
+The overall merit increase pool amount is based on market practices and must be approved annually by Senior Leadership. Merit increases typically become effective in early July. Employees on a leave of absence are to be planned for as part of the merit process. 
+
+For more information on Merit, visit the Northeastern knowledge base [here](https://service.northeastern.edu/hr?id=kb_article&sysparm_article=KB000019111&sys_kb_id=c1a46902c315229030a8305115013165).
+For a more detailed walkthrough of viewing your merit increase and current base salary, visit the knowledge base [here](https://service.northeastern.edu/hr?sys_kb_id=7748be1e8311aed01d8f3e98beaad39d&id=kb_article_view&sysparm_rank=4&sysparm_tsqueryId=baea28383321e2d0069dd1355d5c7bfb).
+
 # Printing @ NU Boston
 These are the instructions that staff can use to set up and manage printing services. For detailed steps and additional support, please refer to the official Northeastern College of Engineering's printing resources page: <br>https://coe.northeastern.edu/computer/general-resources/printing/
 
