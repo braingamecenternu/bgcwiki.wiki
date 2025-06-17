@@ -11,6 +11,33 @@ As a Northeastern employee, you have free access to a variety of software. Follo
 
 > Note: Additional software tools are available through Northeastern [here](https://service.northeastern.edu/tech?id=kb_article&sysparm_article=KB0012533&sys_kb_id=656c646433079e10069dd1355d5c7b1a&spa=1) !
 
+# Meetings
+The lab is large and includes members who are not based in Boston, so most of our meetings are hybrid. Creating Zoom meetings and sharing them via Outlook is important to make sure everyone has access to join and contribute. The directions below will help you learn how to create and invite others to Zoom meetings:
+
+**On Zoom:**
+1. Open the Zoom app and select Schedule
+2. Edit your meeting details
+      * Name your meeting
+      * Enter in time(s)
+3. Edit your meeting’s Settings
+      * Uncheck Passcode
+      * Uncheck Waiting Room (unless needed)
+      * Uncheck Only authenticate users can join
+4. Click Save once ready
+5. Copy the meeting’s invite link.
+
+**On Outlook Calendar:**
+1. Click New Event
+2. Edit your event’s details
+      * Name the meeting
+      * Enter in time(s)
+      * Add all attendees
+      * If the meeting is Hybrid, indicate where in-person attendees will meet
+3. In the description box, paste in the Zoom link and Meeting agenda like done below:
+      * Zoom Link: [https://link.com/](https://link.com/)      
+      * Meeting Agenda: [https://link.com/](https://link.com/)	
+4. Click Send.
+
 # Early Holiday Release 
 
 Northeastern University generally announces early dismissal for staff on the day before a holiday, contingent upon supervisor approval.Our policy is that staff can be released if there is no participants, urgent tasks, or important meetings. Participants should not be re-scheduled in order to leave early. 
