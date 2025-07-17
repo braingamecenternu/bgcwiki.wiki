@@ -45,6 +45,10 @@ Detergent is at Giancarlo’s desk in the bottom cabinet - Desk #71
 
 Lab space keys can be requested by the Hurtig lab manager, Max Tang, by emailing [Andres Jorge Sanz Guillen](a.sanzguillen@northeastern.edu). Please provide Max with your NUID for the request. The keys can be picked up from Andres at Richards Hall 135A.  Please note that undergraduate students including staff members such as co-ops and ARCs are not permitted to have keys to the lab. Additionally, lockboxes are not allowed.
 
+### Returning Keys
+
+Hurtig lab keys should be returned **on** or **before** your final day with the lab. Keys can be returned by dropping them off to Andres in his office located in Richards Hall Room 135A.
+
 ### Hurtig Lab Wifi
 
 The Brain Game Center has a dedicated WiFi account accessible on Boston campuses. To connect, select the eduroam network and log in with the credentials stored under “Northeastern BGC WiFi” in NordPass. All lab devices should use this account for network access.
