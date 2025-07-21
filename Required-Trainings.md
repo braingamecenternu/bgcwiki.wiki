@@ -57,7 +57,7 @@ In order to run MRI studies, all research personnel involved must undergo NU's M
 
 Any employee who works out of ISEC is required to complete SciShield training. 
 
-To receive access to the training, send your NU ID to Zoe Primack or Audrey Carillo, who will coordinate with Gregory Cloutier to get you enrolled. Also indicate if you will be working with MRIs. Once enrolled on SciShield, complete the “Fundamentals of Laboratory Safety” training. If working with MRIs, complete the additional “Working with High Magnetic Fields” training. 
+To receive access to the training, send your NU ID to Zoe Primack or Audrey Carillo, who will coordinate with Gregory Cloutier to get you enrolled. Also indicate if you will be working with MRIs. Once enrolled on SciShield, complete the “Fundamentals of Laboratory Safety” and "Orientation for Labs, Makerspaces and Studios" training. If working with MRIs, complete the additional “Working with High Magnetic Fields” training. 
 
 Upon completion of your training, email the certificate to bgc@northeastern.edu.
 
