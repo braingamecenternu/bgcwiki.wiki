@@ -43,7 +43,7 @@ Detergent is at Giancarlo’s desk in the bottom cabinet - Desk #71
 
 ### Requesting Keys
 
-Lab space keys can be requested by the Hurtig lab manager, Max Tang, by emailing [Andres Jorge Sanz Guillen](a.sanzguillen@northeastern.edu). Please provide Max with your NUID for the request. The keys can be picked up from Andres at Richards Hall 135A.  Please note that undergraduate students including staff members such as co-ops and ARCs are not permitted to have keys to the lab. Additionally, lockboxes are not allowed.
+Lab space keys can be requested by the Hurtig lab manager, Zoe Primack, by emailing [Andres Jorge Sanz Guillen](a.sanzguillen@northeastern.edu). Please provide Zoe with your NUID for the request. The keys can be picked up from Andres at Richards Hall 135A.  Please note that undergraduate students including staff members such as co-ops and ARCs are not permitted to have keys to the lab. Additionally, lockboxes are not allowed.
 
 ### Returning Keys
 
@@ -152,7 +152,7 @@ The purpose of this protocol is to streamline the handling and delivery of mail 
     * If one working day is not feasible (e.g., the package arrives at 4:30pm and you end your day at 5pm), they can be stored in Aaron’s office for an extra day if needed. 
 
 **5. Responsibilities**
-* Bullpen Staff (Jessica, Giancarlo, Vy):
+* Bullpen Staff (Zero, Vy):
     * Sign for incoming packages in the bullpen
     * Grab packages from mailroom as needed
     * Distribute packages 
