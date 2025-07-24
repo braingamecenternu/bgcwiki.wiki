@@ -43,7 +43,14 @@ Detergent is at Giancarlo’s desk in the bottom cabinet - Desk #71
 
 ### Requesting Keys
 
-Lab space keys can be requested by the Hurtig lab manager, Zoe Primack, by emailing [Andres Jorge Sanz Guillen](a.sanzguillen@northeastern.edu). Please provide Zoe with your NUID for the request. The keys can be picked up from Andres at Richards Hall 135A.  Please note that undergraduate students including staff members such as co-ops and ARCs are not permitted to have keys to the lab. Additionally, lockboxes are not allowed.
+If you require keys to Hurtig's lab space, first receive permission from the Hurtig lab manager, Zoe Primack. Once approved, you can submit a key request via a work order. Log in to Northeastern’s Employee Hub, navigate to the “Resources” section, and search for “[Work Request](https://service.northeastern.edu/facilities?id=sc_cat_item&sys_id=5a565f8187e64d50d9b1dc6d3fbb35f4).”
+Once you submit the work request, you should receive an email detailing next steps with the form [“LockShopAuthorizationRequest”](https://archibusprod.northeastern.edu/shopforms/LockShopAuthorizationRequest.pdf). Fill out the form with the key number 9D-10 and 9D-11 and the individual’s NUID. If there are multiple keys, keep each key at a separate line.
+
+Once you have received the form and only have the Authorized User information to fill out, email [Andres Jorge Sanz Guillen](a.sanzguillen@northeastern.edu) with the document and request that he sign it off. BGC supervisors are unable to sign for it, as Andres needs to keep track of key requests. After he sends it back, continue following the instructions and email [facilitiescustomerservice@neu.edu](mailto:facilitiescustomerservice@neu.edu) with the completed form.
+
+Once ready keys can be picked up from Andres at Richards Hall 135A.
+
+`Note: Undergraduate students including staff members such as co-ops and ARCs are not permitted to have keys to the lab. Additionally, lockboxes are not allowed.`
 
 ### Returning Keys
 
