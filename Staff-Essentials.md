@@ -150,12 +150,6 @@ Now, select “Add Expense”. For travel using your personal vehicle, select �
 ## Part-Time Employees and Students
 For Part-Time Employees or Students, all expenses must be tracked and reimbursed using the [Expense Voucher Reimbursement Form](https://github.com/user-attachments/files/17939573/ExpenseVoucher_01012024.xls). Any employees or students who have not been paid through Northeastern before must complete a W9 form along with their first reimbursement request. Itemized receipts are recommended for all purchases below $75, and are required for purchases of $75+. Once completed, your form should be sent to Audrey Carrillo ([audrey.carrillo@northeastern.edu](mailto:audrey.carrillo@northeastern.edu)) via email.
 
-# UCR Only 
-
-## Accessing UCPath as a Former Employee
-
-Instructions to access UCPath as a former employee can be found [here](https://ucpath.ucr.edu/former-employee-login#:~:text=FORMER%20EMPLOYEE%20PORTAL%20LOGIN&text=A%20current%20UCR%20employee%20accesses,%3A%2F%2Fucpath.universityofcalifornia.edu.)
-
 # Resignation Process
 We understand that career paths can lead in new directions, and we're excited to see what the future holds for you. If you’re planning to resign, we kindly ask for at least two weeks' notice, though more time is always appreciated. This allows us to plan ahead and ensure a smooth transition for both you and the lab as we coordinate filling your position if necessary. Thank you for being part of our journey, and we wish you all the best in yours. To submit your resignation, follow the instructions below: 
 
