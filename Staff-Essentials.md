@@ -162,4 +162,31 @@ We understand that career paths can lead in new directions, and we're excited to
 1. Once you have finalized your last working day, email Audrey (CC Aaron and Susanne) your resignation notice using the template here: 
 [Letter of Resignation _Template.docx](https://github.com/user-attachments/files/20762561/Letter.of.Resignation._Template.docx)
 
+# Offboarding Process
+
+## Accessing Tax Forms
+After resigning, you will be unable to access Workday to view your tax forms. Instead, you will have to retrieve them using your [ADP](https://online.adp.com/signin/v1/?APPID=RDBX&productId=80e309c3-70c6-bae1-e053-3505430b5495&returnURL=https://my.adp.com/&callingAppId=RDBX&TARGET=-SM-https://my.adp.com/) account. Ensure this account has been created **before** your final day of work.
+
+To begin creating your account, prepare the following information:
+1. Social Security Number
+2. Employee ID/Student ID
+      * Can be found on your [Workday Profile](https://www.myworkday.com/northeastern/d/inst/1$37/247$36951.htmld#TABTASKID=2998%246445) or [Employee Hub](me.northeastern.edu)
+3. Zip Code on your most recent pay stub
+      * For foreign addresses, use the zip code 02115
+
+Once this information has been prepared, create your account:
+1. Open [https://my.adp.com](https://my.adp.com)
+2. Click **Get Started**
+3. Click **I have a Registration Code**
+4. Enter the Registration Code: **NTU1-W2**
+5. Enter your legal First Name and Last Name
+6. Choose: W2 Services from the dropdown
+7. Choose the relevant year from the dropdown
+8. Enter your Employee ID/Student ID which is your 9-digit NUID
+9. Enter the Company Code: **TWH**
+10. Enter the Zip Code from your most recent pay stub
+11. Enter your Social Security Number in the Employee's SSA field
+12. Follow the prompts, which include establishing a password and answering security questions
+
+Once registered, return to the [Login Page](https://my.adp.com/) and login using your ADP username and password to access you W-2. The electronic W-2s will be available in Tax Statements upon arriving the home page.
 
