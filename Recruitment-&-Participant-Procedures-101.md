@@ -88,7 +88,7 @@ You will receive an email reply saying that your study has been approved. The em
 
 ## PsyLink
 
-PsyLink serves as a centralized platform for managing student participant recruitment and scheduling within Northeastern’s Psychology Department. It streamlines the process for researchers to post studies, manage participant sign-ups, and track compensation. The PsyLink Manual can be found [here](https://docs.google.com/document/d/12NHHl8-R_dimr4iCYv0Lv-DTgkawY8aBoZNpGUXv0vM/edit?usp=sharing). 
+PsyLink serves as a centralized platform for managing student participant recruitment and scheduling within Northeastern’s Psychology Department. It streamlines the process for researchers to post studies, manage participant sign-ups, and track compensation. The PsyLink Manual can be found [here](https://docs.google.com/document/d/12NHHl8-R_dimr4iCYv0Lv-DTgkawY8aBoZNpGUXv0vM/edit?usp=sharing). Information on how to create an account can be found [here](https://github.com/braingamecenternu/bgcwiki/wiki/Lab-Accounts,-Licenses,-&-Subscriptions#psylink). 
 
 ## Recruitment Resources
 
