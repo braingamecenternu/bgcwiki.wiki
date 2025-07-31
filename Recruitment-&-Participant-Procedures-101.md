@@ -86,6 +86,10 @@ For more details on posting studies, go to https://chadd.org/research/.
 ### Once your study has been approved
 You will receive an email reply saying that your study has been approved. The email will include a link to create a HeatlhUnlocked username so that you can promote and manage the study on CHADD’s online community boards. Create your username and share it with Jami Demuth ([Jami_demuth@chadd.org](mailto:Jami_demuth@chadd.org)) so that she can identify you as a researcher. You will be able to see and manage the study after doing this!
 
+## PsyLink
+
+PsyLink serves as a centralized platform for managing student participant recruitment and scheduling within Northeastern’s Psychology Department. It streamlines the process for researchers to post studies, manage participant sign-ups, and track compensation. The PsyLink Manual can be found [here](https://docs.google.com/document/d/12NHHl8-R_dimr4iCYv0Lv-DTgkawY8aBoZNpGUXv0vM/edit?usp=sharing). 
+
 ## Recruitment Resources
 
 ### Recruitment with the HIV+ Population
