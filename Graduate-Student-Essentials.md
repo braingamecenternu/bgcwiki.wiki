@@ -23,3 +23,17 @@ For our lab, we have 2 storage spaces (“PI-owned partitions”) on the cluster
 1. projects/BGC – to be used to store actual project (tentative) 
 2. projects/SoundMindCollaboratory – to be used to backup data (tentative)
 Email [rchelp@northeastern.edu](mailto:rchelp@northeastern.edu) to request access.
+
+# HippocampOS
+
+HippocampOS is the Mac Studio 3 Ultra we acquired in Spring 2025. It is currently next to Quentin’s desk in the ISEC 6th floor Bullpen. 
+
+[Here](https://docs.google.com/document/d/1NIlu0C3aYVIIYblYcmcikNMjcEC2P0T1y3IRR2vLMUU/edit?usp=sharing) is a link to the general documentation.
+
+# Poster Printing
+
+1: Psychology Department – Nightingale Hall: head to NI 125 and an administrator can direct you to the printer (and provide a USB if you do not bring your own; Cloie also has a key and a USB if going after hours). Bring an adapter if your computer does not have a USB port – you can [rent them from Snell library](https://service.northeastern.edu/tech?id=sc_category&sys_id=b805ea7fdb45cdd0ca10819b13961934&catalog_id=-1) if needed (no cost with Husky ID). This is by far the best option for graduate students and staff but is not available for use by RAs (hence, all other options listed are *backups*).
+Cost: Free
+Paper quality: Best (glossy)
+Size limit: None
+For additional instructions, see also: the [NEW_PosterPrinterGuide](https://northeastern.sharepoint.com/sites/PsychologyGraduateProgramandStudents/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=mLp2Zt&ovuser=a8eec281%2Daaa3%2D4dae%2Dac9b%2D9a398b9215e7%2Cdobias%2Ec%40northeastern%2Eedu&OR=Teams%2DHL&CT=1753722599795&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI1MC8yNTA3MDMxODgwOSJ9&CID=0143b6a1%2Dd08b%2D9000%2D76d1%2Da23e793886c2&cidOR=SPO&FolderCTID=0x012000B478161779620C4B970C926D231CEDC6&id=%2Fsites%2FPsychologyGraduateProgramandStudents%2FShared%20Documents%2FGeneral%2FNEW%5FPosterPrinterGuide) (from the [Psychology Graduate Program and Students](https://teams.microsoft.com/l/channel/19%3A8c2_PO6Nzop3J-dP8hwfSJIiHZzQ4JVFRtay8ge3ea81%40thread.tacv2/General?groupId=814b60f6-0991-44c3-aa71-6230e00d6bba&tenantId=a8eec281-aaa3-4dae-ac9b-9a398b9215e7) Teams channel) OR the [Poster Printing Resources](https://drive.google.com/drive/u/0/folders/17b8VZe-ietfgdZnXyucxWso9U2nHn58N) (from the [NEU Psych Grad Student Resources Drive](https://drive.google.com/drive/u/0/folders/0ACyiVORE5XcoUk9PVA) – requires grad student access)
