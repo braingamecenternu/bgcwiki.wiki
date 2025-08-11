@@ -7,16 +7,21 @@ Please note that undergraduate students (RAs) must always be supervised by a sta
 ## Requesting Desks in the Bullpen
 
 Upon the arrival of a new staff member, desks in the bullpen can be requested for paid staff and graduate students by:
-1. Email both Greg Cloutier (g.cloutier@northeastern.edu) and Virginia (vi.davis@northeastern.edu) with the name of the individual and their start date. 
-* We should also be informed of long-term visitors who will require a workstation.
-2. Please include the types of research they will be participating in so they may be assigned the appropriate compliance training in SciShield
-* For Example: Greg will be working with biohazards, EEG, and MRI scanning; or none of those
-3. Individuals will not be provided access to the bullpen or CBH rooms until they have completed the required training:
-* Compliance training in SciShield as appropriate
-* EEG Training, Biohazard room training, or VO2 max training with Greg.
-4. Once individuals have completed all training, they may have access to the bullpen and pertinent study rooms
-5. Undergrads are not provided assigned seats, paid or volunteer, if they are not on co-op within the Institute
+* Email both Greg Cloutier (g.cloutier@northeastern.edu) and Virginia (vi.davis@northeastern.edu) with the name of the individual and their start date. 
+     * We should also be informed of long-term visitors who will require a workstation.
+* Please include the types of research they will be participating in so they may be assigned the appropriate compliance training in SciShield
+     * For Example: Greg will be working with biohazards, EEG, and MRI scanning; or none of those
+* Individuals will not be provided access to the bullpen or CBH rooms until they have completed the required training:
+     * Compliance training in SciShield as appropriate
+     * EEG Training, Biohazard room training, or VO2 max training with Greg.
+* Once individuals have completed all training, they may have access to the bullpen and pertinent study rooms
+* Undergrads are not provided assigned seats, paid or volunteer, if they are not on co-op within the Institute
 They may utilize vacant hoteling desks, which are first come, first serve.
+
+Procedure for turning over desks during off-boarding:
+* When a staff member leaves or a co-op ends, send both Greg and Virginia an email indicating that the individual has left
+* Please include the desk number that they were sitting in
+* All desks with individuals departing will be released and placed back in inventory to be assigned to others who join respective labs in the Institute
 
 # Events 
 
