@@ -56,3 +56,19 @@ For additional instructions, see also: the [NEW_PosterPrinterGuide](https://nort
 * Size limit: None
 
 5. Other options – Online: If ordered in advance, multiple websites have good poster printing. [Spoonflower](https://www.spoonflower.com/) makes cloth posters for $30. Paper poster printing services can range from $60-$100. [PhD Posters](https://phdposters.com/branch/boston) has pickup locations in Boston.
+
+# Funding Sources
+
+* National Science Foundation Graduate Research Fellowship Program (NSF-GRFP) https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program (First two years of grad school)
+* Department of Defense National Defense Science and Engineering Graduate Fellowship Program (DoD NDSEG) https://ndseg.sysplus.com/ (First two years of grad school)
+* Johns Hopkins repository of graduate student funding opportunities – https://research.jhu.edu/rdt/funding-opportunities/graduate/ (this is a great list and is universally applicable even though generated/maintained by one university)
+* Northeastern College of Science fellowships & scholarships for graduate students – https://undergraduate.northeastern.edu/research/fellowships-scholarships/search/#/?years=graduate-students&p=1
+* [NEU Psych Grad Student Resources Drive](https://drive.google.com/drive/u/0/folders/0ACyiVORE5XcoUk9PVA) (requires grad student access) – the [Grants/Funding](https://drive.google.com/drive/u/0/folders/1a3k8YQkruKYPzSTuC57GDLJ1Dnb_z0LV) folder includes a [Guide to Travel Funding](https://docs.google.com/document/d/16HXaNo8vBh06BAFKCJAybvH1JwlUq6mwZA9yJIBfsr0/edit?usp=share_link) as well as examples of successful applications for NSF GRFP, NIH F31, etc.)
+* National Institutes of Health Predoctoral Individual National Research Service Award (NIH F31) – https://grants.nih.gov/funding/activity-codes/F31
+[Brie Reid’s website](https://www.briemreid.com/resources/writing-a-successful-k99r00-nih-grant) also has a helpful FAQ on K99s, R00s, T32s and F32s – definitely worth checking out
+* Northeastern University Dissertation Completion Fellowships – https://phd.northeastern.edu/opportunity/northeastern-university-dissertation-completion-fellowships-12/ 
+* Northeastern University PhD Network Travel Funding – https://phd.northeastern.edu/network/resources/travelfunding/ 
+* Northeastern University Graduate Fellowship Club – https://forms.office.com/pages/responsepage.aspx?id=gcLuqKOqrk2sm5o5i5IV50QIBLkjNN1MjfdjQjjs7h1UMDdaRjBJUDBGSkxGSE43VDJDQ1czSjZQSS4u&route=shorturl (right now is just summer 2025 but I feel certain that this will be a reoccurring resource)
+
+# Psylink
+
