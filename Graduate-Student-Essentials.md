@@ -70,5 +70,15 @@ For additional instructions, see also: the [NEW_PosterPrinterGuide](https://nort
 * Northeastern University PhD Network Travel Funding – https://phd.northeastern.edu/network/resources/travelfunding/ 
 * Northeastern University Graduate Fellowship Club – https://forms.office.com/pages/responsepage.aspx?id=gcLuqKOqrk2sm5o5i5IV50QIBLkjNN1MjfdjQjjs7h1UMDdaRjBJUDBGSkxGSE43VDJDQ1czSjZQSS4u&route=shorturl (right now is just summer 2025 but I feel certain that this will be a reoccurring resource)
 
-# Psylink
+# PsyLink
+
+Graduate student often us PsyLink to find participants for studies. PsyLink serves as a centralized platform for managing student participant recruitment and scheduling within Northeastern’s Psychology Department. It streamlines the process for researchers to post studies, manage participant sign-ups, and track compensation. The PsyLink Manual can be found [here](https://docs.google.com/document/d/12NHHl8-R_dimr4iCYv0Lv-DTgkawY8aBoZNpGUXv0vM/edit?usp=sharing).
+
+# Travel Reimbursement
+
+As of July 2025, graduate students can submit receipts/materials for travel reimbursement directly on [Concur](https://finance.northeastern.edu/tools/concur/access/). Here is Northeastern’s [User Guide](https://finance.northeastern.edu/wp-content/uploads/Concur-User-Guide.pdf) and list of [user resources](https://finance.northeastern.edu/tools/concur/use-this-tool/). There is also a [Concur User Guide for Reimbursements](https://docs.google.com/presentation/d/1C-xRG5HkJV1oqtYwi_pNtdOVVoCHTh9saiyPsEdUdHY/edit?usp=share_link) in the [NEU Psych Grad Student Resources Drive](https://drive.google.com/drive/u/0/folders/0ACyiVORE5XcoUk9PVA) (requires grad student access). Look on the [Psychology Graduate Program and Students](https://teams.microsoft.com/l/channel/19%3A8c2_PO6Nzop3J-dP8hwfSJIiHZzQ4JVFRtay8ge3ea81%40thread.tacv2/General?groupId=814b60f6-0991-44c3-aa71-6230e00d6bba&tenantId=a8eec281-aaa3-4dae-ac9b-9a398b9215e7) Teams channel for the most up-to-date information regarding this process, or email [PsychDGS@northeastern.edu](mailto:PsychDGS@northeastern.edu).
+
+# Study Support Template 
+
+While filling out the [Internal Research Support Form](https://docs.google.com/forms/d/e/1FAIpQLScu2W4PBkUF9NjcCSDmYysc7GkeCgN-wmFLq-uEtp2W8WOM6A/viewform) (see item #2 in the [Lab Manual](https://docs.google.com/document/d/1DZLBiR4vzng7GFyE2vD6d3ADjO-5ibR90dJuU3P8J3I/edit?tab=t.0#heading=h.moscep6o5fm0) -> Lab Resources -> Request Forms), keep in mind that the study support template below represents the information that will be organized by the management team. Providing information about the following (beyond what is already in the form itself) will ensure that requests can be moved through the pipeline efficiently: [Study Info_Template](https://docs.google.com/document/d/1ks2f_FWauU2ZUScdVyttUfmMn1J2ViMF5M2-cP7ysIs/edit?usp=sharing)
 
