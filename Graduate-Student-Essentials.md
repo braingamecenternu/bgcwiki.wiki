@@ -14,5 +14,12 @@ For general information about campus printing, please refer to this [link](https
 # Discovery/Explorer: How to Access Lab Storage
 
 What is it? [Explorer](https://rc.northeastern.edu/2025/04/30/all-about-explorer-and-the-new-h200-gpus/) is a High Performance Computing (HPC) Cluster which we have access to. Main use cases are:
-1. running heavier processes such as fMRI analyses. 
-2. storing large files
+1. Running heavier processes such as fMRI analyses. 
+2. Storing large files
+
+[Here](https://rc-docs.northeastern.edu/en/explorer-main/best-practices/transition.html) is the quick start guide to Explorer. Northeastern Research Computing folks have pretty good documentation.
+
+For our lab, we have 2 storage spaces (“PI-owned partitions”) on the cluster:
+1. projects/BGC – to be used to store actual project (tentative) 
+2. projects/SoundMindCollaboratory – to be used to backup data (tentative)
+Email [rchelp@northeastern.edu](mailto:rchelp@northeastern.edu) to request access.
