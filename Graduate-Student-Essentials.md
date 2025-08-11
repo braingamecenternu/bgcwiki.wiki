@@ -10,3 +10,9 @@ Here is an example of the email addresses:
 # Free Printing
 
 For general information about campus printing, please refer to this [link](https://coe.northeastern.edu/computer/general-resources/printing/). As a graduate student, you are allocated $120 of free printing credit each semester. To print documents, upload them through the designated [site](https://papercut.northeastern.edu/user). You can then collect your print job at any PaperCut print station across campus.
+
+# Discovery/Explorer: How to Access Lab Storage
+
+What is it? [Explorer](https://rc.northeastern.edu/2025/04/30/all-about-explorer-and-the-new-h200-gpus/) is a High Performance Computing (HPC) Cluster which we have access to. Main use cases are:
+1. running heavier processes such as fMRI analyses. 
+2. storing large files
