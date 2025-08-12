@@ -1,6 +1,6 @@
 # Bullpen Access 
 
-The bullpen is located on the 6th floor of ISEC and can be accessed through ISEC660. Entry requires a key, which is your NU ID card. Paid staff members—such as ARCs, Co-ops, RTs, Programmers, and Post-Docs—as well as graduate students, can request bullpen access by reaching out to Vy, Jessica, or Audrey. Non-co-op student staff (e.g, ARCs, programming interns) are provided access by semester due to the volume and turnover. Co-ops are provided access for the duration of their co-op.
+The bullpen is located on the 6th floor of ISEC and can be accessed through ISEC660. Entry requires a key, which is your NU ID card. Paid staff members—such as ARCs, Co-ops, RTs, Programmers, and Post-Docs—as well as graduate students, can request bullpen access by reaching out to Vy, Zero, or Audrey. Non-co-op student staff (e.g, ARCs, programming interns) are provided access by semester due to the volume and turnover. Co-ops are provided access for the duration of their co-op.
 
 Please note that undergraduate students (RAs) must always be supervised by a staff member and are not permitted access to the bullpen without supervision. However, RAs can utilize the hoteling desks available for their work. Hoteling desks have a pink number label on them.
 
