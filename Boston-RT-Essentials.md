@@ -155,7 +155,7 @@ Coming soon!
 The purpose of this protocol is to streamline the handling and delivery of mail and packages to ensure timely distribution and reduce the burden on staff, particularly in ISEC. Staff should be mindful of the burden we place on ISEC and report any issues promptly to their supervisors. If concerns arise regarding the protocol at any time, please let your supervisors (i.e, PIs + Audrey) know immediately. 
 ### Procedures
 **1. Initial Receipt of Mails/Packages**
-   * ALL incoming mail and packages will be delivered to the bullpen area where RTs (i.e., Giancarlo, Jessica, and Vy) are stationed.
+   * ALL incoming mail and packages will be delivered to the bullpen area where RTs (i.e., Zero and Vy) are stationed.
 * An RT on shift in the bullpen must sign for all incoming packages to acknowledge receipt. You will need your NU ID to sign for packages.
 * If a delivery attempt is unsuccessful (i.e., RT is not there to sign), then mail staff will try again the next day.  
     * Oftentimes, Joe will send out an email to all PIs and RTs informing that we have a package, and ask for a time when an RT is in the bullpen to make a delivery. When Joe sends out the email, an RT should reply to him with a time frame when they will be available to receive the package at the bullpen.
@@ -208,3 +208,9 @@ The shipping address should be entered as: **1 Marbury Terrace Jamaica Plain, MA
 
 > Note: This information was provided by Joseph Roffi (jo.roffi@northeastern.edu) on 7/22/24
 
+# Nordpass
+
+Nordpass allows you to automatically fill in BGC passwords and find any passwords. The steps to set up Nordpass are: 
+1. Use this [link](https://nordpass.com/app/#/) to download Norpass as an extension on Google Chrome. 
+2. Add "NordPass® Password Manager & Digital Vault" 
+3. Login using the bgc email and password. Ask Audrey, Zero, or Zoe for the email, password, and master password. 
