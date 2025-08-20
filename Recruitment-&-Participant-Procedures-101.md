@@ -97,3 +97,8 @@ To recruit participants for R21 HIV study (grad student: Morgan, study lead: Vy)
 
 # Working with challenging participants 
 coming soon from vy :) 
+
+# Prolific
+Use the [Prolific Study Launch Guide](https://docs.google.com/document/d/1Bv9t2v1h3B6eFM1KM_HfsbOe37GCqd2w-VaIkzleIl8/edit?usp=sharing) to help set up a study on prolific. The launch guide includes information like how to: create a study, save a draft, preview your study, publish your study, review submissions, managing an active study, finance and billing, and troubleshooting common issues. 
+
+This document is consistently being updated. Last updated 8/20/2025.
