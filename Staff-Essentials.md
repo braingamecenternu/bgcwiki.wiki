@@ -153,7 +153,7 @@ For Part-Time Employees or Students, all expenses must be tracked and reimbursed
 # Resignation Process
 We understand that career paths can lead in new directions, and we're excited to see what the future holds for you. If you’re planning to resign, we kindly ask for at least two weeks' notice, though more time is always appreciated. This allows us to plan ahead and ensure a smooth transition for both you and the lab as we coordinate filling your position if necessary. Thank you for being part of our journey, and we wish you all the best in yours. To submit your resignation, follow the instructions below: 
 
-1. Once you have finalized your last working day, email Audrey (CC Aaron and Susanne) your resignation notice using the template here: 
+1. Once you have finalized your last working day, email your supervisor (CC Aaron and Susanne) your resignation notice using the template here: 
 [Letter of Resignation _Template.docx](https://github.com/user-attachments/files/20762561/Letter.of.Resignation._Template.docx)
 
 # Offboarding Process
