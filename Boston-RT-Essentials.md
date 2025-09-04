@@ -214,3 +214,33 @@ Nordpass allows you to automatically fill in BGC passwords and find any password
 1. Use this [link](https://nordpass.com/app/#/) to download Norpass as an extension on Google Chrome. 
 2. Add "NordPass® Password Manager & Digital Vault" 
 3. Login using the bgc email and password. Ask Audrey, Zero, or Zoe for the email, password, and master password. 
+
+# Letters of Recommendation
+Letters of Recommendations (LORs) are requested throughout the semester by current research assistants or those who have worked for us in the past. Staff members and student ARCs may also request letters of recommendations; however, these may be dealt with in a different manner depending on who their supervisor is and who they worked most closely with. If someone submits a LOR request or is asking for one, follow the steps below.
+
+## LOR Request
+Research assistants will begin by requesting a letter of recommendation. Instructions for this can be found here: [Requesting a Letter of Rec](https://docs.google.com/document/d/1dH_tk84YvQXMGaaB-U6SZsunIrP6YgNyu8-z3v5R5gE/edit?tab=t.0). As of August 2025, the RAs should submit their request to Dr. Seitz (a.seitz@northeastern.edu) or Dr. Jaeggi(s.jaeggi@northeastern.edu).
+
+## Sending the LOR Request Form
+Typically, PIs will send out the link to the LOR request form. However, if RTs are asked to send the request, please use the email template provided below.
+Hi [insert RA Name],
+Thank you for reaching out regarding a letter of recommendation and congratulations on making it to this step in your applications. Please fill out the Letter of Recommendation Request Form to advance in this process and advise when the form has been submitted: https://docs.google.com/forms/d/e/1FAIpQLSfRbhd-GJZ_c9a6YjKpEXgiQSJTmHdR7Qdct5k8_1BHOAEpmg/viewform. 
+Please provide detailed and thoughtful responses, as this information will help us craft a strong and personalized recommendation for you. Kindly note that we require [X] weeks to prepare the letter, so please ensure the form is submitted by [Insert date deadline]. If you have any questions or need assistance, please let us know.
+Best,
+[Insert Email Signature]
+
+## Writing the LOR
+Typically, PIs will write letters of recommendation (LORs) for RAs. However, they may ask Research Coordinators or RTs to provide input on an RA’s strengths and contributions. Relevant resources are available in the [bgcresearchtechs@gmail.com](mailto:bgcresearchtechs@gmail.com) account under the “RA Coordination” folder, within the “2. LOR” subfolder.
+
+If RTs are asked to draft a LOR, make a copy of the appropriate template and rename it using the following format: RAFirstName_LastName_LOR. Then, follow the LOR Guidelines provided below to complete the draft.
+### LOR Guidelines
+**Writing Guidelines**
+* Use “find and replace” to make mass edits. For example, it is incredibly helpful to find and replace “[Name]” with the RAs first name to make the edit in one streamlined action.
+* Identify the purpose and audience for the LOR. For example,  a LOR to a competitive medical residency program may look much different from a letter written to a graduate program or an internship.
+* Utilize the Letter of Recommendation Request Form (Responses) sheet to assist in the letter’s content. Double check the accuracy of the responses where warranted (project involvements, poster presentations, RA attendance from previous quarters, etc).
+* Do not refer to studies in our lab with our nicknames for them (i.e., PLFest, R21). Instead, refer to them by the studies research focus/intention (i.e., vision training study, older adult working memory training study).
+* Make adaptations to the LOR template as needed. For example, maybe the RA’s performance in the lab does not warrant an “outperformed the rest in efficiency and quality of work” as described in the template. Make an adjustment in language to be more reflective of their performance or scrap the statement all together.
+* While we don’t want to inflate the RAs performance in the lab, we don’t want to “punch down” at them either. The letter should be a fair assessment of the RAs performance.
+
+**General Guidelines**
+* Involve assistant research coordinators (ARCs) and other relevant staff members who may be able to weigh in or assist with writing the LOR where applicable. Typically this will be lab staff who have worked closely with the research assistant in a supervising role. Do NOT request input from the research assistant’s peers.
