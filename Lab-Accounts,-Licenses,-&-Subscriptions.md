@@ -198,6 +198,18 @@ JetBrains is one of the vendors with whom Northeastern University doesn't approv
 
 2. You can find the Request ID and status of your request listed in the table.
 
+# REDCap
+
+## How to register a REDCap account
+Northeastern University does not have its own REDCap system. If you want to register a REDCap account, you need to register on the Tuft Medical system, more detail can be found from this [website](https://www.tuftsctsi.org/research-services/informatics/redcap-research-electronic-data-capture/).
+To register a REDCap account,
+Click this link: https://tuftsctsi.my.site.com/s/requestsystemaccess
+Type in all the information it requests.
+Once you submit, you should receive an email “Confirmation: Request for REDCap Access - Case # XXX”
+After Tuft staff members review your request, you should receive an email with a designed username and password set up link.
+
+## How to log in BGC REDCap account
+Our lab already has a BGC REDCap account. Login using the username and password. Ask Audrey, Zero, or Zoe for the username and password. To log in a REDCap account, use this link: https://collaborate.tuftsctsi.org/redcap/
 
 
 
