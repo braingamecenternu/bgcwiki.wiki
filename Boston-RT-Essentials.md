@@ -244,3 +244,28 @@ If RTs are asked to draft a LOR, make a copy of the appropriate template and ren
 
 **General Guidelines**
 * Involve assistant research coordinators (ARCs) and other relevant staff members who may be able to weigh in or assist with writing the LOR where applicable. Typically this will be lab staff who have worked closely with the research assistant in a supervising role. Do NOT request input from the research assistant’s peers.
+
+# Lab Accounts
+[braingamecenter.nu@gmail.com](mailto:braingamecenter.nu@gmail.com) 
+
+The BGC Gmail account is linked to the lab’s Google Voice account. Research Assistants will use this Google Voice number to contact participants.
+
+[bgcresearchtechs@gmail.com](mailto:bgcresearchtechs@gmail.com) 
+
+The BGC RT Gmail account houses sensitive lab information, including RA/Co-op interview notes, interest forms, attendance records, and drafted Letter of Recommendations. RAs/Co-op should not be given access to this account. 
+
+[bgcfires@gmail.com](mailto:bgcfires@gmail.com)
+
+The BGC Fires Gmail account is used for internal testing on Android tablets.
+
+[bgcsurfaces@gmail.com](mailto:bgcsurfaces@gmail.com)
+
+The BGC Surfaces Gmail account is used for internal testing on Windows tablets. 
+ 
+[bgc@northeastern.edu](mailto:bgc@northeastern.edu) 
+
+This email is the primary email for contacting participants, sending out professor emails, or any other BGC (Boston) lab related messages. Access must be granted by Diya, Audrey, or Vy, and this email can only be used by paid Staff Members.
+
+[b.center@northeastern.edu](mailto:b.center@northeastern.edu) 
+
+This Northeastern email is used solely to manage the lab’s Teams and Qualtrics account. Typically, its email function is not utilized. Access must be granted by Diya, Audrey, or Vy, and the account may only be used by Staff Members.
