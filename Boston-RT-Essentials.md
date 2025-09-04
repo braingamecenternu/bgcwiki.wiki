@@ -46,7 +46,7 @@ RTs and ARCs are responsible for cleaning the lab coats on a bi-weekly basis. An
 <br>   <img width="350" alt="Screenshot 2024-12-16 at 10 19 10 AM" src="https://github.com/user-attachments/assets/5c81c8a1-0c1d-4c6c-8de6-fcf37f580878" />
 <img width="350" alt="Screenshot 2024-12-16 at 10 19 25 AM" src="https://github.com/user-attachments/assets/923fec91-f388-40dc-add1-6c2e5dd1d01b" />
 
-Detergent is at Giancarlo’s desk in the bottom cabinet - Desk #71
+Detergent is at Zoe’s ISEC desk in the bottom cabinet - Desk #76
 <br>   <img width="300" alt="Screenshot 2024-12-16 at 10 20 11 AM" src="https://github.com/user-attachments/assets/d79f26c2-a648-4fa5-b02b-55250a826b06" />
 
 ### Washer and Dryer Cycles 
@@ -84,7 +84,7 @@ The Brain Game Center has a dedicated WiFi account accessible on Boston campuses
 
 ## Work Orders Protocol for Hurtig 
 ### Non-Emergency Work Orders
-Occasionally, issues arise in the lab that require repair through the appropriate university channels. To address these, we can submit a work order for the necessary repairs. Please note that work orders should only be submitted by the Hurtig Manager (currently Max). To help Max submit the order efficiently, gather as much detailed information about the issue as possible.
+Occasionally, issues arise in the lab that require repair through the appropriate university channels. To address these, we can submit a work order for the necessary repairs. Please note that work orders should only be submitted by the Hurtig Manager (currently Zoe). To help Zoe submit the order efficiently, gather as much detailed information about the issue as possible.
 
 You will need:
 > Name submitted by and request for
