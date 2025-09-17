@@ -257,6 +257,18 @@ Participants who require a parking permit are allowed to park in the “Psycholo
 ## Requesting Another Participant Parking Permit
 The BGC currently has one permit in Olmsted and one in the Psychology lab. If more permits are needed, they can be requested at the Psychology office. Inform whoever is at the front desk that you are a staff member at the Brain Game Center (Seitz Lab) in Olmsted and the lab needs another Psychology Client parking for our participants. They will take note of your name and hand you a laminated parking permit.
 
+## Pest Control Requests
+
+All pest control requests must be submitted through this linkl [(https://facilities.ucr.edu/requests)]. Submission of tickets is the responsibility of Audrey.
+
+If you observe a pest issue, please report it to Audrey with the following information so she can complete the request:
+
+* Click Create Request.
+
+* Select the Issue Type and Issue Sub Type.
+
+* Provide as much detail as possible in the Describe Your Request field.
+
 # Printing in Lab 
 
 ## Printing on Your Personal Device
