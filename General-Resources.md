@@ -1,2 +1,2 @@
 # Psychology Job Wiki
-The Psychology Wiki holds up-to-date information on Psychology jobs ranging from research assistant and lab management positions to grad and post-doc positions. Learn more [here](https://sites.google.com/view/psychjobwiki2425/home?authuser=0).
+The Psychology Wiki holds up-to-date information on Psychology jobs ranging from research assistant and lab management positions to grad and post-doc positions. It’s a valuable resource for those exploring career paths in the field, offering links, descriptions, and guidance on opportunities at different levels. Learn more [here](https://sites.google.com/view/psychjobwiki2425/home?authuser=0).
