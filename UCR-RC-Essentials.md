@@ -259,7 +259,7 @@ The BGC currently has one permit in Olmsted and one in the Psychology lab. If mo
 
 ## Pest Control Requests
 
-All pest control requests must be submitted through this linkl [(https://facilities.ucr.edu/requests)]. Submission of tickets is the responsibility of Audrey.
+All pest control requests must be submitted through this link: https://facilities.ucr.edu/requests. Submission of tickets is the responsibility of Audrey.
 
 If you observe a pest issue, please report it to Audrey with the following information so she can complete the request:
 
