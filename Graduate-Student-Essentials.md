@@ -13,7 +13,7 @@ For general information about campus printing, please refer to this [link](https
 
 # Discovery/Explorer: How to Access Lab Storage
 
-What is it? [Explorer](https://rc.northeastern.edu/2025/04/30/all-about-explorer-and-the-new-h200-gpus/) (formerly Discoverly) is a High Performance Computing (HPC) Cluster to which we have access as Northeastern Gradutate students. Main use cases are
+What is it? [Explorer](https://rc.northeastern.edu/2025/04/30/all-about-explorer-and-the-new-h200-gpus/) (formerly Discoverly) is a High Performance Computing (HPC) Cluster to which we have access as Northeastern Gradutate students. Main use cases are:
 
 * Running heavier processes (e.g., fMRI analyses)
 * Project and data archive
@@ -24,28 +24,28 @@ The [Open OnDemand](https://nam12.safelinks.protection.outlook.com/?url=https%3A
 
 For our lab, we have 2 storage spaces (“PI-owned partitions”) on the cluster:
 * /projects/BGC – to be used for ongoing projects 
-Put projects in /projects/BGC/projects/
-Additional /projects/BGC/ directories available for reusable process helpers (e.g., /projects/BGC/container_images/)
+     * Put projects in /projects/BGC/projects/
+     * Additional /projects/BGC/ directories available for reusable process helpers (e.g., /projects/BGC/container_images/)
 * /projects/SoundMindCollaboratory – to be used to as an archive and long-term storage for inactive projects
-Before storage, project directories should:
-Have a README.txt file that explain the contents of the directory
-Be compressed/zipped for data storage
-Zip file should be named such as project_name_fullProjectDirectorySize.zip
+     * Before storage, project directories should:
+          * Have a README.txt file that explain the contents of the directory
+          * Be compressed/zipped for data storage
+          * Zip file should be named such as project_name_fullProjectDirectorySize.zip
 * For Cluster assistance: 
-Email [rchelp@northeastern.edu](mailto:rchelp@northeastern.edu) for dedicated cluster help
-Go to RC office hours for general help, held every:
-Wednesday from 3-4 EST: [link for Wednesday Office Hours](https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fnortheastern.zoom.us%2Fj%2F92041124566&data=05%7C02%7Cz.primack%40northeastern.edu%7C2dec56163410483a705e08ddfc483b9a%7Ca8eec281aaa34daeac9b9a398b9215e7%7C0%7C0%7C638944109356314832%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=VSRV8GPwhsOgX4wY35l%2BFw3GUI01eCtjezFZbrZsE%2F4%3D&reserved=0)
-Thursday from 11-12 EST: [link for Thursday Office Hours](https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fnortheastern.zoom.us%2Fj%2F94304265138&data=05%7C02%7Cz.primack%40northeastern.edu%7C2dec56163410483a705e08ddfc483b9a%7Ca8eec281aaa34daeac9b9a398b9215e7%7C0%7C0%7C638944109356332455%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=PLhRDbEUCe6Me2CJ5IvJQO%2F%2FM8zI5xYYykfld9Ehid8%3D&reserved=0)
+     * Email [rchelp@northeastern.edu](mailto:rchelp@northeastern.edu) for dedicated cluster help
+     * Go to RC office hours for general help, held every:
+          * Wednesday from 3-4 EST: [link for Wednesday Office Hours](https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fnortheastern.zoom.us%2Fj%2F92041124566&data=05%7C02%7Cz.primack%40northeastern.edu%7C7f03e7174c314260679608ddfc49e167%7Ca8eec281aaa34daeac9b9a398b9215e7%7C0%7C0%7C638944116421408686%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Ch6Sy1kM2ymjIcigsAwI76CtgGyKrUf6UITw%2FlnpoQY%3D&reserved=0)
+          * Thursday from 11-12 EST: [link for Thursday Office Hours](https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fnortheastern.zoom.us%2Fj%2F94304265138&data=05%7C02%7Cz.primack%40northeastern.edu%7C2dec56163410483a705e08ddfc483b9a%7Ca8eec281aaa34daeac9b9a398b9215e7%7C0%7C0%7C638944109356332455%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=PLhRDbEUCe6Me2CJ5IvJQO%2F%2FM8zI5xYYykfld9Ehid8%3D&reserved=0)
 * For cluster access, ask RC-help (above) – they will likely ask the that the PI grant access via the following instructions:
-“To add members to your project, you must be on a node in the short partition. You can start an interactive session there with:
+     * “To add members to your project, you must be on a node in the short partition. You can start an interactive session there with:
 srun -p short --constraint=ib --pty bash
 The command to add members is:
 project <project_name> add members <username1,username2,...>
 For detailed instructions on how to add users to the group, please refer to our documentation at:
 [https://rc-docs.northeastern.edu/en/explorer-main/managingprojects/index.html](https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Frc-docs.northeastern.edu%2Fen%2Fexplorer-main%2Fmanagingprojects%2Findex.html&data=05%7C02%7Cz.primack%40northeastern.edu%7C2dec56163410483a705e08ddfc483b9a%7Ca8eec281aaa34daeac9b9a398b9215e7%7C0%7C0%7C638944109356349397%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=FtPvOtNcFAOjt29iKCUTq3uCIppldJPazy4ePUGM3Ic%3D&reserved=0)”
-Your username is the same as your email (without @...)
-After RC-help or PI has granted access to the cluster, it may take 3ish hours to activate.
-If it is not working, try restarting the web server via:
+         * Your username is the same as your email (without @...)
+     * After RC-help or PI has granted access to the cluster, it may take 3ish hours to activate.
+         * If it is not working, try restarting the web server via:
 [OOD](https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Food.explorer.northeastern.edu%2Fpun%2Fsys%2Fdashboard&data=05%7C02%7Cz.primack%40northeastern.edu%7C2dec56163410483a705e08ddfc483b9a%7Ca8eec281aaa34daeac9b9a398b9215e7%7C0%7C0%7C638944109356691274%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=lCqeHKe5sYHCPBTDfkcDjYBqnBWcxTebrUxrJIGx1lI%3D&reserved=0) → Sign-in (if not already signed in) → Help (Question mark)→ Restart Web Server
 
 # HippocampOS
