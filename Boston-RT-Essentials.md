@@ -269,3 +269,5 @@ This email is the primary email for contacting participants, sending out profess
 [b.center@northeastern.edu](mailto:b.center@northeastern.edu) 
 
 This Northeastern email is used solely to manage the lab’s Teams and Qualtrics account. Typically, its email function is not utilized. Access must be granted by Diya, Audrey, or Vy, and the account may only be used by Staff Members.
+
+BGC Insight- If you do not receive an email verification when creating an account, reach out to Audrey to be manually added. 
