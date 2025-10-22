@@ -271,3 +271,7 @@ This email is the primary email for contacting participants, sending out profess
 This Northeastern email is used solely to manage the lab’s Teams and Qualtrics account. Typically, its email function is not utilized. Access must be granted by Diya, Audrey, or Vy, and the account may only be used by Staff Members.
 
 BGC Insight- If you do not receive an email verification when creating an account, reach out to Audrey to be manually added. 
+
+# RA Management
+
+Use this [manual](https://docs.google.com/document/d/1lMDrAqzzSAPuCHTzecA_SdIcYcAsshs3IhJEV04n9UQ/edit?usp=sharing) if you are a project lead and supervise undergraduate RAs OR if you are the designated RT in charge of RA Management. Upkeep is needed on a semesterly basis. 
