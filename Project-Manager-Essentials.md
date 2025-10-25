@@ -1,0 +1,3 @@
+# Programming Ticket Workflow
+
+This document provides a detailed description of the process to track the progress of bug fixes and new feature requests at BGC, which is a major responsibility of project managers. This [document](https://docs.google.com/document/d/1xgFVMd1e4QvB513ohGQKgBtlVFKbtjJJ1YRRuXK6ypA/edit?usp=sharing) should be used as an educational tool for all new research staff in the lab, and as a reference while a project is ongoing to ensure maximum compliance with the best practices and avoid miscommunications. 
