@@ -106,22 +106,11 @@ For more information about work orders, visit https://housing.northeastern.edu/w
  
 # Purchasing
 
-Northeastern faculty and staff sometimes must buy goods or services for work-related purposes. Northeastern’s preferred channel for purchasing goods or services is the online portal [myMarketplace](https://docs.google.com/document/d/1uxZLG8tg1swl1ko20nAGXzXmcTlffsBkw0fw46DHPZQ/edit#heading=h.iueupy1breqe). 
+Northeastern faculty and staff sometimes must buy goods or services for work-related purposes. Northeastern’s preferred channel for purchasing goods or services is through Intellibuty connected to Workday. 
 
-If you can’t make a purchase in myMarketplace, you must use a requisition (for purchases greater than $5,000) or an [AMEX card](https://docs.google.com/document/d/1uxZLG8tg1swl1ko20nAGXzXmcTlffsBkw0fw46DHPZQ/edit#heading=h.ojlsxzk0qj0f). 
+## Purchasing Manual
 
-Another payment tool, Direct Pay, is an option of last resort for purchases less than $5,000. Keep reading [here](https://finance.northeastern.edu/tasks/buy-pay-for-goods-or-services/buy-pay-for-goods-or-services/) to determine which purchasing method is best for you.
-
-## myMarketplace
-### Request Access to myMarketplace
-
-myMarketplace is Northeastern's preferred purchasing platform. You can learn more about Marketplace here: https://finance.northeastern.edu/tools/mymarketplace/access
-
-Go to: https://northeastern.onk2.com/Runtime/Runtime/Form/myMarketplace.Dashboard/
-Select: New Access - Full Time Faculty/Staff.
-Mailing Address is ALWAYS: ISEC Room 129. 
-Items will be delivered to ISEC Mailroom. Joe (delivery man) will deliver the item to Virginia → to us.
-Shipping: Boston Main Campus (default).
+This manual provides detailed instructions for Northeastern University faculty and staff on how to navigate purchasing processes, including the use of IntelliBUY, P-Card transactions, and submitting purchase orders, and subject payments. You can read it [here](https://docs.google.com/document/d/1uxZLG8tg1swl1ko20nAGXzXmcTlffsBkw0fw46DHPZQ/edit#heading=h.1dd8rir9dyae) to learn how to make purchases efficiently and ensure compliance with university policies.
 
 ## Tax Exempt Status
 
@@ -129,15 +118,9 @@ Northeastern university is exempt from sales tax for the state of Massachusetts.
 exempt for certain other states. If the state is not listed on the below linked website, then Northeastern is not sales tax exempt for that state. See here for [state tax exemption forms](https://finance.northeastern.edu/forms/#how-do-i-buypay-for-goods-or-services_tax-exemption-forms).
 
 To receive tax exempt status, vendors typically require, the [Northeastern Tax Exempt Determination Letters](https://finance.northeastern.edu/wp-content/uploads/Northeastern-Tax-Exempt-Determination-Letters.pdf) and the status specific forms. For example, Massachusetts requires: [ST-2 Form (Massachusetts)](https://finance.northeastern.edu/wp-content/uploads/ST-2-Form.jpg) and [ST-5 Form (Massachusetts)](https://finance.northeastern.edu/wp-content/uploads/st5_signed_040821.pdf).
- 
-## Subject Payment Requests
-This manual provides instructions for managing subject payments using Amazon.com e-gift cards. It outlines the necessary steps to request, order, and document gift card payments for participants, ensuring all financial processes are properly recorded and compliant. Use this [guide](https://docs.google.com/document/d/1wGahKYZ4tZ25kv-S-RqUfj7fbJGiqlNsG0UY7ykpImI/edit) to learn how to handle subject payments efficiently, from initiating requests to finalizing receipts and payment agreements.
 
 ## Subject Payment Request Coordination
 This manual outlines recurring responsibilities payment coordinators and study leads should keep in mind to ensure participants are compensated in a timely manner. You can read it [here](https://docs.google.com/document/d/1feNky0LWIMvi0RSJCgDCfsF_6cZSDipx1zy9mTZBfCI/edit?tab=t.0#heading=h.qvvkbd4st8nf) to learn where payment request forms are found and how requests are done.
-
-## Purchasing Manual
-This manual provides detailed instructions for Northeastern University faculty and staff on how to navigate purchasing processes, including the use of myMarketplace, P-Card transactions, and submitting purchase orders. You can read it [here](https://docs.google.com/document/d/1uxZLG8tg1swl1ko20nAGXzXmcTlffsBkw0fw46DHPZQ/edit#heading=h.1dd8rir9dyae) to learn how to make purchases efficiently and ensure compliance with university policies.
 
 # Shipping & Receiving 
 ## Shipping Packages out of NU
@@ -149,7 +132,8 @@ We can ship packages through the mailroom in the Columbus Place Building using U
 > Note: The mailroom provides boxes and mailing bubbles if needed, but we should generally use our own shipping supplies unless it’s urgent and we are out. 
 
 ## Creating Return Labels
-Coming soon! 
+
+Follow this [guide](https://docs.google.com/document/d/1DUK_dig5zs78ZL98xqJ35z6Ke34_zZJQvHY2o6SxTQA/edit?usp=sharing) to create a return label. 
 
 ## ISEC Mail/Package Receiving Protocol
 The purpose of this protocol is to streamline the handling and delivery of mail and packages to ensure timely distribution and reduce the burden on staff, particularly in ISEC. Staff should be mindful of the burden we place on ISEC and report any issues promptly to their supervisors. If concerns arise regarding the protocol at any time, please let your supervisors (i.e, PIs + Audrey) know immediately. 
@@ -275,3 +259,20 @@ BGC Insight- If you do not receive an email verification when creating an accoun
 # RA Management
 
 Use this [manual](https://docs.google.com/document/d/1lMDrAqzzSAPuCHTzecA_SdIcYcAsshs3IhJEV04n9UQ/edit?usp=sharing) if you are a project lead and supervise undergraduate RAs OR if you are the designated RT in charge of RA Management. Upkeep is needed on a semesterly basis. 
+
+# Participant Parking
+
+Parking needs for participants will be evaluated on a case-by-case basis and will not be guaranteed for everyone who requests it. Participants that are in our studies in-person are encouraged to take public transportation when arriving to our research site if feasible. MarsParc offers parking coupons that can be purchased at the Gainsborough parking garage. Parking Coupons are often sold in a bundle of 5, where each coupon is $31. 
+
+How to buy a set of coupons: 
+1. Go to the Customer Service Office for Northeastern Parking Facility, located at 10 Gainsborough Street, Boston, MA 02115. You will have your ID and credit card as a payment.
+2. Request the amount of coupons that you wish to purchase, and present your Faculty ID.
+
+How to distribute coupons: 
+1. When an in-person participant arrives at campus parking facilities, they will need to take a ticket to enter the facility. There is a station with a barrier upon their entry. 
+2. When the participant arrives, you should meet them at the parking garage and walk with them to the lab site. You can distribute the parking coupon to them after their session, letting them know that their parking will be validated.
+3. Stay at the parking garage in case the participant needs help. They will need to scan the original ticket, and then the coupon in order to leave the facility.
+4. Coupons have a validation period of 24 hours, and expire as soon as they are redeemed.
+
+
+
