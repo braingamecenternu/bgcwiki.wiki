@@ -192,6 +192,10 @@ The shipping address should be entered as: **1 Marbury Terrace Jamaica Plain, MA
 
 > Note: This information was provided by Joseph Roffi (jo.roffi@northeastern.edu) on 7/22/24
 
+## International Shipping at NU
+
+Find information about international shipping at NU [here](https://docs.google.com/document/d/1VExXT-fFa2fW5xaqb7UdxOEH9DNSPP6LywEy46ANnug/edit?usp=sharing)
+
 # Nordpass
 
 Nordpass allows you to automatically fill in BGC passwords and find any passwords. The steps to set up Nordpass are: 
