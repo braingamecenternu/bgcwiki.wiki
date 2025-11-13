@@ -9,7 +9,7 @@ Here is an example of the email addresses:
 
 # Free Printing
 
-For general information about campus printing, please refer to this [link](https://coe.northeastern.edu/computer/general-resources/printing/). As a graduate student, you are allocated $120 of free printing credit each semester. To print documents, upload them through the designated [site](https://papercut.northeastern.edu/user). You can then collect your print job at any PaperCut print station across campus.
+For general information about campus printing, please refer to this [link](https://coe.northeastern.edu/computer/general-resources/printing/). As a graduate student, you are allocated $120 of free printing credit each semester. To print documents, upload them through the designated [site](https://papercut.northeastern.edu/user). You can then collect your print job at any PaperCut print station across campus. You can also [print directly via email](https://service.northeastern.edu/tech?id=kb_article&sysparm_article=KB0013831&sys_kb_id=2ee1725647112ed021a92501e36d4349&spa=1) or check out [other printing options listed here](https://service.northeastern.edu/tech?id=kb_article_view&sysparm_article=KB0013844&sys_kb_id=2e4fd78bc3e4e290d3101c5ce0013180#mcetoc_1fia2fa6r1q).
 
 # Discovery/Explorer: How to Access Lab Storage
 
@@ -92,6 +92,14 @@ For additional instructions, see also: the [NEW_PosterPrinterGuide](https://nort
 * Northeastern University Dissertation Completion Fellowships – https://phd.northeastern.edu/opportunity/northeastern-university-dissertation-completion-fellowships-12/ 
 * Northeastern University PhD Network Travel Funding – https://phd.northeastern.edu/network/resources/travelfunding/ 
 * Northeastern University Graduate Fellowship Club – https://forms.office.com/pages/responsepage.aspx?id=gcLuqKOqrk2sm5o5i5IV50QIBLkjNN1MjfdjQjjs7h1UMDdaRjBJUDBGSkxGSE43VDJDQ1czSjZQSS4u&route=shorturl (right now is just summer 2025 but I feel certain that this will be a reoccurring resource)
+* Northeastern’s PIE (Psychologists for Equity & Inclusion) website has a *ton* of funding opportunities listed under “resources → research → grants and funding”: https://www.psychdeineu.com/resources 
+* American Psychological Foundation – Scholarships, Grants, and Awards: https://ampsychfdn.org/funding/
+* Northeastern University Phd Network Funding Opportunities: https://airtable.com/applS0tDaEMjurlH5/shrJaLVGHZPCX0z3z/tblqh0Dz3EGktK2F8
+* Northeastern subscribes to Pivot-RP, a nice database of grants and has filtering options for young investigators: https://pivot.proquest.com/ 
+* Northeastern University PhD Graduate Education Funding Opportunities: https://phd.northeastern.edu/opportunity/
+* Department of Defense (DoD) – Science, Mathematics and Research for Transformation (SMART) Scholarship Program: https://www.smartscholarship.org/smart/en?id=smart_opportunities
+* Activate Fellowship – The two-year Activate Fellowship provides early-stage science entrepreneurs with funding, technical resources, and unparalleled support from a network of scientists, engineers, investors, commercial partners, and fellow entrepreneurs:[ https://activate.org/the-fellowship](https://activate.org/the-fellowship)
+* Department of Defense’s National Defense Science and Engineering Graduate Fellowship Program (NDSEG) – this fellowship is awarded to applicants who intend to pursue a doctoral degree aligned to the DoD services Broad Agency Announcements (BAAs):[ https://ndseg.sysplus.com](https://ndseg.sysplus.com/)
 
 # PsyLink
 
@@ -105,3 +113,33 @@ As of July 2025, graduate students can submit receipts/materials for travel reim
 
 While filling out the [Internal Research Support Form](https://docs.google.com/forms/d/e/1FAIpQLScu2W4PBkUF9NjcCSDmYysc7GkeCgN-wmFLq-uEtp2W8WOM6A/viewform) (see item #2 in the [Lab Manual](https://docs.google.com/document/d/1DZLBiR4vzng7GFyE2vD6d3ADjO-5ibR90dJuU3P8J3I/edit?tab=t.0#heading=h.moscep6o5fm0) -> Lab Resources -> Request Forms), keep in mind that the study support template below represents the information that will be organized by the management team. Providing information about the following (beyond what is already in the form itself) will ensure that requests can be moved through the pipeline efficiently: [Study Info_Template](https://docs.google.com/document/d/1ks2f_FWauU2ZUScdVyttUfmMn1J2ViMF5M2-cP7ysIs/edit?usp=sharing)
 
+# Northeastern Psychologists for Inclusion and Equity (PIE)
+
+Graduate students should all consider joining or subscribing to updates from PIE. The website also has a great list of resources ranging from academia and research to mental health: https://www.psychdeineu.com/resources 
+
+# Northeastern Psych department listservs
+
+* Lab members can self-subscribe to the department-general list by sending an email to [psych-all-request@listserv.neu.edu](mailto:psych-all-request@listserv.neu.edu) with the word "subscribe" as the first line of the message body.
+* PhD students can self-subscribe to the PhD student-specific list by sending an email to to [psych-phd-request@listserv.neu.edu](mailto:psych-phd-request@listserv.neu.edu) with the word “subscribe” as the first line of the message body.
+
+# SMC/BGC Guest Speaker Planning Guide
+
+[SMC/BGC Guest Speaker Planning Guide](https://docs.google.com/document/d/1kNRWMoZEpZ-gADXuMaP5L2f65J15xYB4cqfXLkMGQGs/edit?tab=t.0#heading=h.sr5ihc3r1j6t) – a living document to help grad students assist with administrative or logistical details related to lab visitors, particularly those who are traveling and/or presenting as part of their visit to our lab (or to Northeastern).
+
+# Data Visualization Resources
+
+* Northeastern’s Library has a great list of tools compiled – https://subjectguides.lib.neu.edu/dataviz?utm_source=Master+NECOS+Email+List&utm_campaign=ede83fe664-EMAIL_CAMPAIGN_2024_08_12_11_01_COPY_01&utm_medium=email&utm_term=0_-2a920d390d-379926862 
+* R Graph Gallery: a collection of code & examples for plots – https://r-graph-gallery.com/
+* “Coloring for Colorblindness” tool to keep in mind for presentations or data visualization – https://davidmathlogic.com/colorblind/#%23D81B60-%231E88E5-%23FFC107-%23004D40
+
+# University Resources for Writing
+
+* The Writing Center – https://cssh.northeastern.edu/writingcenter/tutoring/first-visit/ 
+* International Tutoring Center – https://international.northeastern.edu/gss/tutoring/ 
+* Peer Tutoring (not only for undergrads) – https://undergraduate.northeastern.edu/peer-tutoring/ 
+
+# University Resources for Health & Wellbeing
+
+* WeCare – https://studentlife.northeastern.edu/we-care/: Call (617) 373-7591 or email [wecare@northeastern.edu](mailto:wecare@northeastern.edu) 
+* Counseling Services – https://www.northeastern.edu/uhcs/counseling-services/: Call 24/7 (877) 223-9477 or email [find@northeastern.edu](mailto:find@northeastern.edu)
+* Center for Spirituality and Dialogue (Ell Hall 2nd floor) – https://spirituallife.northeastern.edu/about: Call (617) 373-2728 or email csds@northeastern.edu
