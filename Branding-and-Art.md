@@ -34,5 +34,5 @@ This page is dedicated to the Brain Game Center’s current Art and Logos. All f
 
 ## Banners
 
-[[/bgcwiki/images/Red World Banner_Diya Anand_Yvette Chen.png|Red World Banner_Diya_Yvette]]
+[[/images/Red World Banner_Diya Anand_Yvette Chen.png|Red World Banner_Diya_Yvette]]
 
