@@ -1,4 +1,6 @@
-This page is dedicated to the Brain Game Center’s current Art and Logos. All files are downloadable PDFs.
+This page is dedicated to the Brain Game Center’s current Art and Logos. All files are downloadable PDFs and/or PNGs. 
+
+> Note: PNGs preserve background transparency, allowing you to place art on top of other images/backgrounds. To download PNGs, click the hyper link to open the image. Right-click the image, select "Save image as", and type .png at the end of the file name.
 
 # Lab Logos
 ## SoundMind Collaboratory
@@ -8,14 +10,36 @@ This page is dedicated to the Brain Game Center’s current Art and Logos. All f
 
 
 ## BGC @ Northeastern
-### Lab Only
+### Lab
 [BGC NU Logo_Horizontal.pdf](https://github.com/user-attachments/files/18030787/BGC.NU.Logo_Horizontal.pdf)
 
 [BGC NU Logo_Vertical.pdf](https://github.com/user-attachments/files/18030791/BGC.NU.Logo_Vertical.pdf)
 
-### W/ Northeastern Logo
+### Official Northeastern (PNG)
 
+**Monochrome Downloads**: Images in all-white or all-black
 
+[Monochrome Black.png](https://github.com/user-attachments/assets/316b3172-8974-4162-bd09-34ae18acdb15) || [Monochrome White.png](https://github.com/user-attachments/assets/f7fa1e0a-3889-43b4-86ac-c782619fa2a6)
+
+[Monochrome Black w/ NU Motto.png](https://github.com/user-attachments/assets/a26eef7b-509a-4071-b7fb-ed2dfecfe8d2) || [Monochrome White w/ NU Motto.png](https://github.com/user-attachments/assets/73d1eedb-befe-4916-9174-5d344c9a0d79) 
+
+**RGB Downloads**: Images good for digital use (e.g., websites, online art)
+
+[Red & Black_RGB.png](https://github.com/user-attachments/assets/1dc76488-84a1-4650-93c9-b3dc53b07287) || [Red & White_RGB.png](https://github.com/user-attachments/assets/c92013ef-fc17-4891-85f8-1a59f88c7e5b)
+
+[Red & Black w/ Motto_RGB.png](https://github.com/user-attachments/assets/2a79131e-ef0a-4d8b-99aa-07c650702edb) || [Red & White w/ Motto_RGB.png](https://github.com/user-attachments/assets/4ca2d63e-6764-4e8a-846e-d992fadddc63)
+
+**CMYK Downloads**: Images for general printing (e.g., flyers, brochures)
+
+[Red & White_CMYK.png](https://github.com/user-attachments/assets/3ebc5f9a-a8bb-4bc0-a953-c1116c09f214) || [Red & White w/ Motto_CMYK.png](https://github.com/user-attachments/assets/97973ea3-39d4-4dc2-bb5c-96013bf5d6c7)
+
+**PMS Downloads**: Images specifically designed for Pantone Matching System printing, ensuring exact colors. Only used for professional printing with minimal other colors. PMSu images are for uncoated papers, and PMSc images are for coated papers.
+
+[Red & White_PMSu.png](https://github.com/user-attachments/assets/f0a30a8b-5b05-4a3b-9fc9-7ba643ebb4ed) || [Red & White_PMSc.png](https://github.com/user-attachments/assets/28c506fa-e179-46ce-bf1c-0a4436255559)
+
+[Red & White w/ Motto_PMSu.png](https://github.com/user-attachments/assets/50a85ef3-0485-4ceb-a0ef-f5e08cc51751) || [Red & White w/ Motto_PMSc.png](https://github.com/user-attachments/assets/5dcc1bc2-518c-4899-b291-2a8b713bec88)
+
+****
 ## BGC @ UC Riverside
 [BGC UCR Logo_Horizontal.pdf](https://github.com/user-attachments/files/18042064/BGC.UCR.Logo_Horizontal.pdf)
 
