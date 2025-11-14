@@ -138,7 +138,17 @@ Our Qualtrics account was set up by admin higher the the NU IT department. For a
 
 # Scistarter 
 
-[Scistarter](https://scistarter.org) is a citizen science participant recruitment platform that we used for our ORT2 study. We have a shared account with the ucr lab email. For access to this account, please contact Audrey. 
+[Scistarter](https://scistarter.org) is a citizen science participant recruitment platform that we used for our ORT2 study. We have a shared account with the ucr lab email. For access to this account, please contact Audrey.
+
+# SMART IRB 
+
+A SMART IRB account is required to establish a reliance agreement between participating research sites. To request an account through Northeastern, please follow the steps below:
+1. Go to the registration page: https://app.smartirb.org/smartirb-app/register
+2. Select your institution: Enter Northeastern University.
+3. Choose the login method: Since Northeastern is a member of the InCommon Federation, select that option.
+4. Complete the registration form: Enter your information and click Create New Account. Be sure to use your NU email address.
+5. Watch for a confirmation email: You will receive an email indicating that your request has been submitted and is pending approval from the NU point of contact.
+6. Final approval: Once the NU point of contact approves your request, you will receive a follow-up email confirming that your account has been verified and approved. 
 
 # YouTrack
 
