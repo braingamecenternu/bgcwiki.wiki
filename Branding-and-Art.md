@@ -32,3 +32,7 @@ This page is dedicated to the Brain Game Center’s current Art and Logos. All f
 
 [Recollect3_Yvette Chen.pdf](https://github.com/user-attachments/files/18042366/Recollect3_Yvette.Chen.pdf)
 
+## Banners
+
+[[/bgcwiki/images/Red World Banner_Diya Anand_Yvette Chen.png|Red World Banner_Diya_Yvette]]
+
