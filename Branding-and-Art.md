@@ -10,12 +10,12 @@ This page is dedicated to the Brain Game Center’s current Art and Logos. All f
 
 
 ## BGC @ Northeastern
-### Lab
+### Lab Created Logos
 [BGC NU Logo_Horizontal.pdf](https://github.com/user-attachments/files/18030787/BGC.NU.Logo_Horizontal.pdf)
 
 [BGC NU Logo_Vertical.pdf](https://github.com/user-attachments/files/18030791/BGC.NU.Logo_Vertical.pdf)
 
-### Official Northeastern (PNG)
+### Official Northeastern Logos
 
 **Monochrome Downloads**: Images in all-white or all-black
 
