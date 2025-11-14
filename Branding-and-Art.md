@@ -23,6 +23,8 @@ This page is dedicated to the Brain Game Center’s current Art and Logos. All f
 
 [Monochrome Black w/ NU Motto.png](https://github.com/user-attachments/assets/a26eef7b-509a-4071-b7fb-ed2dfecfe8d2) || [Monochrome White w/ NU Motto.png](https://github.com/user-attachments/assets/73d1eedb-befe-4916-9174-5d344c9a0d79) 
 
+[BlackTextOnly.png](https://github.com/user-attachments/assets/9bbc7ed9-99b4-4459-aa90-fd709ff55a97) || [WhiteTextOnly.png](https://github.com/user-attachments/assets/abd296cf-f062-4a0c-b366-34d6f3571a03) 
+
 **RGB Downloads**: Images good for digital use (e.g., websites, online art)
 
 [Red & Black_RGB.png](https://github.com/user-attachments/assets/1dc76488-84a1-4650-93c9-b3dc53b07287) || [Red & White_RGB.png](https://github.com/user-attachments/assets/c92013ef-fc17-4891-85f8-1a59f88c7e5b)
