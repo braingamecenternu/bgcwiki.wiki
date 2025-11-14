@@ -8,9 +8,13 @@ This page is dedicated to the Brain Game Center’s current Art and Logos. All f
 
 
 ## BGC @ Northeastern
+### Lab Only
 [BGC NU Logo_Horizontal.pdf](https://github.com/user-attachments/files/18030787/BGC.NU.Logo_Horizontal.pdf)
 
 [BGC NU Logo_Vertical.pdf](https://github.com/user-attachments/files/18030791/BGC.NU.Logo_Vertical.pdf)
+
+### W/ Northeastern Logo
+
 
 ## BGC @ UC Riverside
 [BGC UCR Logo_Horizontal.pdf](https://github.com/user-attachments/files/18042064/BGC.UCR.Logo_Horizontal.pdf)
@@ -33,5 +37,7 @@ This page is dedicated to the Brain Game Center’s current Art and Logos. All f
 [Recollect3_Yvette Chen.pdf](https://github.com/user-attachments/files/18042366/Recollect3_Yvette.Chen.pdf)
 
 ## Banners
+
+[Red World Banner_Diya Anand_Yvette Chang.pdf](https://github.com/user-attachments/files/23554115/Red.World.Banner_Diya.Anand_Yvette.Chang.pdf)
 
 
