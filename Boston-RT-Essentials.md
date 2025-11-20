@@ -110,7 +110,7 @@ Northeastern faculty and staff sometimes must buy goods or services for work-rel
 
 ## Purchasing Manual
 
-This manual provides detailed instructions for Northeastern University faculty and staff on how to navigate purchasing processes, including the use of IntelliBUY, P-Card transactions, and submitting purchase orders, and subject payments. You can read it [here](https://docs.google.com/document/d/1uxZLG8tg1swl1ko20nAGXzXmcTlffsBkw0fw46DHPZQ/edit#heading=h.1dd8rir9dyae) to learn how to make purchases efficiently and ensure compliance with university policies.
+This manual provides detailed instructions for Northeastern University faculty and staff on how to navigate purchasing processes, including the use of IntelliBUY, P-Card transactions, and submitting purchase orders, and subject payments. You can read it [here](https://docs.google.com/document/d/1h5iGoeqCjZygKyLZ-KX7YmDFakdXoxlLmqz_a_GRY6o/edit?tab=t.0#heading=h.5gg1ve4wymzo) to learn how to make purchases efficiently and ensure compliance with university policies.
 
 ## Tax Exempt Status
 
