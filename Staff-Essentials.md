@@ -11,6 +11,14 @@ As a Northeastern employee, you have free access to a variety of software. Follo
 
 > Note: Additional software tools are available through Northeastern [here](https://service.northeastern.edu/tech?id=kb_article&sysparm_article=KB0012533&sys_kb_id=656c646433079e10069dd1355d5c7b1a&spa=1) !
 
+# Early Holiday Release 
+
+Northeastern University generally announces early dismissal for staff on the day before a holiday, contingent upon supervisor approval.Our policy is that staff can be released if there is no participants, urgent tasks, or important meetings. Participants should not be re-scheduled in order to leave early. 
+
+# IT Support 
+
+Northeastern’s IT department uses a ticketing system to manage technology-related questions and issues. Employees can submit a support request through the IT Service Portal at service.northeastern.edu/tech.
+
 # Meetings
 The lab is large and includes members who are not based in Boston, so most of our meetings are hybrid. Creating Zoom meetings and sharing them via Outlook is important to make sure everyone has access to join and contribute. The directions below will help you learn how to create and invite others to Zoom meetings:
 
@@ -37,10 +45,6 @@ The lab is large and includes members who are not based in Boston, so most of ou
       * Zoom Link: [https://link.com/](https://link.com/)      
       * Meeting Agenda: [https://link.com/](https://link.com/)	
 4. Click Send.
-
-# Early Holiday Release 
-
-Northeastern University generally announces early dismissal for staff on the day before a holiday, contingent upon supervisor approval.Our policy is that staff can be released if there is no participants, urgent tasks, or important meetings. Participants should not be re-scheduled in order to leave early. 
 
 # Performance Review Cycles 
 Northeastern University has implemented a comprehensive performance and development process designed to provide employees with constructive feedback on their job performance. This process begins with goal setting, includes a mid-year evaluation, and culminates in an end-of-cycle review.The performance and development process can also assist employees and managers in setting goals, defining job expectations, and improving and enhancing performance. This policy applies to all staff employees in administrative/professional, office support and technical positions. For more details on Northeastern’s Performance and Development Policy for Staff Employees, please click [here](https://policies.northeastern.edu/policy416/)
