@@ -15,6 +15,10 @@ As a Northeastern employee, you have free access to a variety of software. Follo
 
 Northeastern University generally announces early dismissal for staff on the day before a holiday, contingent upon supervisor approval.Our policy is that staff can be released if there is no participants, urgent tasks, or important meetings. Participants should not be re-scheduled in order to leave early. 
 
+# HR Support 
+
+Northeastern’s HR department uses a ticketing system to manage employment-related questions and issues. Employees can submit a request through the HR Service Portal at service.northeastern.edu/hr?id=contact_us_hr.
+
 # IT Support 
 
 Northeastern’s IT department uses a ticketing system to manage technology-related questions and issues. Employees can submit a support request through the IT Service Portal at service.northeastern.edu/tech.
