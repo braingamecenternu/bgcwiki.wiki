@@ -53,6 +53,19 @@ This page is dedicated to the Brain Game Center’s current Art and Logos. All f
 
 [BGC Maribor Logo_Vertical.pdf](https://github.com/user-attachments/files/18042147/BGC.Maribor.Logo_Vertical.pdf)
 
+# App Logos
+
+**SVG Downloads**: Image files good that are infinitely scaleable without any reduction in image quality. Good for using as app store icons.
+
+[BGC Science.svg](https://github.com/user-attachments/assets/41625b89-d8dc-4c3d-829c-bd5c4a7cb4da) || [BGC Science_Dev.svg](https://github.com/user-attachments/assets/f7e0c83c-f111-4089-a4dd-59b5811080bc)
+
+[BGC Next.svg](https://github.com/user-attachments/assets/6dbdf38f-e2e7-47e4-905b-414ebd5f18ae) || [BGC Next_Dev.svg](https://github.com/user-attachments/assets/0d570c24-080d-4cdd-b867-76b847c0af27)
+
+[PART.svg](https://github.com/user-attachments/assets/3a4108c6-6fca-4ce8-851c-017b89620175) || [PART_Dev.svg](https://github.com/user-attachments/assets/8f928bed-48af-467c-a735-f7fc4477e072) || [PART_Blue.svg](https://github.com/user-attachments/assets/9bc6a969-c96c-429c-9575-a1d009fb9a19)
+
+[PART Next.svg](https://github.com/user-attachments/assets/492cae7c-3800-4db9-b3de-f5b19de396d7) || [Part Next_Dev.svg](https://github.com/user-attachments/assets/ac113363-4883-41c0-acde-5624d4333230)
+
+
 # Lab Art
 ## Recollect Posters
 
