@@ -58,7 +58,7 @@ Detergent is at Zoe’s ISEC desk in the bottom cabinet - Desk #76
 
 ### Requesting Keys
 
-If you require keys to Hurtig's lab space, first receive permission from the Hurtig lab manager, Zoe Primack. Once approved, you can submit a key request via a work order. Log in to Northeastern’s Employee Hub, navigate to the “Resources” section, and search for “[Work Request](https://service.northeastern.edu/facilities?id=sc_cat_item&sys_id=5a565f8187e64d50d9b1dc6d3fbb35f4).” Ensure that you have entered the information below into their respective fields:
+If you require keys to Hurtig's lab space, first receive permission from the Hurtig lab manager, Zoe Primack. Zoe will check with Andres to see if we already have keys made. Once approved, you can submit a key request via a work order. Log in to Northeastern’s Employee Hub, navigate to the “Resources” section, and search for “[Work Request](https://service.northeastern.edu/facilities?id=sc_cat_item&sys_id=5a565f8187e64d50d9b1dc6d3fbb35f4).” Ensure that you have entered the information below into their respective fields:
 * **Problem Type:** Locks, Keys, and Card Access
      * **Subcategory:** Key/Core Requests
 * **Campus:** Boston Campus
@@ -94,10 +94,10 @@ You will need:
 > <br>Building Name
 > <br>Floor
 > <br>Room Number (further details on where the problem exists)
-> <br>Description of issue or request
+> <br>Description of issue or request (include specifics about the issue and exactly what is occurring)
 > <br>Attach any relevant documents (pictures of the relevant item/room are often helpful) 
 
-To submit a work order, select the appropriate submission ticket from [this link](https://pref.northeastern.edu/customer-service/) and update the Work Order Tracker on Google Drive ensuring all sections are properly completed. If you haven't received a response within one week, please follow up for an update. Additionally, ensure the Work Order Tracker is kept up to date with any new developments or changes.
+The Hurtig Lab Manager will create a draft of a work order and have it approved by Audrey. To submit a work order, select the appropriate submission ticket from [this link](https://pref.northeastern.edu/customer-service/) and update the Work Order Tracker on Google Drive ensuring all sections are properly completed. If you haven't received a response within one week, please follow up for an update. Additionally, ensure the Work Order Tracker is kept up to date with any new developments or changes.
 
 ### Emergency Work Orders
 If this is an emergency work order request (e.g., elevator entrapments, smell of gas, flooding, lockouts, power outages), dial 617-373-2754. 
