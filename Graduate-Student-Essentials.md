@@ -143,3 +143,20 @@ Graduate students should all consider joining or subscribing to updates from PIE
 * WeCare – https://studentlife.northeastern.edu/we-care/: Call (617) 373-7591 or email [wecare@northeastern.edu](mailto:wecare@northeastern.edu) 
 * Counseling Services – https://www.northeastern.edu/uhcs/counseling-services/: Call 24/7 (877) 223-9477 or email [find@northeastern.edu](mailto:find@northeastern.edu)
 * Center for Spirituality and Dialogue (Ell Hall 2nd floor) – https://spirituallife.northeastern.edu/about: Call (617) 373-2728 or email csds@northeastern.edu
+
+# Joining CBH the listserv(s)
+
+* cbh-all is for all members of CBH.
+* cbh-trainees is for graduate students and postdocs.
+* cbh-staff is for other staff, including administrative staff, research coordinators, etc.
+
+The email lists are managed by traditional listserv software that accepts commands by email:
+* Commands should be sent to [listserv@listserv.neu.edu](mailto:listserv@listserv.neu.edu).
+* To subscribe, in the body of the email type: subscribe <list name>
+* For example: subscribe cbh-all
+* You will get an automated reply asking you to confirm your request. Click the link (if you see one), or alternately you can reply with: OK
+* You will get an acknowledgement email when you have been subscribed.
+
+You can also issue multiple commands in a single email:
+* subscribe cbh-all
+* subscribe cbh-trainees
