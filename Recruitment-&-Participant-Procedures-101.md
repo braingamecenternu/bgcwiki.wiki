@@ -107,6 +107,7 @@ This document is consistently being updated. Last updated 8/20/2025.
 
 Participants who are issued a tablet as part of the study must return the tablet at the end of their participation.
 
-Payment will normally be processed only after the tablet has been dropped off to the designated shipping facility (i.e., UPS / Fedex).
+Payment will normally be processed only after the tablet has been dropped off to the designated shipping facility (i.e., UPS / Fedex). 
 
 If a participant strongly objects to returning the tablet before payment is issued, payment may be processed first, but the participant will still be required to return the tablet promptly. Failure to return the tablet may result in being ineligible for future studies.
+> Effective 1/20/26
