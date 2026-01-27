@@ -16,6 +16,31 @@ Thank you once again for your participation.
 
 > Approved by Aaron on 7/24/24. 
 
+# Handling Participant Ineligibility: Communication Guidelines
+
+This protocol provides guidance for handling participant ineligibility notifications and responding to questions about ineligibility. It is important to follow these guidelines closely to ensure standardized across the lab and our studies. 
+
+## Ineligibility Notification to Participant 
+Hello [Participant Name], 
+
+Thank you for your interest in the [Study Name]. We are informing you that you were not selected for participation in this study. If you would like to be considered for future research opportunities, please provide your information on our participant interest form:
+
+[Link to Interest Form](https://docs.google.com/forms/d/e/1FAIpQLSciurkQNGVipJNXcUNc8j31FXaclmQXP-X_Q_397P3XBgNlTg/viewform)
+
+Thank you again for your time and interest, we truly appreciate it. 
+
+## FAQ
+These are common questions participants may ask after completing the screening process and being determined ineligible. Please use the response templates below and avoid making creative edits. Any modifications or unique situations should be reviewed with Audrey and the PIs before communicating with the participant. 
+
+**“Does this mean something is wrong with my cognition (e.g., memory, vision, hearing etc)?”**
+Not being selected for the study is not an indication of any concern about you. We have many people showing interest in our studies and unfortunately we are not able to accommodate everyone.  
+
+**“Should I see a doctor?”**
+Not being selected for the study is not an indication of any concern about you. We have many people showing interest in our studies and unfortunately we are not able to accommodate everyone. 
+ 
+**“Can you tell me why I wasn’t selected?”**
+We have many people showing interest in our studies and unfortunately we are not able to accommodate everyone.
+
 # Recruitment Databases & Efforts
 
 ## StudyKIK
