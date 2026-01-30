@@ -13,4 +13,9 @@ to hire Work Study Student Staff in Workday.
 All student employees must complete their Form I-9 before they are permitted to begin work. It is the supervisor’s responsibility to ensure that this requirement has been completed. Instructions for completing the Form I-9 can be found here:
 https://bpb-us-e1.wpmucdn.com/sites.northeastern.edu/dist/9/953/files/2024/10/Completing_the_Form_I-9.pdf
 
+## Student Employment Resources For Managers
+
+Helpful resources and guides for managing student employees can be found on Northeastern’s Student Employment website:
+https://studentemployment.northeastern.edu/workday/ (See Guides for Supervisors) 
+
 
