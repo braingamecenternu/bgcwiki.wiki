@@ -18,4 +18,9 @@ https://bpb-us-e1.wpmucdn.com/sites.northeastern.edu/dist/9/953/files/2024/10/Co
 Helpful resources and guides for managing student employees can be found on Northeastern’s Student Employment website:
 https://studentemployment.northeastern.edu/workday/ (See Guides for Supervisors) 
 
+## Student Payroll Schedule
+
+Student employees are paid on a bi-monthly basis. Information on specific payroll schedules and pay dates is available here:
+https://studentemployment.northeastern.edu/workday/ (See student payroll dates)
+
 
