@@ -9,6 +9,13 @@ The [Brain Game Center (BGC) Study Portal](https://braingamecenter.org/) is a po
 * Export data collected with BGC software to a CSV **(coming soon)**
 * Create and configure your own study protocol **(coming soon)**
 
+## Adding Users to the Interviewer App
+1. Navigate to the BGC Portal:https://ucrbraingamecenter.org/
+2. From the main menu, select User Management, then click Add User.
+3. Enter the user’s email address. Under Permissions, select the appropriate role: Scoring Interviewer or Scoring Reviewer
+4. After the user is added, they will receive an automated email from AWS prompting them to set their password. The user must complete this step before logging in.
+5. Once the password is set, the user can log in to the Interviewer App using their email and password at:
+https://actinterviewer.braingamecenter.org/login
 
 ## Duplicating a Study 
 
