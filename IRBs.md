@@ -23,12 +23,12 @@ Initially approved on 3/19/25 and is not subject to annual continuing review. Th
 
 ## Reliances
 ### REL24-01-03: Evaluating environmental control (AVOID) and inhibitory control (RESIST) strategies to improve weight management outcomes
-The reliance agreement for the AVOID RESIST project between Cedars-Sinai and NU was approved on January 24, 2024, with Cedars-Sinai serving as the reviewing IRB and NU as the relying IRB.
+The reliance agreement for the AVOID RESIST project between Cedars-Sinai and NU was approved on January 24, 2024, with Cedars-Sinai serving as the reviewing IRB and NU as the relying IRB. Cedars-Sinai's protocol number is STUDY00001652.
 
 ### REL #: 24-09-03: CHOICE to AVOID or RESIST: Evaluating: participants'
 choice of self-regulatory strategy on weight
 management outcomes: A Pilot Study
-The reliance agreement for the CHOICE pilot project between Cedars-Sinai and NU was approved on October 22, 2024, with Cedars-Sinai serving as the reviewing IRB and NU as the relying IRB.
+The reliance agreement for the CHOICE pilot project between Cedars-Sinai and NU was approved on October 22, 2024, with Cedars-Sinai serving as the reviewing IRB and NU as the relying IRB. Cedars-Sinai's protocol number is STUDY00003315.
 
 ### REL #: REL23-09-08: Adult Changes in Thought (ACT)
 The reliance agreement for the ACT project between Kaiser and NU was approved on March 7, 2024, with Kaiser serving as the reviewing IRB and NU as the relying IRB. The role of the Northeastern team is to train Kaiser personnel on administering the app and processing
@@ -36,16 +36,16 @@ de-identified data.
 
 ### REL #: REL24-03-02: Characterization of Multiple Factors in Training and Plasticity in Central Vision Loss (FLAP) 
 
-The reliance agreement for the FLAP project between University of Alabama, Birmingham (UAB) and NU was approved on April 17, 2024, with UAB serving as the reviewing IRB and NU as the relying IRB.
+The reliance agreement for the FLAP project between University of Alabama, Birmingham (UAB) and NU was approved on April 17, 2024, with UAB serving as the reviewing IRB and NU as the relying IRB. University of Alabama, Birmingham's IRB protocol number is 300006197. 
 
 ### REL #: REL23-09-07: Examining the Potential for Placebo Effects in Cognitive
 Training 
 
-The reliance agreement for the WIRCS project between University of Wisconsin-Madison and NU was approved on October 2, 2023, with UW serving as the reviewing IRB and NU as the relying IRB.
+The reliance agreement for the WIRCS project between University of Wisconsin-Madison and NU was approved on October 2, 2023, with UW serving as the reviewing IRB and NU as the relying IRB. University of Wisconsin-Madison's IRB protocol number is 2019-1378-CR006.
 
 ### REL #: REL23-07-01: Examining the Effectiveness of Vision Training (PL Fest)
 
-The reliance agreement for the PL Fest project between University of Wisconsin-Madison and NU was approved on July 12, 2023, with UW serving as the reviewing IRB and NU as the relying IRB.
+The reliance agreement for the PL Fest project between University of Wisconsin-Madison and NU was approved on July 12, 2023, with UW serving as the reviewing IRB and NU as the relying IRB. University of Wisconsin-Madison's IRB protocol number is 2020-0138.
 
 # UC Riverside IRBs
 
