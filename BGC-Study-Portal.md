@@ -43,3 +43,11 @@ Audrey or a programmer will need to follow these steps:
 
 ## Resetting Profiles 
 Details instructions regarding how to reset user profiles can be found [here](https://docs.google.com/document/d/1IP43qO19qn3hqHD9GTtt6jl3N5hWqxLJAtmiHPFuH_g/edit?usp=share_link).
+
+## Scoring
+
+The portal provides tools for scoring a variety of assessments. Currently, it supports scoring for the following tasks:
+* Boston Naming Test – https://drive.google.com/drive/folders/1z5dzsoHLs_C0l3aN_7UgvmxBMbNI1i-z
+* Complex Figures – https://drive.google.com/drive/folders/1z5dzsoHLs_C0l3aN_7UgvmxBMbNI1i-z
+* Word List – https://drive.google.com/drive/folders/1z5dzsoHLs_C0l3aN_7UgvmxBMbNI1i-z
+
