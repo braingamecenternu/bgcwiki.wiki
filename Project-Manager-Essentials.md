@@ -14,6 +14,11 @@ In the following cases, project documentation may be stored outside the BGC lab 
 ### Ownership requirements for external drives
 For any project drives that are not hosted on the BGC Google Drive or Teams account, Aaron, Susanne, and Audrey must be listed as owners to ensure continuity and access.
 
+### Creating the Project Drive
+
+Audrey and all Research Technicians have access to the b.center@northeastern.edu account. Please ask one of them to create the project drive and assign you as a content manager to ensure appropriate access and permissions.
+
 ## Portal Ticket Request 
 
 This [document](https://docs.google.com/document/d/1Ng5jbpHaB3nQ2ZTOVXmzEM99nbqkNJu_3ZhS_x7Pc9g/edit?usp=sharing) includes a template for the YouTrack ticket required to set up a Participant Registration Portal and provides detailed instructions for portal testing. It guides the implementation team in validating features, workflows, and user interactions prior to launch.
+
