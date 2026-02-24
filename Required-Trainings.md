@@ -4,17 +4,14 @@ Any Northeastern University lab members must first receive their CITI certificat
 **1. CITI Human Subjects Research**
 -Anyone working on a project involving human subjects must complete the CITI Human Subjects Training.
 
-**2. CITI Social & Behavioral Research Stage 1 Basic Course**
--The course introduces core research principles and discusses how they apply to clinical trials using behavioral interventions and social science research. This course is presented in a dynamic, ten-module format with narration, interactive features, and downloadable resources.
-
-**3. GCP- Social and Behavioral Research Best Practices for Clinical Research**
+**2. GCP- Social and Behavioral Research Best Practices for Clinical Research**
 -You can now complete the Good Clinical Practice Training through CITI. 
 
 To complete these trainings, follow the instructions at the bottom of [this page](https://docs.google.com/document/d/1hGGux6phM_vyaC_lYGLQElMKadim5BD5RwCn9vXtzzk/edit?usp=sharing). Once completed, download and send the certificates to bgc@northeastern.edu.
 <br> <br>  `Note: During the “Select Curriculum” process, you will be asked several questions for which you may not know the answer. Here are the answers to those questions:
 `
-1. Responsible Conduct of Research: Social & Behavioral Responsible Conduct of Research Course
-2. Would you like to take the Conflict of Interest Course?: No
+1. Responsible Conduct of Research: SKIP QUESTION
+2. Would you like to take the Conflict of Interest Course?: SKIP QUESTION
 3. Human Subjects Research: Human Subjects Research 
 4. Export Compliance: Not at this time
 5. Good Clinical Practice (GCP): GCP- Social and Behavioral Research Best Practices for Clinical Research
