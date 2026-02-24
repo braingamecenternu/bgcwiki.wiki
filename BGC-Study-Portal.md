@@ -47,7 +47,7 @@ Details instructions regarding how to reset user profiles can be found [here](ht
 ## Scoring
 
 The portal provides tools for scoring a variety of assessments. Currently, it supports scoring for the following tasks:
-* Boston Naming Test – https://drive.google.com/drive/folders/1z5dzsoHLs_C0l3aN_7UgvmxBMbNI1i-z
-* Complex Figures – https://drive.google.com/drive/folders/1z5dzsoHLs_C0l3aN_7UgvmxBMbNI1i-z
-* Word List – https://drive.google.com/drive/folders/1z5dzsoHLs_C0l3aN_7UgvmxBMbNI1i-z
+* Boston Naming Test – https://drive.google.com/file/d/1DYo6EtEvwbn8M8WRky1DXVa9pACm3jTK/view?ts=699dba8d
+* Complex Figures – https://drive.google.com/file/d/1wewmC_Br_Oq586fZ1m8kMlKsdEwijTo0/view?ts=699dbac0
+* Word List – https://drive.google.com/file/d/1c3b3ZZ6zX0tUwvmuWaQwj--OqOyT5F3e/view?ts=699dbab7
 
