@@ -154,7 +154,15 @@ Use the [Prolific Study Launch Guide](https://docs.google.com/document/d/1Bv9t2v
 
 This document is consistently being updated. Last updated 8/20/2025.
 
-# Tablet Return Policy 
+# Loaned Study Equipment 
+
+## Standard Language for Responding to Tablet Return Questions
+Participants may occasionally ask what happens if they do not return a loaned tablet at the end of their participation. In these cases, use the following standardized response when addressing these questions:
+
+"The tablet is loaned to you for study use and should be returned at the end of participation. Although there is no financial penalty, returning the device helps us continue running the study and support future participants. We’ll provide prepaid return shipping and assistance to make the process easy."
+> Effective 2/25/26 
+
+## Tablet Return Policy 
 
 Participants who are issued a tablet as part of the study must return the tablet at the end of their participation.
 
