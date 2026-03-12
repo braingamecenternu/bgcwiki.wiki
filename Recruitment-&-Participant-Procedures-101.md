@@ -30,16 +30,17 @@ Thank you for your interest in the [Study Name]. We are informing you that you w
 Thank you again for your time and interest, we truly appreciate it. 
 
 ## FAQ
-These are common questions participants may ask after completing the screening process and being determined ineligible. Please use the response templates below and avoid making creative edits. Any modifications or unique situations should be reviewed with Audrey and the PIs before communicating with the participant. 
+These are common questions / comments participants may ask after completing the screening process and being determined ineligible. Please use the response templates below and avoid making creative edits. Any modifications or unique situations should be reviewed with Audrey and the PIs before communicating with the participant. When writing drafts to address new concerns expressed by participants, do your best to respond with what is in the IRB / consent form. 
 
-**“Does this mean something is wrong with my cognition (e.g., memory, vision, hearing etc)?”**
-Not being selected for the study is not an indication of any concern about you. We have many people showing interest in our studies and unfortunately we are not able to accommodate everyone.  
+* **“Does this mean something is wrong with my cognition (e.g., memory, vision, hearing etc)?”** Not being selected for the study is not an indication of any concern about you. We have many people showing interest in our studies and unfortunately we are not able to accommodate everyone.  
 
-**“Should I see a doctor?”**
-Not being selected for the study is not an indication of any concern about you. We have many people showing interest in our studies and unfortunately we are not able to accommodate everyone. 
- 
-**“Can you tell me why I wasn’t selected?”**
-We have many people showing interest in our studies and unfortunately we are not able to accommodate everyone.
+* **“Should I see a doctor?”** Not being selected for the study is not an indication of any concern about you. We have many people showing interest in our studies and unfortunately we are not able to accommodate everyone. 
+
+* **“Can you tell me why I wasn’t selected?”** We have many people showing interest in our studies and unfortunately we are not able to accommodate everyone.
+
+* **"This process has been a waste of my time."** We understand that completing the survey takes time and we appreciate the effort you put into it. We are sorry that not everyone who completes it will be selected for the study. However, we’d be happy to send you a (insert amount) gift card in compensation for your time.
+
+* **"I was selected for the study and I'm concerned about what you will do with my data."** We do not share your data with anyone outside of the research team. Note, we should not offer to remove their data unless requested. 
 
 # Participant Parking @ NU Boston
 
