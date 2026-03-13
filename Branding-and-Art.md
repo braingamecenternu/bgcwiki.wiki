@@ -77,4 +77,8 @@ This page is dedicated to the Brain Game Center’s current Art and Logos. All f
 
 [Red World Banner_Diya Anand_Yvette Chang.pdf](https://github.com/user-attachments/files/23554115/Red.World.Banner_Diya.Anand_Yvette.Chang.pdf)
 
+[Lerner Space Banner_Diya Anand.png](https://github.com/user-attachments/assets/e013de8e-46aa-4ef7-8cb5-be392650d0b7)
 
+[Facebook Banner.png](https://github.com/user-attachments/assets/f1818703-25ee-4f4f-9ca6-0bece5e94877)
+
+[LinkedIn Banner.png](https://github.com/user-attachments/assets/d8eeac9e-0cc8-4c4b-8da7-f84940be9c09)
