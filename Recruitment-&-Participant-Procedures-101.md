@@ -1,3 +1,57 @@
+# Compensation Policies
+
+Participant compensation involving gift cards or checks must be handled only by the assigned Research Technician for the study. Under no circumstances should undergraduate research assistants, graduate students, post docs, or research scientists distribute or manage participant payments in these forms.
+
+For studies that are not administered through external recruitment platforms (e.g., PsyLink or Prolific),  the standard compensation rate is $10 per hour, unless otherwise specified in the approved study protocol. The standard form of compensation is a digital Amazon gift card sent via email.
+
+Gift cards are issued:
+* After the participant has completed the study, and
+* After any loaned equipment (e.g., tablets) has been returned to the lab (see Tablet Return Policy).
+
+Exceptions to this standard payment policy may be considered on a case-by-case basis if the payment method would otherwise prevent a participant from enrolling. See below for a description of alternative paths. All exceptions must be approved by the PIs in advance. Participants should not be promised alternative compensation without prior approval.
+
+## What If a Participant Does Not Want a Digital Amazon Gift Card?
+
+If a participant prefers not to receive an Amazon gift card, an alternative option may be selected from the approved list available here: https://docs.google.com/document/d/1W9jTFGZVigetXOctKGtLE7RlXP38O6y2icHp2Ibn9CE/edit?tab=t.0
+
+Before promising an alternative to the participant, the assigned Research Technician must verify that the selected gift card is currently available through Blackhawk (our institutional gift card purchasing system).
+
+If a participant selects a digital Visa gift card, please ensure that you clearly and thoroughly explain any applicable restrictions, so the participant understands how and where the card can be used.
+
+## What If a Participant Wants a Physical Gift Card?
+
+Physical gift cards may be purchased if needed; however, participants must come to campus to pick them up. This option may not be feasible for remote study participants, but it can be arranged for in-lab studies so that participants receive the physical gift card on their final day of participation.
+
+## What If a Participant wants a “Cash” Payment?
+
+We have the ability to pay participants via check with PI approval in advance. Please note that this process is more time-intensive than other payment methods.
+
+To issue payment by check, the participant must first be registered as a vendor in the university’s financial system, Intellibuy. Registration instructions are available here:
+https://service.northeastern.edu/finance?id=kb_article_view&sysparm_article=KB000023154&sys_kb_id=2e1cd72d47c9fa10a75b2172e36d4347&spa=1
+
+Once vendor registration is complete, a payment request (invoice) must be submitted on the participant’s behalf. Instructions for submitting an invoice are available here:
+https://service.northeastern.edu/finance?id=kb_article_view&sys_id=2e4cb68dc36e621030a8305115013166&table=kb_knowledge&searchTerm=submit%20invoice%20on%20behalf
+
+After submission, the invoice will route through the required approval process. Payment will then be issued using the payment method the participant selected during vendor registration.
+
+Because this process involves multiple administrative steps and approvals, staff should inform participants that check payments may take several weeks to be processed.
+
+## What If a Participant Wants to Donate Their Compensation to the Lab?
+
+If a participant chooses to donate their compensation back to the lab, they must still complete the standard payment process outlined in the “What If a Participant Wants a ‘Cash’ Payment?” section. Compensation cannot be redirected internally before it is issued.
+
+Once the participant receives their payment, they may make a personal donation to the lab through the BGC donation page:
+https://give.northeastern.edu/science-technology/GF4022-26.html
+
+Staff should not collect or process donations directly. All donations must be submitted by the participant through the official university giving page to ensure proper documentation and compliance.
+
+## Compensation for Participants Who Withdraw
+
+Participants who choose to withdraw from a study may be compensated for their time; however, compensation is provided only if the participant requests payment for the portion of the study they completed. If a participant requests compensation after withdrawing, Research Technicians should calculate payment based on the standard hourly rate and the amount of time the participant participated, unless otherwise specified in the approved study protocol.
+
+## Annual Participant Compensation Limit
+For tax reporting purposes, individual participants may receive up to $600 total in compensation per calendar year across all studies conducted by the lab. Research Technicians are responsible for monitoring participant payments to help ensure this limit is not exceeded.
+
 # Extra Credit for Research Procedures 
 
 In some cases, professors may offer their students extra credit for participating in a research study. Generally, participants may ask for some sort of proof that they have indeed participated in a study. Under no circumstances should you email their professor to confirm their involvement. If a professor contacts us, we must inform them that we cannot disclose the identity of our participants. However, we can provide the participant with an email from our lab account using the template below. The participant can then decide how to use this information. 
