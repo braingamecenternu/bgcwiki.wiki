@@ -22,3 +22,13 @@ Audrey and all Research Technicians have access to the b.center@northeastern.edu
 
 This [document](https://docs.google.com/document/d/1Ng5jbpHaB3nQ2ZTOVXmzEM99nbqkNJu_3ZhS_x7Pc9g/edit?usp=sharing) includes a template for the YouTrack ticket required to set up a Participant Registration Portal and provides detailed instructions for portal testing. It guides the implementation team in validating features, workflows, and user interactions prior to launch.
 
+## Technology Requests Process
+
+Lab technology needs should be added to the [Tech Needs Agenda](https://docs.google.com/document/d/1qFvhqk7B9eEfYSAORjg6oTqAptGs96BRmXSNGqI_SHs/edit?usp=sharing) by end of day Friday. A call for agenda items will be sent via staff chat each Tuesday.
+
+All submitted items are reviewed during the Monday BGC Technology Check-In meeting. During this meeting, requests are prioritized alongside other ongoing projects and competing demands.
+
+If additional clarification is needed, individuals who submitted agenda items may be asked to attend the BGC Technology Check-In to provide more detail, particularly if the request is time-sensitive and cannot wait for follow-up.
+
+Updates and decisions are then communicated during staff meetings or relevant project-specific meetings.
+
