@@ -51,3 +51,12 @@ The portal provides tools for scoring a variety of assessments. Currently, it su
 * Complex Figures – https://drive.google.com/file/d/1wewmC_Br_Oq586fZ1m8kMlKsdEwijTo0/view?ts=699dbac0
 * Word List – https://drive.google.com/file/d/1c3b3ZZ6zX0tUwvmuWaQwj--OqOyT5F3e/view?ts=699dbab7
 
+# Portal Requests
+
+* If you have a portal request, please create a ticket using [Mackenzie’s Portal Request Template](https://bgc.youtrack.cloud/articles/PORTAL-A-18/Template-for-Portal-Request-Tickets) and assign it to her in YouTrack. This step is critical because without assignment, the request may not be seen or completed.
+
+* Mackenzie reviews tickets at the beginning of each day, so there is no need to send a direct message on Slack to notify her unless it is urgent.
+
+* For urgent requests, message both Katherine and Mackenzie directly on Slack.
+
+* Graduate students should use the [Tech Needs Agenda](https://docs.google.com/document/d/1qFvhqk7B9eEfYSAORjg6oTqAptGs96BRmXSNGqI_SHs/edit?usp=sharing) to get support with creating tickets if needed.
