@@ -47,6 +47,16 @@ The reliance agreement for the WIRCS project between University of Wisconsin-Mad
 
 The reliance agreement for the PL Fest project between University of Wisconsin-Madison and NU was approved on July 12, 2023, with UW serving as the reviewing IRB and NU as the relying IRB. University of Wisconsin-Madison's IRB protocol number is 2020-0138.
 
+## Adding Non-NU Research Assistants to Project Rosters
+
+For research assistants who are not affiliated with Northeastern University (e.g., UCR students or external volunteers), and where a reliance agreement is not appropriate, please follow the steps below:
+
+1. **Request a Temporary NU Account from Audrey:** Audrey will submit a request for a [temporary Northeastern University account](https://service.northeastern.edu/tech?id=sc_cat_item&sys_id=9cb901bb87cf25d011b72fc5dabb35de). This ensures the research assistant is covered under NU’s institutional agreements and policies.
+
+2. **Complete Required CITI Training:** Confirm that the research assistant completes all required CITI Program training modules in accordance with NU requirements.
+
+3. **Update Project Roster:** Once the temporary account is created and an NU email address is assigned, update the relevant project roster/team form using the RAs  NU email address (not personal or external institutional emails).
+
 # UC Riverside IRBs
 
 The lab has multiple IRB protocols covering a range of procedures, which are outlined below. The UCR IRB system is managed on [Kuali](https://ucr.kuali.co/cor/main/#/apps/), an online platform dedicated to maintaining quality and compliance. Any changes to IRB protocols must be submitted through this system. UCR IRB protocols are primarily overseen by Audrey Carrillo. Additional resources on UCR’s IRB processes can be found [here](https://research.ucr.edu/orc/irb). Below, you’ll find descriptions of each IRB application and the procedures they cover.
