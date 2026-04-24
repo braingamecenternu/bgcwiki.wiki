@@ -225,3 +225,7 @@ Payment will normally be processed only after the tablet has been dropped off to
 
 If a participant strongly objects to returning the tablet before payment is issued, payment may be processed first, but the participant will still be required to return the tablet promptly. Failure to return the tablet may result in being ineligible for future studies.
 > Effective 1/20/26
+
+## Equipment Return Protocol
+In some cases, multiple follow-ups may be required to retrieve study equipment from participants. Please follow the procedure outlined below to make reasonable efforts to recover lab equipment:
+https://docs.google.com/document/d/1YF9JedJJUKu3KpWLOgW_FOvWtv5v53Xvbm-9HpVydJ4/edit?usp=sharing
