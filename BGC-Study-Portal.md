@@ -4,6 +4,7 @@ The [Brain Game Center (BGC) Study Portal](https://braingamecenter.org/) is a po
 
 * A dashboard containing high-level information about the number of participants in the study, how many are active vs inactive, and how many have completed their sessions 
 * View information about the participants involved in the study, such as their logging name, study status, condition, sessions completed, and much more.  
+* Creating server codes. 
 * Access to scoring assessments with detailed instructions **(coming soon)**
 * View detailed analytics about each participant’s performance **(coming soon)**
 * Export data collected with BGC software to a CSV **(coming soon)**
@@ -16,6 +17,19 @@ The [Brain Game Center (BGC) Study Portal](https://braingamecenter.org/) is a po
 4. After the user is added, they will receive an automated email from AWS prompting them to set their password. The user must complete this step before logging in.
 5. Once the password is set, the user can log in to the Interviewer App using their email and password at:
 https://actinterviewer.braingamecenter.org/login
+
+## Anonymous Server Codes 
+
+### Adding Passwords
+To add a password to an anonymous server code, the protocol file must be edited manually. Add the following text to the protocol file and replace the example password with the password you would like to use:
+
+`"Env": {`
+
+    "Password": "write what you want password to be"
+
+`},`
+
+This protocol file includes an example where the password is set to go1 for Session 2: [Saving_Memo.json](https://github.com/user-attachments/files/27499125/Saving_Memo.json)
 
 ## Duplicating a Study 
 
