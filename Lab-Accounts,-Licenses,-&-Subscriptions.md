@@ -136,6 +136,14 @@ We have a shared [shared Qualtrics ](https://qualtrics.northeastern.edu/) at Nor
 Our Qualtrics account was set up by admin higher the the NU IT department. For any issues with our account, we should reach out to [Nischal Ravichandran](n.ravichandran@northeastern.edu) and [Harry Hoffman](h.hoffman@northeastern.edu) in most cases, especially if it is related to login issues. However, confirm with Audrey.
 > Note: Per Aaron @ 7/23/24 Staff Meeting 
 
+# REDcap
+
+To request access to Northeastern’s REDCap system, submit an IT support ticket here: [Northeastern REDCap Access Request](https://service.northeastern.edu/tech?id=sc_cat_item&sys_id=27e0d7614701f6d0ce4c9864116d430b&table=sc_cat_item&searchTerm=redcap&utm_source=chatgpt.com).
+
+Once access has been granted, connect to Northeastern’s VPN by following these instructions: [Northeastern VPN Setup Instructions](https://service.northeastern.edu/tech?id=kb_article_view&sys_kb_id=4746a44f477a769425ce68aaf36d439b&table=kb_knowledge&searchTerm=northeastern+VPN&utm_source=chatgpt.com).
+
+After connecting to the VPN, you can log in to REDCap here: [Northeastern REDCap Login](https://redcap.northeastern.edu/?utm_source=chatgpt.com).
+
 # Scistarter 
 
 [Scistarter](https://scistarter.org) is a citizen science participant recruitment platform that we used for our ORT2 study. We have a shared account with the ucr lab email. For access to this account, please contact Audrey.
