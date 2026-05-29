@@ -58,6 +58,35 @@ Audrey or a programmer will need to follow these steps:
 ## Resetting Profiles 
 Details instructions regarding how to reset user profiles can be found [here](https://docs.google.com/document/d/1IP43qO19qn3hqHD9GTtt6jl3N5hWqxLJAtmiHPFuH_g/edit?usp=share_link).
 
+## Randomization
+
+Each study uses a matrix of conditions, where each condition has a counter tracking the number of assigned participants. When assigning a participant, the system:
+1. Identifies the lowest-count conditions
+2. Randomly selects among them
+3. Assigns the participant and increments the counter
+
+Randomization can also occur in two stages:
+
+* Participants are first assigned to a main condition
+* Then randomized within its sub-conditions
+
+### Balancing Logic
+* The system prioritizes least-filled conditions, so they become balanced over time 
+* Higher-count conditions are skipped until others catch up
+
+#### Example:
+If A = 5, B = 5, C = 6 → next assignment goes to A or B, not C
+
+### Adding Conditions
+* New conditions start with a low count
+* They are prioritized automatically until they catch up
+* Manual adjustments can speed up or smooth balancing if needed
+
+### Dropout
+* Dropout is not factored into randomization
+* Counters reflect assignments, not completions / dropped participants 
+* Rebalancing (if needed) must be handled separately
+
 ## Scoring
 
 The portal provides tools for scoring a variety of assessments. Currently, it supports scoring for the following tasks:
