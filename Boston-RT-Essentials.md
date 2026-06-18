@@ -30,6 +30,8 @@ Procedure for turning over desks during off-boarding:
  
 # Lab Space
 
+* Refer to the [[text](url)](https://docs.google.com/document/d/1CxYiDJ4rA2OthPBFF7YWH8nrNIxaB-3gBrzXiNajY1s/edit?usp=sharing) for information about Hurtig, ISEC, and Skedda. 
+
 ## Name Tags
 
 Everyone in the lab must wear a name tag at all times. This includes Research Technicians, graduate students, undergraduate research assistants, post-docs, visitors, and participants. Wearing a name tag will help you be identified as belonging to the lab. It is important to wear your name tags because we house sensitive information, as well as expensive and delicate equipment in the various rooms that belong to the lab in Hurtig. Wearing your name tags will allow us to identify who belongs in the lab and who should not be allowed in. Name tags can be found in the check-in room (Hurtig 125 on hooks as shown). New name tags can be printed in the Google Slides file titled Name Tags. BGC/SMC Members should have their names printed on, but participants can just be labeled as such. 
