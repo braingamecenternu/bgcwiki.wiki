@@ -30,7 +30,7 @@ Procedure for turning over desks during off-boarding:
  
 # Lab Space
 
-* Refer to the [[text](url)](https://docs.google.com/document/d/1CxYiDJ4rA2OthPBFF7YWH8nrNIxaB-3gBrzXiNajY1s/edit?usp=sharing) for information about Hurtig, ISEC, and Skedda. 
+* Refer to the [lab space protocol](https://docs.google.com/document/d/1CxYiDJ4rA2OthPBFF7YWH8nrNIxaB-3gBrzXiNajY1s/edit?usp=sharing) for information about Hurtig, ISEC, and Skedda. 
 
 ## Name Tags
 
