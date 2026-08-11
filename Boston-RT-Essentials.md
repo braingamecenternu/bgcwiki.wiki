@@ -266,7 +266,7 @@ BGC Insight- If you do not receive an email verification when creating an accoun
 
 Use this [manual](https://docs.google.com/document/d/1lMDrAqzzSAPuCHTzecA_SdIcYcAsshs3IhJEV04n9UQ/edit?usp=sharing) if you are a project lead and supervise undergraduate RAs OR if you are the designated RT in charge of RA Management. Upkeep is needed on a semesterly basis.
 
-If we accept an RA that is not affiliated with NU, we will need to request an NU-sponsored account through [this](https://service.northeastern.edu/tech?id=sc_cat_item&sys_id=9cb901bb87cf25d011b72fc5dabb35de) link. 
+If we accept an RA that is not affiliated with NU, we will need to request an NU-sponsored account through [this](https://service.northeastern.edu/tech?id=sc_cat_item&sys_id=9cb901bb87cf25d011b72fc5dabb35de) link. The end date will be a year from the start date. Role is sponsored staff for an ARC or "grad research assistant" for an RA.
 
 # Participant Parking
 
