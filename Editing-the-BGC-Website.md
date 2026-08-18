@@ -52,11 +52,13 @@ It’s good practice to periodically update the articles on our website (found o
 ## Adding Articles
 To add an article, first select “Posts” from the left column of your [dashboard](https://bgc.provost.northeastern.edu/wp-admin/). From the options given, select “Add New Post”. Type in the title of your article into the textbox above “Build Your Layout Using Divi”. Then, navigate to the column to the right and enter the following info:
 <br>
-<br>1. **Page Links To:** From the two options, select “Custom URL”. Add in the link of the website and check off “Open in new tab”
+<br>1. **Featured Image:** Save an image from the article, select “Set Featured Image”, drag your image into the Media Library, select it, and press “Set Featured Image”. If the article doesn’t have a picture, find a relevant image online instead.
 <br>2. **Excerpt:** Most articles will already have a small excerpt underneath the title that you can paste in
-<br>3. **Categories:** Select News
-<br>4. **Tag:** Type in News and click enter
-<br>5. **Featured Image:** Save an image from the article, select “Set Featured Image”, drag your image into the Media Library, select it, and press “Set Featured Image”. If the article doesn’t have a picture, find a relevant image online instead.
+<br>3. **Publish:** Change the publishing date to the date the actual article was published
+<br>4. **Discussion:** Change the discussion to "Closed"
+<br>5. **Page Links To:** From the two options, select “Custom URL”. Add in the link of the website and check off “Open in new tab”
+<br>6. **Categories:** Select News
+<br>7. **Tag:** Type in News and click enter
 <br>
 <br>Once done, click “Publish” in the top right corner. Head to the website’s home page and double check that your article has uploaded and is working properly.
 <br> [![Tutorial](https://github.com/user-attachments/assets/d7d63a48-83bd-4fbd-955e-f73996e06fa9)](https://www.youtube.com/watch?v=vcl-Sj2vq1s)
