@@ -61,7 +61,7 @@ To add an article, first select “Posts” from the left column of your [dashbo
 <br>7. **Tag:** Type in News and click enter
 <br>
 <br>Once done, click “Publish” in the top right corner. Head to the website’s home page and double check that your article has uploaded and is working properly.
-<br> [![Tutorial](https://github.com/user-attachments/assets/d7d63a48-83bd-4fbd-955e-f73996e06fa9)](https://www.youtube.com/watch?v=vcl-Sj2vq1s)
+<br> [![Tutorial](https://github.com/user-attachments/assets/d7d63a48-83bd-4fbd-955e-f73996e06fa9)](https://youtu.be/cBlo9GWbSFs)
 
 ## Removing Articles
 Articles may need to be removed if they are dated or to preserve formatting (the total number of articles should always be a multiple of 3). To remove an article, first select “Posts” from the left column of your [dashboard](https://bgc.provost.northeastern.edu/wp-admin/). From the posts listed, hover over the article you are trying to delete and press “Trash”.
