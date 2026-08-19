@@ -103,3 +103,108 @@ The portal provides tools for scoring a variety of assessments. Currently, it su
 * For urgent requests, message both Katherine and Mackenzie directly on Slack.
 
 * Graduate students should use the [Tech Needs Agenda](https://docs.google.com/document/d/1qFvhqk7B9eEfYSAORjg6oTqAptGs96BRmXSNGqI_SHs/edit?usp=sharing) to get support with creating tickets if needed.
+
+# Creating Server Codes
+
+Creating server codes requires a high level of attention to detail. Every part of the process should be checked carefully before a code is finalized, as even a small mistake or incorrect entry can cause the server code to fail or create unexpected issues. When following the instructions below, take the time to verify each detail to help prevent errors and ensure that the server codes are created correctly and reliably.
+
+## Before Creating Your Code
+
+Before creating your server code, test each individual battery on PART Next using the device(s) the code is intended for. During testing, ensure each battery is functioning exactly as specified. Only move on to server code creation once you have confirmed each battery is working.
+
+## Creating Your Code
+
+Follow the instructions below to create your server code. Edits should only made to the fields specified below.
+
+**Open the Portal**
+1. Log into the BGC Portal
+2. Click “Server Codes” from the column on the left
+3. At the top of the screen, click the “CREATE CODES” button.
+
+**Study Settings Page**
+1. Edit the following fields:
+    * **Study Name:** Type in your server code in ALL CAPS with no spaces
+    * **Upload Directory:** In all caps with no spaces, type in your upload directory using the the format of SERVERCODE_YYYY_MM
+
+        `Example: GILTDUTCHTEST_2026_08`
+
+2. Check off “I have my own battery files to upload”
+3. Click the “Upload Batteries” button to move to the next page
+
+**Upload Batteries Page**
+1. Drag in ALL batteries that will be used for your server code. This includes sub-batteries.
+2. Click the “Session Elements” button to move to the next page.
+
+**Session Elements Page**
+1. Edit the “End” Element
+    * Click the pencil icon to the right of the End element
+    * In the instructions section, type the following text: Congratulations on completing your session! Click Quit to exit.
+    * Check off “Show Quit Button”
+    * Click Finish Edit
+2. Create a new element for a battery
+    * Click the “Add element” button
+    * Leave the element type set to “Battery”
+    * Click on the pencil icon next to your new battery element
+    * Select a battery from the dropdown
+    * Click Finish Edit
+3. Repeat the above instructions until ALL the batteries you uploaded have been created into elements.
+4. Click the “Sessions” button to move to the next page.
+
+**Sessions Page**
+
+On this page, you will use your session elements to build each individual session under your server code.
+> Note: You must build a session for EACH corresponding session within your server code, even if each session is the exact same. For example, if you are creating a server code with 10 sessions of the same complex corsi battery, you will create 10 sessions on this page.
+1. Creating Session 1
+    * Click the Pencil icon next to Session 1
+    * Click “Add Element” and use the drop down to select which element you would like to add. 
+> Note: Do not change the number under the “How Many?” section. Instead, if you would like a certain battery to run more than once, add it in again as another session element to repeat it.
+    * Repeat the “Add Element” process till all components of your session have been included.
+    * The order of your session elements is the order in which they will appear when played. If you need to re-order your session elements, use the up and down arrows to shift the order.
+    * Once you are done, click “Finish Edit”
+2. Adding more sessions (if required)
+    * If your server code has more than one session, click “Add Session” and repeat the instructions above until you have created all the sessions needed
+3. Click the “Protocols” button to move to the next page.
+
+**Protocols Page**
+Unless you are creating a complex set of server codes for a large study, you will only require one protocol. Follow the instructions below.
+
+1. Click the Pencil icon next to Protocol 1
+2. Edit the name to be the title of your server code.
+3. Edit the description to briefly describe what your server code consists of.
+4. If you have more than one session, add in the rest.
+    * Click the “Add Session” button and select the appropriate session from the drop down.
+    * Repeat until you have added in all sessions. DO NOT touch the “How Many” section.
+    * If done properly, your protocol should include all the sessions you previously created in successive numerical order.
+
+> Note: Contrary to what the portal says, adding in the same sessions multiple times DOES NOT work. This is why, during your Session creation, you were instructed to create separate sessions even if they are the exact same.
+
+5. Once done, click “Finish Edit”, and then click “Conditions” to move to the next page
+
+**Conditions Page**
+1. Click on the Pencil icon next to “Code 0”
+2. In the server code box, delete “code0”, and enter in your own server code in all lower-case, with no spaces.
+3. Add in a short description of your server code.
+4. IF your server code includes auditory tasks, check off “Require Max Volume”
+5. Click “Finish Edit”
+6. Click “Submit”
+
+## Post-Server Code Creation
+After you have created your server code, there are a few things you must do.
+
+1. Confirm your server code was created.
+    * Under the Server Code page of the portal, click “View Codes”
+    * Go to the last page and check that your server code now appears.
+2. Confirm that your server code works as intended.
+    * Download BGC Next and play through your ENTIRE server code to confirm that there are no bugs and there were no issues during its creation.
+3. On AWS, open up the server code’s Upload Directory and check that all the logs were created and uploaded without issue.
+4. Once you have confirmed it works as intended, add it to the Master BGC Science Server Code list.
+    * **Column A:** Enter the date you created it
+    * **Column B:** Enter the study or who it was created for
+    * **Column C:** Indicate whether it is for an active study or if it is a test code
+    * **Column D:** Enter the study date range or indicate it is a test code
+    * **Column E:** Enter in your server code
+    * **Column F:** Describe the components of your server code (how many sessions/what is in each session)
+    * **Column G:** Enter in the server code’s Upload Directory.
+
+
+
