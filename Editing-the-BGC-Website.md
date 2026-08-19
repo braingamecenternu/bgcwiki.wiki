@@ -100,3 +100,88 @@ Anchor Links
 Anchor links function similarly to URLs, and allow for hyperlinking to navigate within pages to specific modules. To create an anchor link for a module (allowing it to be hyperlinked to), open the module’s settings. Then, click on “Advanced” and select the “CSS ID & Classes” dropdown. In the CSS ID area, type in a brief and relevant tag to be the module’s hyperlink.
 
 <img width="557" alt="Screenshot 2024-12-10 at 1 51 09 PM" src="https://github.com/user-attachments/assets/30e15007-7a18-4739-9bc9-82a5fd939689">
+
+# Creating a Newsletter
+The newsletter follows a very specific template and involves specific formatting across modules, rows, and even by device size. Additionally, it requires components to be edited that are not usually touched during normal website maintenance. As such, its **extremely** important that you follow the directions below exactly as they are given. Not doing so may result in your newsletter or possibly an entirely different page on the website to break or change in formatting or content without your knowledge. Do not create a newsletter page until you are comfortable with editing general page elements and anchor links.
+
+## Starting Up
+1. Open Wordpress to Pages and click Add Page
+2. Add in your Newsletter title, following the template of `(Season Year Newsletter)`
+3. Click "Use Divi Builder"
+4. Click "Browse Layouts"
+5. Select "Your Saved Layouts" from the top
+6. Click on "Newsletter Template" and click the blue button that says "Use This Layout"
+7. After loading your page should fill with the newsletter template
+
+## Editing the Newsletter
+Follow the steps below in the order shown.
+
+### Before Beginning, Know That...
+* The newsletter page is split into a few sections
+    * Normal Section (Blue): Title, Excerpt, and Table of Contents (Page Header)
+    * Special Section (Yellow): Newsletter Blog Header
+    * Normal Section (Blue): Newsletter Body
+* Text that needs to be changed in the template is surrounded by brackets
+* If you mess up a module, row, or section’s formatting, **add a new section** from your library (either Body, Page, or Blog Header), and either delete the previous section and restart, or delete the specific row/module at drag in the unedited version to start fresh. Do this to retain the exact formatting, which can be quite temperamental.
+
+### Step 1: Title and Excerpt
+1. **Title**: 
+    * Main Text: Change the Season
+    * Badges Text: Change the Season and Year
+2. **Excerpt**:
+    * Replace the text to be relevant
+3. **Author Section**:
+    * Change the date following the format provided
+4. **Table of Contents**:
+    * Skip. You will come back to this later.
+
+### Step 2: Newsletter Header
+1. **Left column**:
+    * Change date following the format provided
+2. **Right column**:
+    * Change the volume number
+
+### Step 3: Newsletter Body
+1. A few subsections have been created, but if more are needed, duplicate rows or modules within the body as needed to retain formatting.
+2. All subsections in the body need to be fully edited EXCEPT the donation section and the logo below it
+
+### Step 4: Table of Contents
+1. The TOC should hyperlink to each section header. To do this, first you will need to create anchors on each section header
+    * For each header, click on gear icon of the module (or row for staff spotlights).
+    * Within the settings pop-up, click on the Advanced tab
+    * Click the CSS ID & Classes dropdown
+        * Under CSS ID, type in: `seasonYY-header-title` (E.g., spring26-staff-spotlight-am, summer26-donate)
+        * _Note: Each CSS ID should be unique_
+2. Once you’ve attached a CSS ID to each section, head back to the Table of Contents module and edit the text to match the section headers
+    * Then, one-by-one, highlight the text, click the chain icon to insert a link, and in the url area, type a **#** followed by the relevant CSS ID.
+
+### Step 5: Publishing Your Page and Final Edits
+1. Once you have finished editing your page, click publish at the bottom right corner of the page.
+2. Return to your Wordpress Dashboard and click on Pages. Find your page and click Edit.
+3. In the right-side column, edit the following:
+    * **Excerpt**: Paste in the newsletter’s excerpt (that you wrote below the title)
+    * **Slug**: Your slug should already say /season-year-newsletter. If it doesn’t, edit it so that it does
+    * **Parent**: Select Newsletter Landing Page from the dropdown
+4. Click Save at the top right corner
+
+### Step 6: Create a "Post" Version
+Only move onto this step after your page has been finalized, received approval, and nothing will be changed.
+
+1. On the Wordpress dashboard, select "Posts"
+2. At the top of the page, click Add Post and edit the following:
+    * **Title**: Title your post: Season Year Newsletter Post
+    * **Set Featured Image**: Add in a relevant image from your newsletter here
+    * **Excerpt**: Paste in the same excerpt as you did on your page
+    * **Status**: Published
+    * **Publish**: Set the date to be the same as whatever date you wrote on the newsletter
+    * **Slug**: Make sure the slug is /season-year-newsletter-post
+    * **Discussion**: Closed
+    * **Point this Content To**: Custom URL
+        * Paste in the link to the actual newsletter page you just created
+    * **Open in New Tab**: Toggle on
+    * **Categories**: Newsletter
+3. Once done, click the Publish button on the top of the screen.
+4. Head to the [Newsletter](https://bgc.provost.northeastern.edu/newsletter/) page on the website and confirm that your new post has taken the "Featured" spot, and the older newsletter article has moved to Archives.
+5. Once confirmed, you're done!
+
+
