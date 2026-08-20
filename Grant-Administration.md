@@ -14,9 +14,8 @@ Once your draft is complete, Aaron and Susanne will review it and provide the ne
 
 We have a number of clinical registrations that are currently in data collection or completed. Below are the links to the registrations: 
 
-### Auditory Training 
- 
-* Following the Sound of Music: Comparing the Effects of Music vs. Non-Music Based Interventions on Auditory and Cognitive Processing in Older Adults (SOM): [Coming soon](https://docs.google.com/document/d/1q-a7SDDCva5mhGebON4aoI0kTxWxqOwAkCzQY42xja4/edit?usp=sharing)!
+### Auditory Training  
+* [Following the Sound of Music: Comparing the Effects of Music vs. Non-Music Based Interventions on Auditory and Cognitive Processing in Older Adults (SOM)](https://clinicaltrials.gov/study/NCT07772765?titles=following%20the%20sound%20of%20music&viewType=Card&rank=1)
 * [Mediators and Moderators of Auditory Training (MAMAT)](https://clinicaltrials.gov/study/NCT06812273)
 
 ### Executive Functioning Training
