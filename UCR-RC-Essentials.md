@@ -542,17 +542,19 @@ Non-Psychology majors may be enrolled in PSYC096 or PSYC197 with the approval of
 The last day to enroll in courses is Friday of the second week of the quarter. Submitting enrollment requests to the enrollment manager after the deadline will result in the need for the RA to file a petition to “Late Add” the lab for course credit. It is the RA’s responsibility to file the petition to their academic advisor and have the advisor contact you if your approval is needed.
 
 ### Enrollment During Summer Quarter
-Contrary to Fall-Spring quarters where a staff member enrolls RAs via email, RAs enroll themselves for units leading up to the Summer quarter. This still requires some direction from staff. You’ll need to send RAs an email with the relevant links and information they’ll need to enroll. The templates will vary depending on whether they are a [returning RA](https://docs.google.com/document/d/1pKX3hvcRRM5E12ZJjKS0zEzne5bkx9bFEhORYFVDLyc/edit#bookmark=id.dr2eg77vtuq1) or whether they are a [new hire](https://docs.google.com/document/d/1pKX3hvcRRM5E12ZJjKS0zEzne5bkx9bFEhORYFVDLyc/edit#bookmark=id.x4p9m1z3bt7f). 
+Contrary to Fall-Spring quarters where a staff member enrolls RAs via email, RAs enroll themselves for units leading up to the Summer quarter. This still requires some direction from staff. You’ll need to send RAs an email with the relevant links and information they’ll need to enroll. The templates will vary depending on whether they are a returning RA or whether they are a new hire.
 
-Make sure you are sending the right link on the [summer enrollment website](https://summer.ucr.edu/enrollment) as it may be updated each new summer quarter. To find the link to the form, go to the enrollment website and look for the psychology department hyperlink under “Clear Prerequisites”
+[UCR Summer Enrollment Email Templates](https://docs.google.com/document/d/1pKX3hvcRRM5E12ZJjKS0zEzne5bkx9bFEhORYFVDLyc/edit?tab=t.0)
 
-From there, you should be able to access the form and send that link to the RAs. This link can be accessed by clicking on the blue box “submit enrollment request form”.
+Make sure you are sending the right link on the summer enrollment website as it may be updated each new summer quarter. To find the link to the form, go to the enrollment website and look for the psychology department hyperlink under “Special Study Enrollment”. From there, you should be able to access the form and send that link to the RAs.
 
-Units and hours worked will also vary based on what session they are enrolling in. If an RA is enrolling in Session A (first 5 weeks of summer quarter), or Session B (last 5 weeks of the quarter), they will need to work double the amount of hours per unit. For example, if they are enrolling in 3 units, they will need to work 18 hours per week (9 x 2). If an RA enrolls in session F (full quarter), they do not need to work double the hours per unit. 
+Units and hours worked will also vary based on what session they are enrolling in. If an RA is enrolling in Session A (first 5 weeks of summer quarter), or Session B (last 5 weeks of the quarter), they will need to work double the amount of hours per unit. For example, if they are enrolling in 3 units, they will need to work 18 hours per week (9 x 2). If an RA enrolls in session F (full quarter), they do not need to work double the hours per unit.
 
-Once an RA submits the enrollment request form, they will receive a confirmation email. Have them forward you this email as you will need to refer to it when submitting grades at the end of the quarter. Submitting grades works similarly to other quarters. Aaron may reach out to confirm enrollment of RAs who request. You can confirm with him by referring to these forwarded emails
+Once an RA fills out the form, a notification to approve their enrollment will be sent to Aaron.
 
-For a more detailed guide/video walkthrough, view Cindy’s enrollment walkthrough video [here](https://drive.google.com/file/d/1l9sJuxapU6QWBCGram65qxIg-WOjd3du/view?usp=drive_link).
+Note: If an RA made an incorrect request, they will instead receive an email from the department with the error and the suggested correction. This usually occurs because an RA already enrolled in the maximum number of units for a course, or they enrolled in a course they are ineligible for. The RA should review the Reviewers Comments and, if they agree to the suggested solution, they reply back letting them know they should proceed. If they have any questions or concerns, they should reach out to their advisor.
+
+Once Aaron approves their form, or an RA accepts the revision to their form, the department will begin enrolling the RA in the requested courses, and they should see it populated in their degree audit within 1-3 days. They will receive a confirmation email which they should forward to you to refer to it when submitting grades at the end of the quarter. Submitting grades works similarly to other quarters.
 
 
 # Wi-Fi Setup Protocol
