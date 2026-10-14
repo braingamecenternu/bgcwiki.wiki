@@ -1,5 +1,27 @@
-# Hurtig 
+# Bullpen Access 
 
+The bullpen is located on the 6th floor of ISEC and can be accessed through ISEC660. Entry requires a key, which is your NU ID card. Paid staff members—such as ARCs, Co-ops, RTs, Programmers, and Post-Docs—as well as graduate students, can request bullpen access by reaching out to Vy, Zero, or Audrey. Non-co-op student staff (e.g, ARCs, programming interns) are provided access by semester due to the volume and turnover. Co-ops are provided access for the duration of their co-op.
+
+Please note that undergraduate students (RAs) must always be supervised by a staff member and are not permitted access to the bullpen without supervision. However, RAs can utilize the hoteling desks available for their work. Hoteling desks have a pink number label on them.
+
+## Requesting Desks in the Bullpen
+
+Upon the arrival of a new staff member, desks in the bullpen can be requested for paid staff and graduate students by:
+* Email Greg Cloutier (g.cloutier@northeastern.edu) with the name of the individual and their start date. 
+     * We should also be informed of long-term visitors who will require a workstation.
+* Please include the types of research they will be participating in so they may be assigned the appropriate compliance training in SciShield
+     * For Example: Greg will be working with biohazards, EEG, and MRI scanning; or none of those
+* Individuals will not be provided access to the bullpen or CBH rooms until they have completed the required training:
+     * Compliance training in SciShield as appropriate
+     * EEG Training, Biohazard room training, or VO2 max training with Greg.
+* Once individuals have completed all training, they may have access to the bullpen and pertinent study rooms
+* Undergrads are not provided assigned seats, paid or volunteer, if they are not on co-op within the Institute
+They may utilize vacant hoteling desks, which are first come, first serve.
+
+Procedure for turning over desks during off-boarding:
+* When a staff member leaves or a co-op ends, send Greg an email indicating that the individual has left
+* Please include the desk number that they were sitting in
+* All desks with individuals departing will be released and placed back in inventory to be assigned to others who join respective labs in the Institute
 
 
 # Events 
