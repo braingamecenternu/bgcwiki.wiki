@@ -98,29 +98,7 @@ These are common questions / comments participants may ask after completing the 
 
 # Participant Parking @ NU Boston
 
-Participant parking is provided on a case-by-case basis and must be approved by the PI(s) for each study. Parking is not automatically granted to participants.
-
-MarsParc offers parking coupons that may be used at the Gainsborough Parking Garage. Coupons are typically sold in bundles of five, with each coupon valued at $31.
-
-## Purchasing Parking Coupons
-
-Parking coupons can be purchased in person by lab staff at the Customer Service Office for Northeastern parking facilities:
-
-* Location: 10 Gainsborough Street, Boston, MA 02115
-* What to bring: Your Northeastern Faculty ID and a credit card
-
-At the office, request the number of coupons you wish to purchase and present your Faculty ID at the time of purchase.
-
-## Distributing Parking Coupons to Participants
-When an in-person participant arrives at a campus parking facility, they must take a parking ticket at the entry gate.
-* Meet the participant at the parking garage and walk with them to the lab.
-* After the session is complete, provide the participant with a parking coupon and let them know their parking will be validated.
-* Remain available at the garage in case the participant needs assistance when exiting.
-To exit the facility, the participant must:
-1. Scan their original parking ticket, and
-2. Scan the parking coupon provided.
-
-Parking coupons are valid for up to 24 hours and expire immediately once redeemed.
+Parking procedures are outlined in the documents below. The [internal guide](https://docs.google.com/document/d/1umtTBZN183gVMBkY7iB8JSnHcHq7g5jNhK6W-I0RQ7Y/edit?tab=t.0) outlines how a lab member should greet a participant or guest. The [visitor parking procedures](https://docs.google.com/document/d/1glm-3emWtuGgCRO9lSqz1OprqJhdJXl6KxgvFAek-VU/edit?usp=sharing) give the visitor instructions on how and where to park.
 
 # Recruitment Databases & Efforts
 
