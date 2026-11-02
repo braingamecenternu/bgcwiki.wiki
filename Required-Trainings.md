@@ -17,16 +17,6 @@ To complete these trainings, follow the instructions at the bottom of [this page
 5. Good Clinical Practice (GCP): GCP- Social and Behavioral Research Best Practices for Clinical Research
 6. NIO Researcher CITI Training: No
 
-# SciShield
-Any employee who works out of ISEC is required to complete SciShield training. 
-
-To receive access to the training, send your NU ID to Zoe Primack or Audrey Carillo, who will coordinate with Gregory Cloutier to get you enrolled. Also indicate if you will be working with MRIs. If working with MRIs, complete the additional “Working with High Magnetic Fields” training. We fall under Schematic "A" which would be general laboratory safety for everyone in CBH who will not be doing biological sampling or MRIs. You must complete 2 trainings: 
-
-1. Fundamentals of Laboratory Safety 
-2. Orientation for Labs, Makerspaces, and Studios
-
-To complete these trainings, follow the instructions at the bottom of [this page](https://drive.google.com/file/d/1oFopNdmPHJHalQf6EJBXjb_I49k4apuW/view?usp=drive_link). Once completed, download and send the certificates to bgc@northeastern.edu.
-
 # MoCA
 The MoCA (Montreal Cognitive Assessment) is an assessment used by our lab to determine eligibility for many of our older adult studies. To administer this assessment, you will first need to take a course and receive your certification.
 
