@@ -182,6 +182,9 @@ To recruit participants for R21 HIV study (grad student: Morgan, study lead: Vy)
 ### Recruitment Protocol 
 Refer to the [Recruitment Protocol](https://docs.google.com/document/d/1SEXkTOag01xyBKOFcYi3rQQDChX2g2l-XmfCtZDE36A/edit?usp=sharing) on how to help find and identify potential recruitment events, organizations, and contacts for the recruitment tracking sheets. All of our recruitment-related sheets are stored in this protocol.
 
+### Tracking Enrollment 
+Each clinical trial uses [this](https://docs.google.com/spreadsheets/d/1qC1JiIcAQ02d7iV-5LqRP5YQh0IWIGDwh1X7IoYpEXA/edit?usp=sharing) template to track recruitment outcomes. These graphs are presented in weekly staff meetings and individual study meetings. 
+
 # Working with challenging participants 
 coming soon from vy :) 
 
