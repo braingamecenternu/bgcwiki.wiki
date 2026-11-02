@@ -1,37 +1,6 @@
-# Bullpen Access 
+# Hurtig Lab Space and Procedures
 
-The bullpen is located on the 6th floor of ISEC and can be accessed through ISEC660. Entry requires a key, which is your NU ID card. Paid staff members—such as ARCs, Co-ops, RTs, Programmers, and Post-Docs—as well as graduate students, can request bullpen access by reaching out to Vy, Zero, or Audrey. Non-co-op student staff (e.g, ARCs, programming interns) are provided access by semester due to the volume and turnover. Co-ops are provided access for the duration of their co-op.
-
-Please note that undergraduate students (RAs) must always be supervised by a staff member and are not permitted access to the bullpen without supervision. However, RAs can utilize the hoteling desks available for their work. Hoteling desks have a pink number label on them.
-
-## Requesting Desks in the Bullpen
-
-Upon the arrival of a new staff member, desks in the bullpen can be requested for paid staff and graduate students by:
-* Email Greg Cloutier (g.cloutier@northeastern.edu) with the name of the individual and their start date. 
-     * We should also be informed of long-term visitors who will require a workstation.
-* Please include the types of research they will be participating in so they may be assigned the appropriate compliance training in SciShield
-     * For Example: Greg will be working with biohazards, EEG, and MRI scanning; or none of those
-* Individuals will not be provided access to the bullpen or CBH rooms until they have completed the required training:
-     * Compliance training in SciShield as appropriate
-     * EEG Training, Biohazard room training, or VO2 max training with Greg.
-* Once individuals have completed all training, they may have access to the bullpen and pertinent study rooms
-* Undergrads are not provided assigned seats, paid or volunteer, if they are not on co-op within the Institute
-They may utilize vacant hoteling desks, which are first come, first serve.
-
-Procedure for turning over desks during off-boarding:
-* When a staff member leaves or a co-op ends, send Greg an email indicating that the individual has left
-* Please include the desk number that they were sitting in
-* All desks with individuals departing will be released and placed back in inventory to be assigned to others who join respective labs in the Institute
-
-
-# Events 
-
-* CAMD Co-Op Expo typically takes place early each semester. It is highly encouraged that our current co-op students attend, so attendees can hear directly from their peers.
-* [Showcase of Opportunities for Undergraduate Research and Creative Endeavor (Source)](http://undergraduate.northeastern.edu/research/news/source2024/) typically takes place early in the Fall semester. We submit applications for both the BGC and SMC events. RTs and programmers represent the BGC table, while grad students and post-docs manage the SMC table. Our applications from 2024 can be found [here](https://docs.google.com/document/d/1EZahzYyeZoTeNHsPJdFFzNXOFXGQqTxa93KMAcWdUAE/edit).  
- 
-# Lab Space
-
-* Refer to the [lab space protocol](https://docs.google.com/document/d/1CxYiDJ4rA2OthPBFF7YWH8nrNIxaB-3gBrzXiNajY1s/edit?usp=sharing) for information about Hurtig, ISEC, and Skedda. 
+Our entire lab has moved to Hurtig Hall. Use the [BGC Space Map](https://drive.google.com/file/d/1aa6l_TWBunroDVQ3BHcNPs_KnQAayzTZ/view?usp=sharing) to find your way around and see how the rooms are set up. Refer to the [lab space protocol](https://docs.google.com/document/d/1CxYiDJ4rA2OthPBFF7YWH8nrNIxaB-3gBrzXiNajY1s/edit?usp=sharing) for a more specific guide about how our space is allocated, opening and closing procedures, and how to request keys. 
 
 ## Name Tags
 
@@ -45,23 +14,11 @@ Staff members running in-person studies or interacting with participants must we
 
 ### Cleaning Procedures 
 
-RTs and ARCs are responsible for cleaning the lab coats on a bi-weekly basis. Any Lab coats that need to be washed should be done so at 12:40 PM every Thursday. RTs at SMC meetings can help set laundry to dry after 1:00 PM. Washer and dryer facilities are available for us to use in ISEC 6th floor in the bullpen, room 660C. You must have card access to enter the bullpen. If you do not have card access but have been assigned to help with laundry, please slack any RT.
-<br>   <img width="350" alt="Screenshot 2024-12-16 at 10 19 10 AM" src="https://github.com/user-attachments/assets/5c81c8a1-0c1d-4c6c-8de6-fcf37f580878" />
-<img width="350" alt="Screenshot 2024-12-16 at 10 19 25 AM" src="https://github.com/user-attachments/assets/923fec91-f388-40dc-add1-6c2e5dd1d01b" />
+RTs and ARCs are responsible for cleaning the lab coats on a bi-weekly basis. More information about how to wash lab coats is to come.
 
-Detergent is at Zoe’s ISEC desk in the bottom cabinet - Desk #76
-<br>   <img width="300" alt="Screenshot 2024-12-16 at 10 20 11 AM" src="https://github.com/user-attachments/assets/d79f26c2-a648-4fa5-b02b-55250a826b06" />
+## Requesting Keys
 
-### Washer and Dryer Cycles 
-**For Washing:** Press Power, then select → Delicates → 2nd Lowest Temp → 2nd Lowest Spin → 2nd Lowest Soil → Start  
-**For Drying:** Press Power, then select → Delicates → 2nd Lowest Temp → 3rd Lowest Dry Level → 2nd Lowest Time Dry → Start
-<br>   <img width="400" alt="Screenshot 2024-12-16 at 10 25 42 AM" src="https://github.com/user-attachments/assets/66084570-3fb5-4118-800f-a9f2af03a94c" />
-
-## Hurtig
-
-### Requesting Keys
-
-If you require keys to Hurtig's lab space, first receive permission from the Hurtig lab manager, Zoe Primack. Zoe will check with Andres to see if we already have keys made. Once approved, you can submit a key request via a work order. Log in to Northeastern’s Employee Hub, navigate to the “Resources” section, and search for “[Work Request](https://service.northeastern.edu/facilities?id=sc_cat_item&sys_id=5a565f8187e64d50d9b1dc6d3fbb35f4).” Ensure that you have entered the information below into their respective fields:
+If you require keys to Hurtig's lab space, first receive permission from the Hurtig lab manager, Morgan Gomez. Morgan will check with Andres to see if we already have keys made. Once approved, you can submit a key request via a work order. Log in to Northeastern’s Employee Hub, navigate to the “Resources” section, and search for “[Work Request](https://service.northeastern.edu/facilities?id=sc_cat_item&sys_id=5a565f8187e64d50d9b1dc6d3fbb35f4).” Ensure that you have entered the information below into their respective fields:
 * **Problem Type:** Locks, Keys, and Card Access
      * **Subcategory:** Key/Core Requests
 * **Campus:** Boston Campus
@@ -79,15 +36,15 @@ Once ready keys can be picked up from Andres at Richards Hall 135A.
 
 ### Returning Keys
 
-Hurtig lab keys should be returned **on** or **before** your final day with the lab. Keys can be returned by dropping them off to Andres in his office located in Richards Hall Room 135A.
+Hurtig lab keys should be returned **on** or **before** your final day with the lab. Keys can be returned by dropping them off to Morgan in her office located in Hurtig Hall Room 102B.
 
-### Hurtig Lab Wifi
+## Hurtig Lab Wifi
 
 The Brain Game Center has a dedicated WiFi account accessible on Boston campuses. To connect, select the eduroam network and log in with the credentials stored under “Northeastern BGC WiFi” in NordPass. All lab devices should use this account for network access.
 
 ## Work Orders Protocol for Hurtig 
 ### Non-Emergency Work Orders
-Occasionally, issues arise in the lab that require repair through the appropriate university channels. To address these, we can submit a work order for the necessary repairs. Please note that work orders should only be submitted by the Hurtig Manager (currently Zoe). To help Zoe submit the order efficiently, gather as much detailed information about the issue as possible.
+Occasionally, issues arise in the lab that require repair through the appropriate university channels. To address these, we can submit a work order for the necessary repairs. Please note that work orders should only be submitted by the Hurtig Manager (currently Sophie). To help Sophie submit the order efficiently, gather as much detailed information about the issue as possible. Check [Hurtig: Wish List & Work Orders](https://docs.google.com/spreadsheets/d/1mWRUKVhMmOjkzmfdwAPJyw7bApunfwqy48jv_y5vVV8/edit?usp=sharing) for items and work orders that lab members request. 
 
 You will need:
 > Name submitted by and request for
@@ -100,16 +57,60 @@ You will need:
 > <br>Description of issue or request (include specifics about the issue and exactly what is occurring)
 > <br>Attach any relevant documents (pictures of the relevant item/room are often helpful) 
 
-The Hurtig Lab Manager will create a draft of a work order and have it approved by Audrey. To submit a work order, select the appropriate submission ticket from [this link](https://pref.northeastern.edu/customer-service/) and update the Work Order Tracker on Google Drive ensuring all sections are properly completed. If you haven't received a response within one week, please follow up for an update. Additionally, ensure the Work Order Tracker is kept up to date with any new developments or changes.
+The Hurtig Lab Manager will create a draft of a work order and have it approved by Morgan. To submit a work order, select the appropriate submission ticket from [this link](https://pref.northeastern.edu/customer-service/) and update the Work Order Tracker on Google Drive ensuring all sections are properly completed. If you haven't received a response within one week, please follow up for an update. Additionally, ensure the Work Order Tracker is kept up to date with any new developments or changes.
 
 ### Emergency Work Orders
 If this is an emergency work order request (e.g., elevator entrapments, smell of gas, flooding, lockouts, power outages), dial 617-373-2754. 
 For more information about work orders, visit https://housing.northeastern.edu/work-requests/
 
+## Hurtig Mail/Package Receiving Protocol
+The purpose of this protocol is to streamline the handling and delivery of mail and packages to ensure timely distribution and reduce the burden on staff. If concerns arise regarding the protocol at any time, please let your supervisors (i.e, PIs + Audrey) know immediately. 
+### Procedures
+**1. Initial Receipt of Mails/Packages**
+   * ALL incoming mail and packages will be delivered to the mail room on the first floor of Hurtig Hall Room 102.
+   * In Workday, our shipping address should be 102 Hurtig Hall. 
+
+**2. Accessing Packages in the Hurtig Hall Room 102**
+* During Working Hours (9AM - 5PM)
+    * RTs are responsible for collecting packages. 
+* After Hours
+    * Susanne and Aaron are the only ones authorized to have keys and must not hand them to others.
+    * They can grab the packages if needed urgently.
+
+**3. Package Distribution**
+* Once a package is received, RTs will determine the final destination of the packages:
+    * To a staff member that ordered the item 
+    * Expensive / High-priority items that do not have a planned location, can be placed in Aaron’s office until it is known where they will be stored.
+* Packages should be distributed to their intended locations within **one working day**.
+    * If one working day is not feasible (e.g., the package arrives at 4:30pm and you end your day at 5pm), they can be stored in Aaron’s office for an extra day if needed. 
+
+**4. Responsibilities**
+* RTs
+    * Grab packages from mailroom as needed
+    * Distribute packages 
+    * Take photos of package contents and send them to RT Slack channel for inventorization
+* Aaron and Susanne:
+    * Notify RTs of packages in mailroom
+    * Collect packages from the mailroom during non-working hours if needed.
+
+**Key Points**
+* Timely and efficient distribution of packages is crucial.
+* Aaron’s office is used as a staging ground when necessary.
+* Security and access to mailroom keys must be strictly controlled.
+* The protocol aims to reduce staff burden in Hurtig.
+
+
+## Receiving oversized items
+
+The shipping address should be entered as: **1 Marbury Terrace Jamaica Plain, MA 02130**. By using this address, the oversized item will be delivered to the [Northeastern University Warehouse](https://pref.northeastern.edu/transportation/). Once the item arrives, coordinate with the Transportation team regarding the delivery location within Hurtig Hall. To arrange this, you can contact Work Control at (617) 373-2754 or submit a [work request](https://pref.northeastern.edu/transportation/) in advance of your delivery. 
+
+> Note: This information was provided by Joseph Roffi (jo.roffi@northeastern.edu) on 7/22/24
  
 # Purchasing
 
 Northeastern faculty and staff sometimes must buy goods or services for work-related purposes. Northeastern’s preferred channel for purchasing goods or services is through Intellibuty connected to Workday. 
+
+Lab members use [BGC/SMC Lab Purchasing Requests](https://docs.google.com/spreadsheets/d/1Zq_Jc2OoHPZGBIiriTr14nKuberRLfTWRz_pa8hDNqo/edit?usp=sharing) to request items. A designated RT reviews these requests weekly and forwards them to Morgan and Audrey for approval. 
 
 ## Purchasing Manual
 
@@ -123,10 +124,9 @@ exempt for certain other states. If the state is not listed on the below linked 
 To receive tax exempt status, vendors typically require, the [Northeastern Tax Exempt Determination Letters](https://finance.northeastern.edu/wp-content/uploads/Northeastern-Tax-Exempt-Determination-Letters.pdf) and the status specific forms. For example, Massachusetts requires: [ST-2 Form (Massachusetts)](https://finance.northeastern.edu/wp-content/uploads/ST-2-Form.jpg) and [ST-5 Form (Massachusetts)](https://finance.northeastern.edu/wp-content/uploads/st5_signed_040821.pdf).
 
 ## Subject Payment Request Coordination
-This manual outlines recurring responsibilities payment coordinators and study leads should keep in mind to ensure participants are compensated in a timely manner. You can read it [here](https://docs.google.com/document/d/1feNky0LWIMvi0RSJCgDCfsF_6cZSDipx1zy9mTZBfCI/edit?tab=t.0#heading=h.qvvkbd4st8nf) to learn where payment request forms are found and how requests are done.
+This manual outlines recurring responsibilities payment coordinators and study leads should keep in mind to ensure participants are compensated in a timely manner. You can read it [here](https://docs.google.com/document/d/1XNP7iHbGF_j0HJTNgAOm9OMyiytbcr-JnjfWlfG4Ows/edit?usp=sharing) to learn where payment request forms are found and how requests are done.
 
-# Shipping & Receiving 
-## Shipping Packages out of NU
+# Shipping Packages out of NU
 We can ship packages through the mailroom in the Columbus Place Building using USPS or UPS. Please follow these steps:
 1. Download and fill out the [NU Mail Requistion Form .pdf](https://drive.google.com/file/d/1lSfE_KlnCL3CEID-NtqLCL3NcqfD4hqV/view?usp=drive_link) with the requested information. The department should be Psychology. The index code will depend on the fund we are using for this and Audrey can provide this. The mail stop should be ISEC 129. The name should be Aaron Seitz. Check United Parcel for UPS with ground shipping unless urgent, but consider the cost when doing this. \
 2. Email the Mail Requisition Form to [universitymailservices@northeastern.edu](mailto:universitymailservices@northeastern.edu) and [ja.foster@northeastern.edu](mailto:ja.foster@northeastern.edu) with a cc to [Vy](v.ngo@northeastern.edu) and [Audrey](a.carrillo@northeastern.edu). Indicate that we would like to ship a package and include the recipient's name, Address, phone number, and the ETA of when the package will be dropped of at the Renaissance Park Building. 
@@ -134,66 +134,9 @@ We can ship packages through the mailroom in the Columbus Place Building using U
 8th. Floor Boston, MA 02120
 > Note: The mailroom provides boxes and mailing bubbles if needed, but we should generally use our own shipping supplies unless it’s urgent and we are out. 
 
-## Creating Return Labels
+### Creating Return Labels
 
 Follow this [guide](https://docs.google.com/document/d/1DUK_dig5zs78ZL98xqJ35z6Ke34_zZJQvHY2o6SxTQA/edit?usp=sharing) to create a return label. 
-
-## ISEC Mail/Package Receiving Protocol
-The purpose of this protocol is to streamline the handling and delivery of mail and packages to ensure timely distribution and reduce the burden on staff, particularly in ISEC. Staff should be mindful of the burden we place on ISEC and report any issues promptly to their supervisors. If concerns arise regarding the protocol at any time, please let your supervisors (i.e, PIs + Audrey) know immediately. 
-### Procedures
-**1. Initial Receipt of Mails/Packages**
-   * ALL incoming mail and packages will be delivered to the bullpen area where RTs (i.e., Zero and Vy) are stationed.
-* An RT on shift in the bullpen must sign for all incoming packages to acknowledge receipt. You will need your NU ID to sign for packages.
-* If a delivery attempt is unsuccessful (i.e., RT is not there to sign), then mail staff will try again the next day.  
-    * Oftentimes, Joe will send out an email to all PIs and RTs informing that we have a package, and ask for a time when an RT is in the bullpen to make a delivery. When Joe sends out the email, an RT should reply to him with a time frame when they will be available to receive the package at the bullpen.
-
-**2. If unable to deliver package(s) after two attempts to the Bullpen:**
-* The package(s) will be held in the mailroom located in 129 ISEC and Aaron and / or Susanne will receive a photograph of the package(s) via email.
-* Aaron and / or Susanne will notify RTs of package(s) in the mail room.
-* Packages should be collected from the room by the next day.
-
-**3. Accessing Packages in the Mailroom (129 ISEC)**
-* During Working Hours (9AM - 5PM)
-    * An RT should find Joe to open the mailroom door
-* After Hours
-    * Susanne and Aaron are the only ones authorized to have keys and must not hand them to others.
-    * They can grab the packages if needed urgently.
-
-**4. Package Distribution**
-* Once a package is received, RTs will determine the final destination of the packages:
-    * Hurtig
-    * To a staff member that ordered the item 
-    * Expensive / High-priority items that do not have a planned location, can be placed in Aaron’s office until it is known where they will be stored.
-* Packages should be distributed to their intended locations within **one working day**.
-    * If one working day is not feasible (e.g., the package arrives at 4:30pm and you end your day at 5pm), they can be stored in Aaron’s office for an extra day if needed. 
-
-**5. Responsibilities**
-* Bullpen Staff (Zero, Vy):
-    * Sign for incoming packages in the bullpen
-    * Grab packages from mailroom as needed
-    * Distribute packages 
-    * Take photos of package contents and send them to RT Slack channel for inventorization
-* Aaron and Susanne:
-    * Notify RTs of packages in mailroom
-    * Collect packages from the mailroom during non-working hours if needed.
-* Joe
-    * Provide access to the mailroom during working hours.
-
-**Key Points**
-* Timely and efficient distribution of packages is crucial.
-* The bullpen acts as the central point for initial package handling.
-* Aaron’s office is used as a staging ground when necessary.
-* Security and access to mailroom keys must be strictly controlled.
-* The protocol aims to reduce staff burden and address high burnout rates in ISEC.
-
-
-## Hurtig 
-Generally, we do not ship directly to Hurtig. However, there are some exceptions such as delivery of oversized items.
-### Receiving oversized items
-
-The shipping address should be entered as: **1 Marbury Terrace Jamaica Plain, MA 02130**. By using this address, the oversized item will be delivered to the [Northeastern University Warehouse](https://pref.northeastern.edu/transportation/). Once the item arrives, coordinate with the Transportation team regarding the delivery location within Hurtig Hall. To arrange this, you can contact Work Control at (617) 373-2754 or submit a [work request](https://pref.northeastern.edu/transportation/) in advance of your delivery. 
-
-> Note: This information was provided by Joseph Roffi (jo.roffi@northeastern.edu) on 7/22/24
 
 ## International Shipping at NU
 
@@ -269,6 +212,13 @@ Use this [manual](https://docs.google.com/document/d/1lMDrAqzzSAPuCHTzecA_SdIcYc
 
 If we accept an RA that is not affiliated with NU, we will need to request an NU-sponsored account through [this](https://service.northeastern.edu/tech?id=sc_cat_item&sys_id=9cb901bb87cf25d011b72fc5dabb35de) link. Sponsor is Morgan Gomez. The end date will be a year from the start date. Role is sponsored staff for an ARC or "grad research assistant" for an RA.
 
+Refer to this [RA Welcome Packet](https://docs.google.com/document/d/1bfCUtNHnC-Ej8CnPrYHTyDEDYTKFAcvOtqUJc7UT4hw/edit?usp=sharing) when onboarding new RAs. 
+
 # Participant Parking
 
 Parking procedures are outlined in the documents below. The [internal guide](https://docs.google.com/document/d/1umtTBZN183gVMBkY7iB8JSnHcHq7g5jNhK6W-I0RQ7Y/edit?tab=t.0) outlines the procedures for a lab member to greet a participant or a guest. The [visitor parking procedures](https://docs.google.com/document/d/1glm-3emWtuGgCRO9lSqz1OprqJhdJXl6KxgvFAek-VU/edit?usp=sharing) give the visitor instructions on how and where to park.
+
+# Events 
+
+* CAMD Co-Op Expo typically takes place early each semester. It is highly encouraged that our current co-op students attend, so attendees can hear directly from their peers.
+* [Showcase of Opportunities for Undergraduate Research and Creative Endeavor (Source)](http://undergraduate.northeastern.edu/research/news/source2024/) typically takes place early in the Fall semester. We submit applications for both the BGC and SMC events. RTs and programmers represent the BGC table, while grad students and post-docs manage the SMC table. Our applications from 2025 can be found [here](https://docs.google.com/document/d/1rUO2gkGdwxn_8yNcTUrynMNidDTO6GvTEb6ypn5v0ys/edit?usp=sharing).  
