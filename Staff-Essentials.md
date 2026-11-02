@@ -101,7 +101,7 @@ For more information on Merit, visit the Northeastern knowledge base [here](http
 For a more detailed walkthrough of viewing your merit increase and current base salary, visit the knowledge base [here](https://service.northeastern.edu/hr?sys_kb_id=7748be1e8311aed01d8f3e98beaad39d&id=kb_article_view&sysparm_rank=4&sysparm_tsqueryId=baea28383321e2d0069dd1355d5c7bfb).
 
 # Printing @ NU Boston
-These are the instructions that staff can use to set up and manage printing services. For detailed steps and additional support, please refer to the official Northeastern College of Engineering's printing resources page: <br>https://coe.northeastern.edu/computer/general-resources/printing/
+Use Northeastern printer services to print large amounts, but for smaller items, lab members can use the Hurtig Hall printer in the RT Office (Room 116) for printing or scanning. Refer to [Brother Printer Connecting & Scanning Protocol](https://docs.google.com/document/d/1aFq1QcxM_43IXlfg7o2g_FPCdeVgvsLIrYDsHQtLtSc/edit?usp=sharing) for directions on how to set up a connection to the printer.
 
 # Professional Development 
 We are committed to supporting the continuous growth and development of our staff. Whether you are looking to attend conferences, enroll in courses, pursue certifications, or engage in other professional development opportunities, we encourage you to take advantage of these resources. We believe that ongoing learning not only enhances your skills and knowledge but also contributes to the overall success of our team. Please feel free to explore available opportunities and reach out for support in making the most of your professional development journey.
