@@ -190,6 +190,8 @@ Use the [Prolific Study Launch Guide](https://docs.google.com/document/d/1Bv9t2v
 
 This document is consistently being updated. Last updated 8/20/2025.
 
+Each new Prolific study must make a copy of this [Prolific Study Setup Template](https://docs.google.com/document/d/11SX8Kfj0TUyF81DPAxCsCuliwTubTawK/edit?usp=sharing&ouid=108354409601584946188&rtpof=true&sd=true) template for the RT to have the correct information to set up the study.
+
 # Loaned Study Equipment 
 
 ## Standard Language for Responding to Tablet Return Questions
