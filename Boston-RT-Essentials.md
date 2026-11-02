@@ -26,7 +26,7 @@ If you require keys to Hurtig's lab space, first receive permission from the Hur
 * **Floor:** 1 | First Floor - Hurtig Hall
 * **Room Number:** 125 | Conference Room (350)
 
-Once you submit the work request, you should receive an email detailing next steps with the form [“LockShopAuthorizationRequest”](https://archibusprod.northeastern.edu/shopforms/LockShopAuthorizationRequest.pdf). Fill out the form with the key number 9D-10 and 9D-11 and the individual’s NUID. If there are multiple keys, keep each key at a separate line.
+Once you submit the work request, you should receive an email detailing next steps with the form [“LockShopAuthorizationRequest”](https://archibusprod.northeastern.edu/shopforms/LockShopAuthorizationRequest.pdf). Fill out the form with the key number 9D-10 and the individual’s NUID. If there are multiple keys, keep each key at a separate line.
 
 Once you have received the form and only have the Authorized User information to fill out, email [Andres Jorge Sanz Guillen](a.sanzguillen@northeastern.edu) with the document and request that he sign it off. BGC supervisors are unable to sign for it, as Andres needs to keep track of key requests. After he sends it back, continue following the instructions and email [facilitiescustomerservice@neu.edu](mailto:facilitiescustomerservice@neu.edu) with the completed form.
 
@@ -44,7 +44,7 @@ The Brain Game Center has a dedicated WiFi account accessible on Boston campuses
 
 ## Work Orders Protocol for Hurtig 
 ### Non-Emergency Work Orders
-Occasionally, issues arise in the lab that require repair through the appropriate university channels. To address these, we can submit a work order for the necessary repairs. Please note that work orders should only be submitted by the Hurtig Manager (currently Sophie). To help Sophie submit the order efficiently, gather as much detailed information about the issue as possible. Check [Hurtig: Wish List & Work Orders](https://docs.google.com/spreadsheets/d/1mWRUKVhMmOjkzmfdwAPJyw7bApunfwqy48jv_y5vVV8/edit?usp=sharing) for items and work orders that lab members request. 
+Occasionally, issues arise in the lab that require repair through the appropriate university channels. To address these, we can submit a work order for the necessary repairs. Please note that work orders should only be submitted by the Hurtig Manager (currently Morgan). To help Morgan submit the order efficiently, gather as much detailed information about the issue as possible. Check [Hurtig: Wish List & Work Orders](https://docs.google.com/spreadsheets/d/1mWRUKVhMmOjkzmfdwAPJyw7bApunfwqy48jv_y5vVV8/edit?usp=sharing) for items and work orders that lab members request. 
 
 You will need:
 > Name submitted by and request for
@@ -57,7 +57,7 @@ You will need:
 > <br>Description of issue or request (include specifics about the issue and exactly what is occurring)
 > <br>Attach any relevant documents (pictures of the relevant item/room are often helpful) 
 
-The Hurtig Lab Manager will create a draft of a work order and have it approved by Morgan. To submit a work order, select the appropriate submission ticket from [this link](https://pref.northeastern.edu/customer-service/) and update the Work Order Tracker on Google Drive ensuring all sections are properly completed. If you haven't received a response within one week, please follow up for an update. Additionally, ensure the Work Order Tracker is kept up to date with any new developments or changes.
+Morgan will create and approve the work order. To submit a work order, select the appropriate submission ticket from [this link](https://pref.northeastern.edu/customer-service/) and update the Work Order Tracker on Google Drive ensuring all sections are properly completed. If you haven't received a response within one week, please follow up for an update. Additionally, ensure the Work Order Tracker is kept up to date with any new developments or changes.
 
 ### Emergency Work Orders
 If this is an emergency work order request (e.g., elevator entrapments, smell of gas, flooding, lockouts, power outages), dial 617-373-2754. 
