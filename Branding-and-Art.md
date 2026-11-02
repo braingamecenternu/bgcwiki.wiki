@@ -82,3 +82,6 @@ This page is dedicated to the Brain Game Center’s current Art and Logos. All f
 [Facebook Banner.png](https://github.com/user-attachments/assets/f1818703-25ee-4f4f-9ca6-0bece5e94877)
 
 [LinkedIn Banner.png](https://github.com/user-attachments/assets/d8eeac9e-0cc8-4c4b-8da7-f84940be9c09)
+
+## BGC Zoom Background
+[Zoom background](https://northeastern.sharepoint.com/:i:/r/sites/BrainGameCenter/Shared%20Documents/Lab%20Info/Zoom%20Background/BGC%20Zoom%20Background.png?d=w218b14dfd50c40318c3f03eb2d0282c5&csf=1&web=1&e=TsMLwH)
