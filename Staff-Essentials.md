@@ -193,4 +193,4 @@ Once this information has been prepared, create your account:
 Once registered, return to the [Login Page](https://my.adp.com/) and login using your ADP username and password to access you W-2. The electronic W-2s will be available in Tax Statements upon arriving the home page.
 
 # Purchasing and Work Orders
-Lab members use [BGC/SMC Lab Purchasing Requests](https://docs.google.com/spreadsheets/d/1Zq_Jc2OoHPZGBIiriTr14nKuberRLfTWRz_pa8hDNqo/edit?usp=sharing) to request items. A designated RT reviews these requests weekly and forwards them to Morgan and Audrey for approval. 
+Lab members use [BGC/SMC Lab Purchasing Requests](https://docs.google.com/spreadsheets/d/1Zq_Jc2OoHPZGBIiriTr14nKuberRLfTWRz_pa8hDNqo/edit?usp=sharing) to request items. A designated RT reviews these requests weekly and forwards them to Morgan and Audrey for approval. If you have a work order or wish list item, you can add it [here](https://docs.google.com/spreadsheets/d/1mWRUKVhMmOjkzmfdwAPJyw7bApunfwqy48jv_y5vVV8/edit?usp=sharing). 
