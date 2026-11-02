@@ -179,6 +179,9 @@ PsyLink serves as a centralized platform for managing student participant recrui
 ### Recruitment with the HIV+ Population
 To recruit participants for R21 HIV study (grad student: Morgan, study lead: Vy), we have compiled a list of recruitment locations that work with HIV+ population (e.g., research centers, LGBTQ+ centers, elder adult support groups, etc.). Refer to the [HIV Recruitment Spreadsheet](https://docs.google.com/spreadsheets/d/1tCASaoWn5epz6aF6lxmHu5qIJlhr8zkqMvKHf4tsQK0/edit?usp=sharing).
 
+### Recruitment Protocol 
+Refer to the [Recruitment Protocol](https://docs.google.com/document/d/1SEXkTOag01xyBKOFcYi3rQQDChX2g2l-XmfCtZDE36A/edit?usp=sharing) on how to help find and identify potential recruitment events, organizations, and contacts for the recruitment tracking sheets. All of our recruitment-related sheets are stored in this protocol.
+
 # Working with challenging participants 
 coming soon from vy :) 
 
