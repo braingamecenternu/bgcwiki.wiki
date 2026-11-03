@@ -186,7 +186,11 @@ Refer to the [Recruitment Protocol](https://docs.google.com/document/d/1SEXkTOag
 Each clinical trial uses [this](https://docs.google.com/spreadsheets/d/1qC1JiIcAQ02d7iV-5LqRP5YQh0IWIGDwh1X7IoYpEXA/edit?usp=sharing) template to track recruitment outcomes. These graphs are presented in weekly staff meetings and individual study meetings. 
 
 # Working with challenging participants 
-coming soon from vy :) 
+Many of our studies include participants who may benefit from additional support or accommodations, such as neurodivergent individuals and older adults. To help research staff prepare, we’ve developed a set of guides with practical strategies for communicating with and accommodating these participants. Our goal is to ensure productive experimental sessions and a positive, respectful experience for both participants and researchers.
+
+* [Guide on Working with Challenging Participants](https://docs.google.com/document/d/1_XkThTAsB0dMzSvmCXom0GSz_ZXsoKtC_3Z9h9YG1j8/edit?tab=t.0)
+* [Older Adult Interaction Training Video](https://youtu.be/wArOvot2ZvA)
+* [Older Adult Interaction Training Quiz](https://docs.google.com/forms/d/e/1FAIpQLSdiBaKC3ShCORtAWCQjALciADAR7kQblbmM_0qAswC7wSH1CQ/viewform?usp=preview)
 
 # Prolific
 Use the [Prolific Study Launch Guide](https://docs.google.com/document/d/1Bv9t2v1h3B6eFM1KM_HfsbOe37GCqd2w-VaIkzleIl8/edit?usp=sharing) to help set up a study on prolific. The launch guide includes information like how to: create a study, save a draft, preview your study, publish your study, review submissions, managing an active study, finance and billing, and troubleshooting common issues. 
