@@ -231,10 +231,6 @@ Our lab already has a BGC REDCap account. Login using the username and password.
 
 
 
-Canva Log In:
-
-Username: Braingamecenter@ucr.edu
-Password: Brainygames4u!
 
 
 
