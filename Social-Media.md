@@ -31,7 +31,7 @@ To access the lab’s Linkedin page, you will need to log in through the lab’s
 3. Select “Start a post”
 4. Enter in any text, images, etc. you need to and click “Post” when done.
 
-###Canva Log In:
+### Creating Posts
 
 Username: Braingamecenter@ucr.edu
 Password: Brainygames4u!
