@@ -30,3 +30,7 @@ To access the lab’s Linkedin page, you will need to log in through the lab’s
 2. From the menu on the left, click “+ Create”
 3. Select “Start a post”
 4. Enter in any text, images, etc. you need to and click “Post” when done.
+
+
+### Canva Log In
+Stored on Nordpass!
