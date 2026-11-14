@@ -33,4 +33,4 @@ To access the lab’s Linkedin page, you will need to log in through the lab’s
 
 
 ### Canva Log In
-Stored on Nordpass!
+Stored on Nordpass or ask outreach/social media team!
